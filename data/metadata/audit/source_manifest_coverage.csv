@@ -1,0 +1,5 @@
+split,source_csv_rows,source_image_files,added_images_missing_from_source_csv
+other-cities-train,22912,22912,0
+pitt-train,999,1276,277
+pitt-val,382,382,0
+pitt-test,380,380,0

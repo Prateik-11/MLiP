@@ -1,0 +1,233 @@
+{
+  "dataset": "sidewalk-data-3",
+  "source": "/data/datasets/sidewalk-data-2",
+  "output": "/data/datasets/sidewalk-data-3",
+  "built_on_host": "sidewalk-cpu",
+  "started_at_utc": "2026-11-19T21:52:33.892840+00:00",
+  "completed_at_utc": "2026-11-19T22:05:00.560205+00:00",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "pillow": "12.0.0",
+  "matplotlib": "3.10.9",
+  "workers": 16,
+  "image_count": 24950,
+  "split_counts": {
+    "other-cities-train": 22912,
+    "pitt-train": 1276,
+    "pitt-val": 382,
+    "pitt-test": 380
+  },
+  "binary_label_counts": {
+    "non_hazard": 12538,
+    "hazard": 12412
+  },
+  "manual_collection_count": 377,
+  "new_manifest_records": 277,
+  "label_rule_version": "sidewalk-data-3-tag-groups-v1",
+  "preprocess": {
+    "exif_transpose": true,
+    "mode": "RGB",
+    "size": [
+      224,
+      224
+    ],
+    "resample": "BICUBIC",
+    "crop": "full oriented image",
+    "resize_aspect": "stretch",
+    "format": "PNG",
+    "png_compress_level": 6,
+    "model_normalization": false
+  },
+  "split_policy": "preserve_source",
+  "duplicate_policy": "preserve_and_audit",
+  "source_metadata_hashes": [
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/README.md",
+      "snapshot_path": "provenance/source_metadata/README.md",
+      "sha256": "a354f9c14d33af2f639b2c3cb24fd97d0af18004a77a7cb02cf110605aa19547",
+      "bytes": 4313
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/manual_relabeling.csv",
+      "snapshot_path": "provenance/source_metadata/manual_relabeling.csv",
+      "sha256": "559b98a63a9772f7ef7664e8459cd1fe43b84740a285a5c338d8585b4e7e581a",
+      "bytes": 243054
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/no_obstacles_manual_collection_sources.csv",
+      "snapshot_path": "provenance/source_metadata/no_obstacles_manual_collection_sources.csv",
+      "sha256": "cc258b97ea4de9104b0dfb9808e9288662cca5b5dde970fbef1c74390354cc8b",
+      "bytes": 44649
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/other-cities-train/Obstacle/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/other-cities-train/Obstacle/manual_class_labels.csv",
+      "sha256": "da77a9feae32a0f41744ba93638f8bec8adb21e8f0d99c4eb573861de9abb6c1",
+      "bytes": 259
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/other-cities-train/SurfaceProblem/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/other-cities-train/SurfaceProblem/manual_class_labels.csv",
+      "sha256": "5a31f22975e83942f13cbc297b6fd9a4344133f898a20eaf33ad62773a8ff4d7",
+      "bytes": 3318
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/other-cities-train/no_obstacles/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/other-cities-train/no_obstacles/manual_class_labels.csv",
+      "sha256": "81566d1860b43d9c97d1a2dd039cddb393872c2bfda4369b375942fd3ebd03a9",
+      "bytes": 28993
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/other-cities-train.csv",
+      "snapshot_path": "provenance/source_metadata/other-cities-train.csv",
+      "sha256": "5f6489fc6aff5bb72548956cdc947b5bdccaf1d1a72ddc5d6706e0ea7f043df6",
+      "bytes": 4985110
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/other-cities-train_no_obstacles_sources.csv",
+      "snapshot_path": "provenance/source_metadata/other-cities-train_no_obstacles_sources.csv",
+      "sha256": "55994edf93240a0ff4d21d71590f54a1e12d51779484d0a4da0cf38cc78a4e63",
+      "bytes": 283741
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-test/Obstacle/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-test/Obstacle/manual_class_labels.csv",
+      "sha256": "83d8723eeed08ea8648e47132c7fd8ed9630f5965eb840bf32fc005bb48b9757",
+      "bytes": 336
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-test/SurfaceProblem/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-test/SurfaceProblem/manual_class_labels.csv",
+      "sha256": "5d6432e58aa0b55d86bd474d308df27ea3d9bd71d89fc570ae6de2c45f8144da",
+      "bytes": 746
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-test/no_obstacles/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-test/no_obstacles/manual_class_labels.csv",
+      "sha256": "3a00d8dfb8678f34513e1ca715a7d4d77eaca1108c659cc4a569730d7dc64adf",
+      "bytes": 1743
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-test.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-test.csv",
+      "sha256": "8363aae5daa1809c2e22eff24abd97743018ef35aeadb65e43207af60160bb1c",
+      "bytes": 77278
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-test_no_obstacles_sources.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-test_no_obstacles_sources.csv",
+      "sha256": "513afe72bb8a031e30ec22b232214458c5716b6882abcff39c9ad6821376bc57",
+      "bytes": 23281
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-train/Crosswalk/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-train/Crosswalk/manual_class_labels.csv",
+      "sha256": "cbe8feb58c173261e1f8bf6541f5cb1bd6267fce2500e4b12880cc9df81745db",
+      "bytes": 577
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-train/CurbRamp/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-train/CurbRamp/manual_class_labels.csv",
+      "sha256": "5b574a754e1cb23cdd96e7385741a78b45f6d84e168143520ade72f31a33a04d",
+      "bytes": 705
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-train/Obstacle/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-train/Obstacle/manual_class_labels.csv",
+      "sha256": "84dbbaf8c7a9cd496e0926be24ae59159a4d023eed500409d5efbaf234b0a32c",
+      "bytes": 1037
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-train/SurfaceProblem/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-train/SurfaceProblem/manual_class_labels.csv",
+      "sha256": "17b16fa99f50ec9d262d12bda1e3e2c07a5ac461f881358e21cc141842ae3dfe",
+      "bytes": 2180
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-train/no_obstacles/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-train/no_obstacles/manual_class_labels.csv",
+      "sha256": "2f1464f950a94b0bbd3e8dce5a35b7f0aaebe43564224799d84a28ce49d81ec6",
+      "bytes": 6886
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-train.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-train.csv",
+      "sha256": "67629f4564e9237b1fab809c9f3ddacce51177f03d8f3af1b5c45748a2e38c9c",
+      "bytes": 204966
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-train_no_obstacles_sources.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-train_no_obstacles_sources.csv",
+      "sha256": "c61d712e3362b2bf27fbf3ea50d57c134aa9694d8d040a63d09e435d002cd2fd",
+      "bytes": 79337
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-val/Obstacle/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-val/Obstacle/manual_class_labels.csv",
+      "sha256": "3ed4e559b2662ef57c14b11e24a77a5c927afab46cce101326b868d5f40b3ca6",
+      "bytes": 181
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-val/SurfaceProblem/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-val/SurfaceProblem/manual_class_labels.csv",
+      "sha256": "aac53e2e69655f4acc707e1993cbd486893c885c1a368473af56239306274bde",
+      "bytes": 207
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-val/no_obstacles/manual_class_labels.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-val/no_obstacles/manual_class_labels.csv",
+      "sha256": "25d7e0e1e15d7578a5563c52d7b84e9d40d2d9260e2ae65e0bd2ef303a49184d",
+      "bytes": 2683
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-val.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-val.csv",
+      "sha256": "645764ee9afc5c089be473aab57cefc8526a4e445e2a4593310db1536767bbe8",
+      "bytes": 76812
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/pitt-val_no_obstacles_sources.csv",
+      "snapshot_path": "provenance/source_metadata/pitt-val_no_obstacles_sources.csv",
+      "sha256": "c06ed5daf3b17de9f45ad87d29b22540d3921231f7f024a524ee8d8a964a66c6",
+      "bytes": 25192
+    },
+    {
+      "source_path": "/data/datasets/sidewalk-data-2/split_config.json",
+      "snapshot_path": "provenance/source_metadata/split_config.json",
+      "sha256": "f5b599d39f03682f0019c40e439fde9603913b9a6538fbdbe792e6a3e4771b75",
+      "bytes": 5246
+    }
+  ],
+  "build_script_sha256": "83208039758ad5a18b7204dcd0821c11029fe1d9d531277ebc526d189a9be0e2",
+  "validation": {
+    "passed": true,
+    "images_checked": 24950,
+    "full_decode_all_outputs": true,
+    "output_hashes_checked": true,
+    "source_stat_unchanged": true,
+    "all_source_images_represented_exactly_once": true,
+    "tag_values_preserved": true,
+    "binary_and_group_labels_recomputed": true,
+    "all_manual_collection_images_non_hazard": true,
+    "split_membership_preserved": true,
+    "output_shape": [
+      224,
+      224,
+      3
+    ],
+    "output_format": "PNG"
+  },
+  "duplicate_summary": {
+    "source_bytes": {
+      "groups": 1425,
+      "images": 3034
+    },
+    "source_rgb_pixels": {
+      "groups": 1425,
+      "images": 3034
+    },
+    "processed_rgb_pixels": {
+      "groups": 1426,
+      "images": 3036
+    }
+  }
+}

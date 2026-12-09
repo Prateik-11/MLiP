@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "images_checked": 24950,
+  "full_decode_all_outputs": true,
+  "output_hashes_checked": true,
+  "source_stat_unchanged": true,
+  "all_source_images_represented_exactly_once": true,
+  "tag_values_preserved": true,
+  "binary_and_group_labels_recomputed": true,
+  "all_manual_collection_images_non_hazard": true,
+  "split_membership_preserved": true,
+  "output_shape": [
+    224,
+    224,
+    3
+  ],
+  "output_format": "PNG"
+}

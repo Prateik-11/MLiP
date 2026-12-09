@@ -1,0 +1,4574 @@
+[
+  {
+    "sample_id": "00ae7324d1130478c107",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/00ae7324d1130478c107__gsv-pittsburgh-1986-CurbRamp.png",
+    "sha256": "e139acc6bf51bf00f39660514b2829175ea32c081f1f2c2751e0d4f71fe1d3b4"
+  },
+  {
+    "sample_id": "011944ebc1c69f17c1d0",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/011944ebc1c69f17c1d0__gsv-pittsburgh-7908-SurfaceProblem.png",
+    "sha256": "83b71cf2ad71b284bfecef3a288ec73b09b2c5321689ed81ef181449ebea2abe"
+  },
+  {
+    "sample_id": "01e64854ac6af6e12894",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/01e64854ac6af6e12894__gsv-pittsburgh-12988-CurbRamp.png",
+    "sha256": "113499358330228d59823ff091624a06314a1cf4ee964f59b7910de19d7c1985"
+  },
+  {
+    "sample_id": "0394fc6d8f982dce73a4",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/0394fc6d8f982dce73a4__gsv-pittsburgh-16374-CurbRamp.png",
+    "sha256": "d70970850967727cdb813640416e9d4345a21bb469b039b575ae08ad451d6927"
+  },
+  {
+    "sample_id": "049b9814b29d6ea7fa5c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/049b9814b29d6ea7fa5c__gsv-pittsburgh-15482-CurbRamp.png",
+    "sha256": "64f49581560585de891f5021e663070320bbe9ae00c12789d0b92f3e4213a392"
+  },
+  {
+    "sample_id": "05759f18a09ab33c1f22",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/05759f18a09ab33c1f22__gsv-pittsburgh-14535-CurbRamp.png",
+    "sha256": "6fc6b7f1b9385e422ff729817abdbfac0fd4c444a808c1553bbfae28161c4b77"
+  },
+  {
+    "sample_id": "06d54d8180f23311f562",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/06d54d8180f23311f562__gsv-pittsburgh-22160-CurbRamp.png",
+    "sha256": "003b04c51489da64f511b1af00467a852d4170afc4789d7e5abad53f8425bcdc"
+  },
+  {
+    "sample_id": "076833dd5d0178c611e4",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/076833dd5d0178c611e4__2026-10-29-163346_hyprshot.png",
+    "sha256": "f62f396a252e6bd7f5c2b3e1d483b9df6aca648e319e23fd25315ed32e737356"
+  },
+  {
+    "sample_id": "07c6003937fa88baf119",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/07c6003937fa88baf119__gsv-pittsburgh-19165-no_obstacles.png",
+    "sha256": "569a34dc9e1a9b3076f145ce57203d4df474f7e6526923aea5235125f2e78e91"
+  },
+  {
+    "sample_id": "07ccb6a38eaa287e282f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/07ccb6a38eaa287e282f__gsv-pittsburgh-1367-CurbRamp.png",
+    "sha256": "4098ff8aa468eff9d12955a562652dc61af63475a0b0ce067f8296be33187160"
+  },
+  {
+    "sample_id": "0842bbdcbeff5c4b68ba",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/0842bbdcbeff5c4b68ba__gsv-pittsburgh-4869-no_obstacles.png",
+    "sha256": "72ff4179fd2c15b4f335ac3ba8cd332d999806a53f2a0dcf8f94e8d8f7f74360"
+  },
+  {
+    "sample_id": "0973f59ba59d3778af5c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0973f59ba59d3778af5c__gsv-pittsburgh-13983-SurfaceProblem.png",
+    "sha256": "a99c4a8101cb759a29229171c0836d70448f58bc4c9d3c82589a130c94594566"
+  },
+  {
+    "sample_id": "0a735c1c92014ae72272",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0a735c1c92014ae72272__gsv-pittsburgh-15282-CurbRamp.png",
+    "sha256": "a1640350244dfa797114cec40e573fca9ea6a3d67abe1b21a49f48942d798aad"
+  },
+  {
+    "sample_id": "0ac063d85448adfe4716",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/0ac063d85448adfe4716__gsv-pittsburgh-10737-CurbRamp.png",
+    "sha256": "3e1f6f6dfe8eba2899cd95497af1d4040dc7023bd1f75a173d1c6326de7e4cfc"
+  },
+  {
+    "sample_id": "0af9a75edadff44b2441",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0af9a75edadff44b2441__gsv-pittsburgh-4019-SurfaceProblem.png",
+    "sha256": "7fc8349d677d920618b2a604a7ccf9349911f439e5e8eae86c11b7c6ebc6f41a"
+  },
+  {
+    "sample_id": "0b1d0c49da403747cc03",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/0b1d0c49da403747cc03__gsv-pittsburgh-13920-SurfaceProblem.png",
+    "sha256": "e1bf79144ba878730abe32433a94588e9581006a8a19b231c6042c164de5b814"
+  },
+  {
+    "sample_id": "0b33624b8cd29c813295",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0b33624b8cd29c813295__gsv-pittsburgh-6591-CurbRamp.png",
+    "sha256": "b16c54dacb793644681d4f48b0e8fbfaf78c130c742cd077a91404b8a183312b"
+  },
+  {
+    "sample_id": "0b4fb7014475755186d2",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0b4fb7014475755186d2__gsv-pittsburgh-14534-CurbRamp.png",
+    "sha256": "6fc6b7f1b9385e422ff729817abdbfac0fd4c444a808c1553bbfae28161c4b77"
+  },
+  {
+    "sample_id": "0c3853dc9a5a354e1a25",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0c3853dc9a5a354e1a25__gsv-pittsburgh-2599-CurbRamp.png",
+    "sha256": "bf3a67475d6f611a24a06b9416d64d0a1a5b758d9a9db571fb0887644139c70e"
+  },
+  {
+    "sample_id": "0c6ba598ce7cb64b4756",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0c6ba598ce7cb64b4756__gsv-pittsburgh-9711-SurfaceProblem.png",
+    "sha256": "2e9a53af89c62dcbd05524581d12b597761d57e539a727e06425a63fd8fc9123"
+  },
+  {
+    "sample_id": "0c781b8da17df95025cd",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0c781b8da17df95025cd__gsv-pittsburgh-2628-CurbRamp.png",
+    "sha256": "0fdaf47f5a1b269c3fc3199f473bd26163adcaac0c68db64fc5879988d874496"
+  },
+  {
+    "sample_id": "0ceb3a7a486208caeae5",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0ceb3a7a486208caeae5__gsv-pittsburgh-11816-CurbRamp.png",
+    "sha256": "6ef97109811f04791ecc0f0d0bf3fd7e359eb51f6b8e30a9dd2586aa1c058556"
+  },
+  {
+    "sample_id": "0cf420e809fa5c65e6b7",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0cf420e809fa5c65e6b7__gsv-pittsburgh-15444-CurbRamp.png",
+    "sha256": "30bf2f1cd1353b124812ad2aa9ffa81835a1d12c83f4ddfe2cc87662f643b072"
+  },
+  {
+    "sample_id": "0e5fab7a87ee625aaa82",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/0e5fab7a87ee625aaa82__gsv-pittsburgh-9620-SurfaceProblem.png",
+    "sha256": "10df25aeaa1362c57bcbbef4a13716947a4195e43aaff6edaf0167b4892a7762"
+  },
+  {
+    "sample_id": "0f001eeeef4447514d00",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/0f001eeeef4447514d00__gsv-pittsburgh-8415-SurfaceProblem.png",
+    "sha256": "ef33dd62b3468b8e37632f27192a6b17611e972687faf56ee30836e3538fcc53"
+  },
+  {
+    "sample_id": "0f10ec8dc6714fdaad76",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/0f10ec8dc6714fdaad76__gsv-pittsburgh-14505-CurbRamp.png",
+    "sha256": "051ed2ddf252049b772a3bd74438cd40480c25f5517df61f360ae2ecc7865679"
+  },
+  {
+    "sample_id": "0f3c0f4815f1afb014c3",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/0f3c0f4815f1afb014c3__gsv-pittsburgh-12042-SurfaceProblem.png",
+    "sha256": "2116c68e2f79fc091639bdd50fc6803d2fc0514f3d1c2f98c4460f63432b8976"
+  },
+  {
+    "sample_id": "10f06eb8c6cda0f3fb27",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/10f06eb8c6cda0f3fb27__gsv-pittsburgh-1002-SurfaceProblem.png",
+    "sha256": "09fb9d28dec501a7c4fb18d45e92b7fe88a27ba40ecd11b9edec69345e2357d4"
+  },
+  {
+    "sample_id": "11073fb2b940b3d16c26",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/11073fb2b940b3d16c26__gsv-pittsburgh-14034-SurfaceProblem.png",
+    "sha256": "0d14d8e3c321afce29a69cbdb3ccd640fa1ecc9b3811fd5d60980f7c54c42fc0"
+  },
+  {
+    "sample_id": "1310e0053b6ce0a6ab58",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1310e0053b6ce0a6ab58__gsv-pittsburgh-8649-SurfaceProblem.png",
+    "sha256": "e43ebf8b60de3f2a9078d41dfcdff4596974d38641e6bf4cdb6e2f7fd0e175b8"
+  },
+  {
+    "sample_id": "13143b64406572af2930",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/13143b64406572af2930__gsv-pittsburgh-21996-Obstacle.png",
+    "sha256": "c8b03ef6e7cf5daf988a8c513d2696c83b605992394f7c5d7058bb662c6cb9f2"
+  },
+  {
+    "sample_id": "131deebdbdf2b4a54306",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/131deebdbdf2b4a54306__gsv-pittsburgh-16455-CurbRamp.png",
+    "sha256": "2ad5160495a7c89620493e2267490825c99450bb3bd1b1ceeb5cdf3b87697da5"
+  },
+  {
+    "sample_id": "14d39c25be9db2ef773a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/14d39c25be9db2ef773a__gsv-pittsburgh-10553-SurfaceProblem.png",
+    "sha256": "26a9cbd6603d6ea946e644a0b0bd6bd11196252514a636374b2bc5f93800e33c"
+  },
+  {
+    "sample_id": "14f9e2b8d775b45608f9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/14f9e2b8d775b45608f9__2026-10-29-164920_hyprshot.png",
+    "sha256": "f3f47de2d12fda67f348cf5dfa74af234a817414c353b3ab61432c67393eb32c"
+  },
+  {
+    "sample_id": "161d4663f1e0c9ea827c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/161d4663f1e0c9ea827c__gsv-pittsburgh-15210-Obstacle.png",
+    "sha256": "65a09f4859af4aa135086294357284988174140a9ebc8ef4fe0eaaef65a1bcfb"
+  },
+  {
+    "sample_id": "1684d760b9ea59842084",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/1684d760b9ea59842084__gsv-pittsburgh-8606-SurfaceProblem.png",
+    "sha256": "a3435140ec22b60df4c965cfbd40ae626bd640ced94d1d4c240cdcc0fe7669ac"
+  },
+  {
+    "sample_id": "174dddc2f05455029bc8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/174dddc2f05455029bc8__2026-10-29-163915_hyprshot.png",
+    "sha256": "d64ce4f83e446129b024b04af5f864226c0ee255f25a64ad6a98932150661bc1"
+  },
+  {
+    "sample_id": "18063003186e38b0eeb5",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/18063003186e38b0eeb5__gsv-pittsburgh-8026-no_obstacles.png",
+    "sha256": "b72c64c7c986a300f275650bb83ff1a9d6b1faa370d9521a06b10c1d1818b282"
+  },
+  {
+    "sample_id": "18eb0b9d04a61f6651ee",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/18eb0b9d04a61f6651ee__gsv-pittsburgh-20154-Crosswalk.png",
+    "sha256": "8d539df758634953f8eda64f870327b983fdc4c5758f1f47e3a06ac4792c9554"
+  },
+  {
+    "sample_id": "18eed6a75affe1d03302",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/18eed6a75affe1d03302__gsv-pittsburgh-6832-SurfaceProblem.png",
+    "sha256": "9679f7b078547b5b2a3fae91d337f17c19b783d97755c05d4690619ab2c629ac"
+  },
+  {
+    "sample_id": "190876941c269f2cf570",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/190876941c269f2cf570__gsv-pittsburgh-12953-CurbRamp.png",
+    "sha256": "c0c3fc1603d75e5bb2b62502f8c01143866fbd5dc79ee9ae59667106edbffd06"
+  },
+  {
+    "sample_id": "1962315228156d096f5c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1962315228156d096f5c__gsv-pittsburgh-13284-CurbRamp.png",
+    "sha256": "a222b223bae419c5f98322705a765ccafe918bc71866d86b357f47a7a15833ba"
+  },
+  {
+    "sample_id": "1999f18c02a0976f8372",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1999f18c02a0976f8372__gsv-pittsburgh-15777-CurbRamp.png",
+    "sha256": "db03db55c378f5e565c63a86dece46424a228cc175d84803169be334ad3c7592"
+  },
+  {
+    "sample_id": "19dacc85d3158ad23788",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/19dacc85d3158ad23788__gsv-pittsburgh-6613-CurbRamp.png",
+    "sha256": "ff948c6fc47aa9f01b367f36a5885f9271c6fc247f34419df28e6356635a88a1"
+  },
+  {
+    "sample_id": "19db5e8499dcf6418f95",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/19db5e8499dcf6418f95__gsv-pittsburgh-11760-SurfaceProblem.png",
+    "sha256": "1d5a01b6bfa490eb8f2fe5d44de38065ad18956aef75459a0bcca4337444e89a"
+  },
+  {
+    "sample_id": "19fdbe610802fbcc4c46",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/19fdbe610802fbcc4c46__2026-10-29-164258_hyprshot.png",
+    "sha256": "2d5f8dfcae96d7755b00ce15b487f7bee41fe80d27607d87d274fc26db42f28b"
+  },
+  {
+    "sample_id": "1a91583f61e1f05e0989",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/1a91583f61e1f05e0989__gsv-pittsburgh-6034-SurfaceProblem.png",
+    "sha256": "ccf4d34897df4dd4970e3ba54126cde2343fef0ee4a63df8773181e8527f543b"
+  },
+  {
+    "sample_id": "1ad2280830be437be75e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1ad2280830be437be75e__gsv-pittsburgh-12709-SurfaceProblem.png",
+    "sha256": "328bf34766cf381c2ac1ad99d19d04ea84c26d1fe605c4a8317bbffb76527919"
+  },
+  {
+    "sample_id": "1b051830f5cf5214ad7e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/1b051830f5cf5214ad7e__gsv-pittsburgh-14639-CurbRamp.png",
+    "sha256": "5462ebdf776222a3e16887efb97b670c8dc2f3166725264a35ba25e075ddaaf3"
+  },
+  {
+    "sample_id": "1b1b9707b4beab316e8c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1b1b9707b4beab316e8c__gsv-pittsburgh-18217-no_obstacles.png",
+    "sha256": "0868467a1767f580a373109d440bb5b49b3ee46c5dd9586d0ba70457644a6cb8"
+  },
+  {
+    "sample_id": "1bd379eb85ec72ccabcf",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1bd379eb85ec72ccabcf__gsv-pittsburgh-8583-CurbRamp.png",
+    "sha256": "3a440416c7e6706d79b08f92bd69527897e00d1ee2fabeafee01b8c2dcd42eba"
+  },
+  {
+    "sample_id": "1ca89bc54a71d01b7c28",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/1ca89bc54a71d01b7c28__gsv-pittsburgh-13280-CurbRamp.png",
+    "sha256": "f2efb555d0085d400f3d4256341c78aa1e6942a0ef397c6a43fc47e32319bb79"
+  },
+  {
+    "sample_id": "1d5c9006aa4a7385f418",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1d5c9006aa4a7385f418__gsv-pittsburgh-22491-no_obstacles.png",
+    "sha256": "1f225f5b08758a7d4dccfa75511a50f43f300a90326d65f17373586bc0f864c8"
+  },
+  {
+    "sample_id": "1e01a50b77b62bb87cc9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1e01a50b77b62bb87cc9__gsv-pittsburgh-15523-CurbRamp.png",
+    "sha256": "38b17551c546eccbbee0681d2d719f63a62335b794b35f58dcf868396e70e53e"
+  },
+  {
+    "sample_id": "1e25de1140bea963fdc7",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1e25de1140bea963fdc7__2026-10-29-163259_hyprshot.png",
+    "sha256": "fab0974212789a437e2d9b831213bce46b9af7acc404874404750701e3938e32"
+  },
+  {
+    "sample_id": "1ea25af60ca32965dede",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1ea25af60ca32965dede__gsv-pittsburgh-7125-SurfaceProblem.png",
+    "sha256": "d7d21af44d3369c2f1360f98a95348916627056ab82e73a736a79630caf82400"
+  },
+  {
+    "sample_id": "1f2dce25b3812d98f100",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/1f2dce25b3812d98f100__gsv-pittsburgh-14274-CurbRamp.png",
+    "sha256": "593fd0a1326c606ff20e95a6613545bd9c699837e2702da4c76fe5fd1c9754ef"
+  },
+  {
+    "sample_id": "213ef6bc1c9216b32871",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/213ef6bc1c9216b32871__gsv-pittsburgh-12891-CurbRamp.png",
+    "sha256": "756d11b49894fa301c1f57eba2a8995377457fc8a8e68100efeb56376c1f103a"
+  },
+  {
+    "sample_id": "218654d27dbfc56597e0",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/218654d27dbfc56597e0__gsv-pittsburgh-4724-no_obstacles.png",
+    "sha256": "17ec4f1ad66aed78475f7118c1c2356cd4b4f881eff51971894f21b8a383179f"
+  },
+  {
+    "sample_id": "21a02d770fdde7437d61",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/21a02d770fdde7437d61__gsv-pittsburgh-16640-no_obstacles.png",
+    "sha256": "ccba4c54691ff543f966d193ae7f29b3517b3bf8dd1395e905e32697c234a264"
+  },
+  {
+    "sample_id": "22cd2c43837383439a6b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/22cd2c43837383439a6b__gsv-pittsburgh-3348-SurfaceProblem.png",
+    "sha256": "e486b47f93864a92a1d6466da70860d3196d00b1c51519fc203951ef2fca3692"
+  },
+  {
+    "sample_id": "22e1d9d8172608acf657",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/22e1d9d8172608acf657__gsv-pittsburgh-22399-Crosswalk.png",
+    "sha256": "d06e64656e1c88f11d6c3ecd5a117a11fc9d00b3a53360de1d8eeeeed0952df9"
+  },
+  {
+    "sample_id": "23f25c827a3375db6fa1",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/23f25c827a3375db6fa1__gsv-pittsburgh-6685-SurfaceProblem.png",
+    "sha256": "b057ce3771a66fae43a37c91c76b5b38daafe8059b62be8dcbd23723fe3d766d"
+  },
+  {
+    "sample_id": "243757826cd16d4f9657",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/243757826cd16d4f9657__gsv-pittsburgh-6162-no_obstacles.png",
+    "sha256": "5fe67104d44197b8111b54f37f95bbbdd918e4687174fa327fd8e947fe4d1dc4"
+  },
+  {
+    "sample_id": "248b45ae1ad02cc69de9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/248b45ae1ad02cc69de9__gsv-pittsburgh-15265-SurfaceProblem.png",
+    "sha256": "ca90b2111c66bcf26cfb8d9eec5bc174b31963e29f3f6b0e479ef16b04012a22"
+  },
+  {
+    "sample_id": "24931ad3c9ca451e8164",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/24931ad3c9ca451e8164__gsv-pittsburgh-4960-CurbRamp.png",
+    "sha256": "eb58a054d8c9fe53627dcaa67d1fe33cd36d743026f55cba7be3d8d725cc32b6"
+  },
+  {
+    "sample_id": "2649bb3b41dd7c2fdc72",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/2649bb3b41dd7c2fdc72__gsv-pittsburgh-19551-no_obstacles.png",
+    "sha256": "295a8281ac4f8139809bbf4127231a3e8a81e2dfe8c70bcb7979f427c7767f6e"
+  },
+  {
+    "sample_id": "27e4e741f75bfb55fbfc",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/27e4e741f75bfb55fbfc__gsv-pittsburgh-14577-SurfaceProblem.png",
+    "sha256": "88aad009e96a296eebdd5da8adc6c124a629c9a239b8d3d6a62ffe3c1e1ac901"
+  },
+  {
+    "sample_id": "28784d4495b7ec18cc91",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/28784d4495b7ec18cc91__gsv-pittsburgh-8560-CurbRamp.png",
+    "sha256": "e42436a94512b5c63c0beb5e2d5697532d3cb927e8e3e0e0989782fa813c3746"
+  },
+  {
+    "sample_id": "28afeed86c10621891e6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/28afeed86c10621891e6__gsv-pittsburgh-15309-CurbRamp.png",
+    "sha256": "bca95f32d688b274583b2b7f604d18bc71d1492de85cb4b1cc0c58c3f692e2f0"
+  },
+  {
+    "sample_id": "299aae0fabc8c1f2598d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/299aae0fabc8c1f2598d__gsv-pittsburgh-15762-CurbRamp.png",
+    "sha256": "7546edd1062d0cc3022dd1a03666d7aea923fa17c6d6361b9f85648c4429a728"
+  },
+  {
+    "sample_id": "2a2fc9e44c173ab5ed65",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/2a2fc9e44c173ab5ed65__gsv-pittsburgh-10788-CurbRamp.png",
+    "sha256": "3ae72a7ec9b049a2d1bd6c6833fe0fa40d07b17806890eb97a75ae9a1d07a987"
+  },
+  {
+    "sample_id": "2a389685f1a5c6f9d587",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/2a389685f1a5c6f9d587__gsv-pittsburgh-13641-SurfaceProblem.png",
+    "sha256": "73a18d683f0fbde6e0c44a4476838b3342459da5a08d3476ae340160ab87f6aa"
+  },
+  {
+    "sample_id": "2adfb2e138fc3bbad7c7",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/2adfb2e138fc3bbad7c7__gsv-pittsburgh-16892-no_obstacles.png",
+    "sha256": "fa1c72861a178d0786a64ee4a222f2e1ad9fb3dbdf8fd5db744f3e21201e4777"
+  },
+  {
+    "sample_id": "2bac9e1d7efddab5504b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/2bac9e1d7efddab5504b__2026-10-29-164322_hyprshot.png",
+    "sha256": "145971e18605ec1c2c0b0b8b54e379cd46d15cc20c21888eb5e9b5487338d0cb"
+  },
+  {
+    "sample_id": "2c46d1c219b18425b7af",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/2c46d1c219b18425b7af__gsv-pittsburgh-16358-CurbRamp.png",
+    "sha256": "e57abc338da162593f6d8b49368104b94deec6ea18a56bb8704180baa2af227f"
+  },
+  {
+    "sample_id": "2c6ca71088ca4e7d37a9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/2c6ca71088ca4e7d37a9__gsv-pittsburgh-6361-SurfaceProblem.png",
+    "sha256": "71025d65dad0eca99b46404813ef414cb86c41be0ed5c813f696297017932556"
+  },
+  {
+    "sample_id": "2c7af39b8416ea33ac12",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/2c7af39b8416ea33ac12__2026-10-29-163645_hyprshot.png",
+    "sha256": "56856b90d2e6cc397b6e2eb6962a2f4f9ca1ee9888c915dab1f804ee966f2505"
+  },
+  {
+    "sample_id": "2d0079d6b1a6f748553d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/2d0079d6b1a6f748553d__gsv-pittsburgh-7904-CurbRamp.png",
+    "sha256": "3ea8d63926b65215e387be0d6ea46eacf84a87480ebabacf449446d8d68bb48f"
+  },
+  {
+    "sample_id": "2d4424ad8985e699272b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/2d4424ad8985e699272b__gsv-pittsburgh-4280-no_obstacles.png",
+    "sha256": "1e9c895901f87ac5539e2deb75b39a293391886fb7152ec7700411feb9f143d3"
+  },
+  {
+    "sample_id": "2d85f06f7e5c44321112",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/2d85f06f7e5c44321112__gsv-pittsburgh-3361-CurbRamp.png",
+    "sha256": "725a04e03d2a510f279c3d60ba453ca8e8b572f9317dae7539afc3ff3d0de355"
+  },
+  {
+    "sample_id": "2dc7122516d8a6c8bd07",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/2dc7122516d8a6c8bd07__gsv-pittsburgh-10971-SurfaceProblem.png",
+    "sha256": "14f6ea8ec72422245f3933361d10d18b32113b6a7896779559f381371635ef09"
+  },
+  {
+    "sample_id": "2e716b968b397bca2dfa",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/2e716b968b397bca2dfa__gsv-pittsburgh-18299-Crosswalk.png",
+    "sha256": "7f9a65880ece6ffd9d0d9ff597486eedd167ccda7e1dd13258c5fd091a3472f3"
+  },
+  {
+    "sample_id": "2e8fb333cfc43b24def4",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/2e8fb333cfc43b24def4__gsv-pittsburgh-14083-SurfaceProblem.png",
+    "sha256": "7ce0e1ae86c6675e82f53bad56fa1c9b5ef656d26ef0795a003e8f52c9375f43"
+  },
+  {
+    "sample_id": "2fcdb0d686ba5894773c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/2fcdb0d686ba5894773c__gsv-pittsburgh-11410-SurfaceProblem.png",
+    "sha256": "da3a68c08fd807911eccc8e285805987669e788ccd4362e943cd52b24945ffe4"
+  },
+  {
+    "sample_id": "306e29892a97d6f68d54",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/306e29892a97d6f68d54__gsv-pittsburgh-9614-SurfaceProblem.png",
+    "sha256": "d7bebf4d3f6eb90fc8e862b98b3ec9c55d26d4a991ef9d40389fc5a650322f43"
+  },
+  {
+    "sample_id": "3134200f0b4f109d2d04",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/3134200f0b4f109d2d04__2026-10-29-164504_hyprshot.png",
+    "sha256": "fda3d22bdfc65eddef2f2e3c51011d90d46acf4e1b7d8a9a47df72696e9010ab"
+  },
+  {
+    "sample_id": "325bd75f25f5ef898a43",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/325bd75f25f5ef898a43__2026-10-29-165023_hyprshot.png",
+    "sha256": "0c01ec2a368db01de5b0f466ed7fd2db443cbec0de29a19622079ac4666f38fe"
+  },
+  {
+    "sample_id": "3323182e446e37bba10e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/3323182e446e37bba10e__gsv-pittsburgh-6835-SurfaceProblem.png",
+    "sha256": "4e8ff0f2c13a6394379cf4be849485fb7c47be232b1d0565e78a9b214bc5fe3c"
+  },
+  {
+    "sample_id": "33587ca294189e554eb6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/33587ca294189e554eb6__gsv-pittsburgh-8650-SurfaceProblem.png",
+    "sha256": "37af0f4d982525d1899e0d69b0ac354606b49c16f2741aff5fe3016b298164fa"
+  },
+  {
+    "sample_id": "34ea29efdbebbf32f30d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/34ea29efdbebbf32f30d__2026-10-29-164709_hyprshot.png",
+    "sha256": "c606e43218ad4d6faf02b9943e1a34df3acfdf285970c72c48bc58dbb1f5d227"
+  },
+  {
+    "sample_id": "35129d11b708f7656abc",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/35129d11b708f7656abc__gsv-pittsburgh-12640-SurfaceProblem.png",
+    "sha256": "28c61318080a2b24d4631a90ee529ff7fc4aadd2770abbd5a36bd19c5116478e"
+  },
+  {
+    "sample_id": "36b239889c1a1bdbcb7a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/36b239889c1a1bdbcb7a__gsv-pittsburgh-15398-CurbRamp.png",
+    "sha256": "93e66ef380279299de7a4199fc328333f7052f4a51a6ef653b0990c645cbf23d"
+  },
+  {
+    "sample_id": "37b5bde685b846603250",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/37b5bde685b846603250__2026-10-29-163320_hyprshot.png",
+    "sha256": "4d9fc8b685ea79a95416ea1a8d3801a0db66b845e694b50710db4ecb5d0327d5"
+  },
+  {
+    "sample_id": "37fba3a75158011e1a7a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/37fba3a75158011e1a7a__gsv-pittsburgh-12-Obstacle.png",
+    "sha256": "9194193b53ef4fdb4787db5d0143774bbe56ba2e8464f908288cc36fca9b088b"
+  },
+  {
+    "sample_id": "3824378aac07c5c49a12",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/3824378aac07c5c49a12__gsv-pittsburgh-20908-CurbRamp.png",
+    "sha256": "78aefb6efb2db8b4b6610a181e7934886efc7db4ea36e451e64ab90d9ce5f6a5"
+  },
+  {
+    "sample_id": "3829668c28c9b8311bb5",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/3829668c28c9b8311bb5__gsv-pittsburgh-8617-SurfaceProblem.png",
+    "sha256": "511c2dd8805baab8bf108a2596f081f795bad85c1ec461d0c26a1c5d0b448c26"
+  },
+  {
+    "sample_id": "38d58ceff4ed9cc17e08",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/38d58ceff4ed9cc17e08__gsv-pittsburgh-6776-SurfaceProblem.png",
+    "sha256": "fd87dd4273ae574d965fb26b905ba19ce7c1e7f8031c1734d4d2ba88a81c27ea"
+  },
+  {
+    "sample_id": "38f5ba95aaebb7b2d123",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/38f5ba95aaebb7b2d123__2026-10-29-164700_hyprshot.png",
+    "sha256": "31e5100b8a953541c25934f0d7719e86deceac03be5849cd392ea4a364a48af3"
+  },
+  {
+    "sample_id": "39ff03502f40b775242b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/39ff03502f40b775242b__gsv-pittsburgh-5506-CurbRamp.png",
+    "sha256": "7bc9ead32c0538bcbcc16ba84dc7e3b177c1fbac7ab7dcbf56370fa45167ad23"
+  },
+  {
+    "sample_id": "3cb0207fb043a27882ae",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/3cb0207fb043a27882ae__gsv-pittsburgh-12092-CurbRamp.png",
+    "sha256": "ca09b69d1567ce2bfce0486bd46c4ff6422e7631c7f845836702905f9e62d493"
+  },
+  {
+    "sample_id": "3cf787d71e3795a7cb02",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/3cf787d71e3795a7cb02__2026-10-29-164539_hyprshot.png",
+    "sha256": "cda8aa93cb8b21a135059b9e16ed2990fc06f8628359c9f7cb3c2bb55efa4d37"
+  },
+  {
+    "sample_id": "3d77b64e346c3c5db2e5",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/3d77b64e346c3c5db2e5__gsv-pittsburgh-8651-Obstacle.png",
+    "sha256": "16aa2a1cb8a6c8d78cbb912eb3b06d147adf68449485de1c8e9ee097a65e743e"
+  },
+  {
+    "sample_id": "3d986c0e61fb6e1ad68e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/3d986c0e61fb6e1ad68e__gsv-pittsburgh-11838-CurbRamp.png",
+    "sha256": "2668e40743c7ebef6e5e4abb75e62e84e47fb576f598fe7538455735f4f2c0ac"
+  },
+  {
+    "sample_id": "3dcc939446b423d59010",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/3dcc939446b423d59010__gsv-pittsburgh-22440-no_obstacles.png",
+    "sha256": "e6edd42d8d4b85725ffec99356183ee072beed375b89a59961ee36568747151d"
+  },
+  {
+    "sample_id": "3ea1b165538e076fb1f5",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/3ea1b165538e076fb1f5__2026-10-29-164235_hyprshot.png",
+    "sha256": "40bd82f874cfe10631d1ddf20d4e412199600d23808f1c7841456e66b8c82b62"
+  },
+  {
+    "sample_id": "3ed1fb829405464948b2",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/3ed1fb829405464948b2__gsv-pittsburgh-12019-CurbRamp.png",
+    "sha256": "3f7141b2708ac223fb437eda2cd41e7e8e01c1ea84e308d818cba237f59de4e3"
+  },
+  {
+    "sample_id": "3f3edf57ef613ad5fcc2",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/3f3edf57ef613ad5fcc2__gsv-pittsburgh-10299-CurbRamp.png",
+    "sha256": "73edbca88aae84d6e397bc4f1a42a6b0ad336aef0427d40b6726dd0c8dc3b8ea"
+  },
+  {
+    "sample_id": "40296ca66b82f20feacc",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/40296ca66b82f20feacc__gsv-pittsburgh-20526-CurbRamp.png",
+    "sha256": "26a8d823a08329f3fcf3339f9f36f67c9f5bf687bf877c06ec39579433eaa99c"
+  },
+  {
+    "sample_id": "40d163f4e2f258527cc1",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/40d163f4e2f258527cc1__gsv-pittsburgh-5401-CurbRamp.png",
+    "sha256": "d90a309bf950c9ca765373b14a4cf516f6b07691778a96c9cc383ea13473a7cb"
+  },
+  {
+    "sample_id": "428bb35bf58b5965db99",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/428bb35bf58b5965db99__gsv-pittsburgh-17442-Crosswalk.png",
+    "sha256": "ac1f23cd2fb476e090c322245997ae43738f75e210d30b650c19c10f6355fdad"
+  },
+  {
+    "sample_id": "447c40c8cbb3cef07b66",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/447c40c8cbb3cef07b66__gsv-pittsburgh-13786-SurfaceProblem.png",
+    "sha256": "354e3c18130e2684d5ffbc6486148237ca52effc9d1ae3f1728c83987c7a9d39"
+  },
+  {
+    "sample_id": "4552a6cf3ec66ec50c55",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/4552a6cf3ec66ec50c55__gsv-pittsburgh-16480-CurbRamp.png",
+    "sha256": "34c0e2aae8b2b1d4d579802b2c0c83064bebfd6085f4a5f16c9c0f1d4809f489"
+  },
+  {
+    "sample_id": "46118c4a8cc928579023",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/46118c4a8cc928579023__gsv-pittsburgh-11632-CurbRamp.png",
+    "sha256": "c2b67d149b26359ddabf1c1c5e066b54f8e8ea22366437c9d9cbcc7f85bca2be"
+  },
+  {
+    "sample_id": "47a2c36e530e8117a79d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/47a2c36e530e8117a79d__gsv-pittsburgh-12409-SurfaceProblem.png",
+    "sha256": "c049abfe7bf4658e3a9dfce34df303e9df83bbf00896c875346a3c39020c7da6"
+  },
+  {
+    "sample_id": "48cc75d6d47865a3cb34",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/48cc75d6d47865a3cb34__2026-10-29-164410_hyprshot.png",
+    "sha256": "4af33af11cd221578392db9645c66ebed2db9624e4039066dba2bc4b239b24fc"
+  },
+  {
+    "sample_id": "49644094e91af6dc9943",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/49644094e91af6dc9943__gsv-pittsburgh-15427-CurbRamp.png",
+    "sha256": "b9b5acb78917a7a02054c2342e78bcfbdae996f316b112fdb703dd9e64db5432"
+  },
+  {
+    "sample_id": "4ac64bab39750cda4997",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/4ac64bab39750cda4997__gsv-pittsburgh-5630-SurfaceProblem.png",
+    "sha256": "2e785e017dcfc360e7660f2f2a133525350a80d84d22710c109473671120dcaf"
+  },
+  {
+    "sample_id": "4b3e691aa749518719d3",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/4b3e691aa749518719d3__gsv-pittsburgh-14531-CurbRamp.png",
+    "sha256": "c1a0626b8f7188a9b03a0600ff96681862a32b14723b4d00ff05bfd8045136ac"
+  },
+  {
+    "sample_id": "4b506b8dc7d5c9d07493",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/4b506b8dc7d5c9d07493__gsv-pittsburgh-9991-CurbRamp.png",
+    "sha256": "032d62148a6d63ea81797dd8d95efee56ecc3492cba69717200e762f654afbf9"
+  },
+  {
+    "sample_id": "4c37a7fe0da53088424d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/4c37a7fe0da53088424d__gsv-pittsburgh-13690-CurbRamp.png",
+    "sha256": "9559f40f0ccc66bbe46d1f8fbc720c5f0bed1c82ea47deb45142d81ffd0dd89b"
+  },
+  {
+    "sample_id": "4c6c35f0514d9794a4b8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/4c6c35f0514d9794a4b8__gsv-pittsburgh-14636-SurfaceProblem.png",
+    "sha256": "28247060f0ff4c914e83eb98085427c8e26020e289ae05fcc1f6793bdf6a94bb"
+  },
+  {
+    "sample_id": "4e939662a435ca27f432",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/4e939662a435ca27f432__2026-10-29-164546_hyprshot.png",
+    "sha256": "8e2bcde8357adf77a2d232e404108e1969272034c3141bfa0f5b25eb15f06d06"
+  },
+  {
+    "sample_id": "4efc08e96dcd8d1ed51f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/4efc08e96dcd8d1ed51f__gsv-pittsburgh-15062-CurbRamp.png",
+    "sha256": "c671559eef43ab2d69cbdf056863310fb13eb287e837d2fdbf78b2c615eade29"
+  },
+  {
+    "sample_id": "4f20d6db488cb16ba38a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/4f20d6db488cb16ba38a__gsv-pittsburgh-15475-CurbRamp.png",
+    "sha256": "ecd2540f849addc906ea84f6ea169c92870b9e98e5e43007b3c47e001e5e7329"
+  },
+  {
+    "sample_id": "4f2545277455b1d030c0",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/4f2545277455b1d030c0__gsv-pittsburgh-10276-CurbRamp.png",
+    "sha256": "5641657d312c262619c2ab26522ff0f82fd4ac12269f83fd388e5268d7b9f303"
+  },
+  {
+    "sample_id": "4f73dc3b84d811afae2d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/4f73dc3b84d811afae2d__2026-10-29-163159_hyprshot.png",
+    "sha256": "c8dbaafe4508b6c2db35a62284edb08eaa1efba0183b16ecf7733b6dc8e695c9"
+  },
+  {
+    "sample_id": "4fa5961c0d993403f449",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/4fa5961c0d993403f449__gsv-pittsburgh-3820-CurbRamp.png",
+    "sha256": "338d08b72856dcb296aedfdf36d2d00c8156c94b0fb32a3bb2e4350cdbb5f21f"
+  },
+  {
+    "sample_id": "500e9df5807525d6223d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/500e9df5807525d6223d__gsv-pittsburgh-2197-CurbRamp.png",
+    "sha256": "e820e2855d164ad50de5c88d48cad5a0a465e2fe96e14640fe44f579ae6a4adc"
+  },
+  {
+    "sample_id": "505be5d83c36e7f462f8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/505be5d83c36e7f462f8__gsv-pittsburgh-16245-CurbRamp.png",
+    "sha256": "9285e4eb5655af99640ca755952e98b0d9e9e1ed54b9f968a40c8e49cef1aaa0"
+  },
+  {
+    "sample_id": "5069967040b0845795fe",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/5069967040b0845795fe__gsv-pittsburgh-11479-SurfaceProblem.png",
+    "sha256": "66fbe3768c024125c765b45b0e940fa28c0437a35062007d1a60eeb89bc4f371"
+  },
+  {
+    "sample_id": "507d373328b2be364443",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/507d373328b2be364443__gsv-pittsburgh-15038-CurbRamp.png",
+    "sha256": "3a21af0819eedc175d3f43b0e6ea6d5871def3c919bad0d8afe0998aebefef02"
+  },
+  {
+    "sample_id": "513ba997da9039af3929",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/513ba997da9039af3929__gsv-pittsburgh-7085-CurbRamp.png",
+    "sha256": "0a25bd98e247e081de82ec5ed2a2bface84aa69f5daeca8f453468cfe8ac2357"
+  },
+  {
+    "sample_id": "51da1b9cf57b2d0fb764",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/51da1b9cf57b2d0fb764__gsv-pittsburgh-13755-SurfaceProblem.png",
+    "sha256": "4109ffa84be96cb727b52894c8d5643cbb18f96f2957940417070503f91cc1e1"
+  },
+  {
+    "sample_id": "53018ef0e386a26b217f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/53018ef0e386a26b217f__gsv-pittsburgh-21640-Crosswalk.png",
+    "sha256": "725e054e8f851603f35da1ec0289ae2f77dfe7e777619fcf7b76027a06b55920"
+  },
+  {
+    "sample_id": "544b3ee1f36f89fc4951",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/544b3ee1f36f89fc4951__2026-10-29-163948_hyprshot.png",
+    "sha256": "e325e2365a1575d5c54d433cb96b6f4de7138aed9ab5a963c8464fc2cb02b6a8"
+  },
+  {
+    "sample_id": "54a5dd939ad243faf46f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/54a5dd939ad243faf46f__gsv-pittsburgh-12806-CurbRamp.png",
+    "sha256": "fc2ebad5e5567a53a23fdb9156335a4aab46a21ae7c4dc58be2dd7617e60e203"
+  },
+  {
+    "sample_id": "54c30b9f1c2e9789fcc9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/54c30b9f1c2e9789fcc9__gsv-pittsburgh-22582-SurfaceProblem.png",
+    "sha256": "d0418e8c50278bf384258921416551c1b27c4a88efe98cf97e20c0bce5babd3c"
+  },
+  {
+    "sample_id": "54d3ab8d18f58a66ecb6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/54d3ab8d18f58a66ecb6__gsv-pittsburgh-12777-CurbRamp.png",
+    "sha256": "f46421ccd72c42f7758d8487c9dae7428f55e5ffce2ccb24ba19a4bdff56c333"
+  },
+  {
+    "sample_id": "55e187284cdadc99632d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/55e187284cdadc99632d__gsv-pittsburgh-14908-SurfaceProblem.png",
+    "sha256": "1a1a556b556abb4a3c560f69cf62cc9d26e1e6fcdf5d9a1a76c9539dbbde89a9"
+  },
+  {
+    "sample_id": "5698ff8d934d13ac5c8f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/5698ff8d934d13ac5c8f__gsv-pittsburgh-109-CurbRamp.png",
+    "sha256": "6b8b0e2b56e26173ed07a05ebb5dd66129bde4b9dd5242310e707152df80641d"
+  },
+  {
+    "sample_id": "56ab6590535933957a37",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/56ab6590535933957a37__gsv-pittsburgh-22973-no_obstacles.png",
+    "sha256": "6d11bc26c19132f4b47a3442dccde698c362663f471da9f68de5ba9c6f9a73cb"
+  },
+  {
+    "sample_id": "56d9a632f692abfcd22a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/56d9a632f692abfcd22a__gsv-pittsburgh-22327-SurfaceProblem.png",
+    "sha256": "37b1dd5304f1007150ca0a504acda52f0c93339ab993a375fad0b5227e273db6"
+  },
+  {
+    "sample_id": "58eaafb9a8bf55d902de",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/58eaafb9a8bf55d902de__gsv-pittsburgh-8587-CurbRamp.png",
+    "sha256": "a5373542662dc3f2c2321f7d243dff4edb785aa447109aa8862daa4534da8e1f"
+  },
+  {
+    "sample_id": "591c218abccdb99e6afd",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/591c218abccdb99e6afd__gsv-pittsburgh-4744-CurbRamp.png",
+    "sha256": "aea112d50019d34d1f1a8368e3e2ab042f1dfb87e025eb32e20e3e7e1105b4a2"
+  },
+  {
+    "sample_id": "596e61e8cb0e4ef8d23a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/596e61e8cb0e4ef8d23a__2026-10-29-163249_hyprshot.png",
+    "sha256": "c95b5c502ce4f41ae44d1b3332e4095bb53e477f440b00487926259e258cdd8e"
+  },
+  {
+    "sample_id": "5c173faed219d13b14b5",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/5c173faed219d13b14b5__gsv-pittsburgh-5922-SurfaceProblem.png",
+    "sha256": "13c184eafb8ea1e89498420ab1779f09818f018bdd2ffb887ea5a23aea22df41"
+  },
+  {
+    "sample_id": "5e94149f573b78694710",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/5e94149f573b78694710__gsv-pittsburgh-21474-Crosswalk.png",
+    "sha256": "20c174bf1c79506cf299e2b66b68f26dafe7ce2215faa1951d3b684921262cfb"
+  },
+  {
+    "sample_id": "5e95d2b1966f1e504c9c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/5e95d2b1966f1e504c9c__gsv-pittsburgh-18198-SurfaceProblem.png",
+    "sha256": "a42e41c664a00e64c8be91164707f95c9bbf9fbd0c052899c845d108a54e2ba1"
+  },
+  {
+    "sample_id": "5f17103c184fc8b43b22",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/5f17103c184fc8b43b22__gsv-pittsburgh-8621-SurfaceProblem.png",
+    "sha256": "9b60e964e222032c2eefb7128e6d9e3266b5227a2a781952edc5d7c765789e0e"
+  },
+  {
+    "sample_id": "5f50a3b699eb6d50ccaa",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/5f50a3b699eb6d50ccaa__gsv-pittsburgh-22317-Crosswalk.png",
+    "sha256": "7bf3aebd97d05ac5b98cbb5a85790ecfe3384982c616ab122b659195c3e33565"
+  },
+  {
+    "sample_id": "6008c32263d9ddeae244",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/6008c32263d9ddeae244__gsv-pittsburgh-23811-no_obstacles.png",
+    "sha256": "6f14b6a04fe17f4ac30a03d76de2ea3e20564fea5f9bb2b2df6b51d383e9080a"
+  },
+  {
+    "sample_id": "60cdf78be80f38b7f592",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/60cdf78be80f38b7f592__2026-10-29-164519_hyprshot.png",
+    "sha256": "f372486102d91669267e5f5ee6f1adc68f2b11ea26e59195d53c82f3bdb9b74e"
+  },
+  {
+    "sample_id": "6124ce1c85b424f2171a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/6124ce1c85b424f2171a__gsv-pittsburgh-190-CurbRamp.png",
+    "sha256": "4d145a9ebf700e661d11ebad142b26f818f5571f767dc46ff99d3c28e806ac5c"
+  },
+  {
+    "sample_id": "62889cd3fa7487404170",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/62889cd3fa7487404170__gsv-pittsburgh-9950-CurbRamp.png",
+    "sha256": "e2bf6f08913095896fff573e3a072fd830e651f0dadfc4fd0bea5aff4334d0ae"
+  },
+  {
+    "sample_id": "62a947d4f2948d83fd98",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/62a947d4f2948d83fd98__gsv-pittsburgh-15426-CurbRamp.png",
+    "sha256": "b9b5acb78917a7a02054c2342e78bcfbdae996f316b112fdb703dd9e64db5432"
+  },
+  {
+    "sample_id": "64cf8b3ed07437e58255",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/64cf8b3ed07437e58255__2026-10-29-164314_hyprshot.png",
+    "sha256": "8469c4b8446e4ac9b289d19f37b615361516098f664f02a357a5018d3434ce26"
+  },
+  {
+    "sample_id": "65fa8568725ee955cad8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/65fa8568725ee955cad8__2026-10-29-165211_hyprshot.png",
+    "sha256": "ca33f29f15c54f2b8bc9ad6864bd1be067a66266354c4cd7ca67e4cb45430ed6"
+  },
+  {
+    "sample_id": "6605c82837ca30945589",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/6605c82837ca30945589__gsv-pittsburgh-14537-CurbRamp.png",
+    "sha256": "a000478933a8e7624e03df34d3de8cd6837688081de2df207cac0f3ac8f024b1"
+  },
+  {
+    "sample_id": "66e3da887b34bc90ac3a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/66e3da887b34bc90ac3a__2026-10-29-164339_hyprshot.png",
+    "sha256": "f0a08ee8bf27c9f8e6d4c59d78be8ed706c238b8a1d346013c02ab532155b8a2"
+  },
+  {
+    "sample_id": "66ec97e8659aebca65c3",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/66ec97e8659aebca65c3__gsv-pittsburgh-1269-no_obstacles.png",
+    "sha256": "4683ed65703e5440d5bf8b4120205f51ecbce50357a919e704c08dbf738ce337"
+  },
+  {
+    "sample_id": "67ac8fcf33d3bcfa734b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/67ac8fcf33d3bcfa734b__gsv-pittsburgh-14104-SurfaceProblem.png",
+    "sha256": "4903825266ad108fd6ca2341a878958869fb74e11d385865ac7aafd1b66acd3c"
+  },
+  {
+    "sample_id": "67dc2bfc576b4de19310",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/67dc2bfc576b4de19310__2026-10-29-165423_hyprshot.png",
+    "sha256": "e18805689ca06636e5b15df75bcba1285e9ac148779335c2ef905d30fe5659dc"
+  },
+  {
+    "sample_id": "6814919c2ff6b91fb7b6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/6814919c2ff6b91fb7b6__gsv-pittsburgh-20529-no_obstacles.png",
+    "sha256": "ec0515cd5bc399dc21f9439c9d4bfe665cd283127a0833696fb01396bbd65fc3"
+  },
+  {
+    "sample_id": "6aa4a612018a8008ca7d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/6aa4a612018a8008ca7d__2026-10-29-164959_hyprshot.png",
+    "sha256": "2e910ca8585e27ff95fe45353477da48817c4c2414ace03ca5b54ffbe60f99b2"
+  },
+  {
+    "sample_id": "6b26065833f6aa89f046",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/6b26065833f6aa89f046__gsv-pittsburgh-1446-CurbRamp.png",
+    "sha256": "c742bb78f34559edb010f2e8acad96d90b8f248420623fe5ac36d6222db9eff3"
+  },
+  {
+    "sample_id": "6d839e0b723dc4557192",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/6d839e0b723dc4557192__gsv-pittsburgh-14819-SurfaceProblem.png",
+    "sha256": "76b9c6eb3ed7534a2b8b41317ba019bf193a4a6f674247c2840005df7b2278c9"
+  },
+  {
+    "sample_id": "6dc39a846df4b015dbee",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/6dc39a846df4b015dbee__gsv-pittsburgh-16456-CurbRamp.png",
+    "sha256": "3bf541a4dcbd8efde5fab0f84df70c0cd5d789016fb808d76102735235e3e1d2"
+  },
+  {
+    "sample_id": "6f1b33fd4d00b646f017",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/6f1b33fd4d00b646f017__gsv-pittsburgh-9667-SurfaceProblem.png",
+    "sha256": "fd90041ce479af67b3667bf718c3658f7edc8ef769e10f7769cd7b9c94ec931b"
+  },
+  {
+    "sample_id": "70ce6d706e1547f73809",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/70ce6d706e1547f73809__gsv-pittsburgh-8563-CurbRamp.png",
+    "sha256": "76d179ecd97f87b9ef6f5ee9d1d78cbae27948aacb11092a1ea2f362c3a39c50"
+  },
+  {
+    "sample_id": "70f26626558d2c23266a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/70f26626558d2c23266a__gsv-pittsburgh-3269-SurfaceProblem.png",
+    "sha256": "0fbe02f959664a69b0293caa381498efa757a5edcf67338fb8a1d12f05e20da8"
+  },
+  {
+    "sample_id": "70f9c85e0b8a0c9fa9e9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/70f9c85e0b8a0c9fa9e9__gsv-pittsburgh-10366-SurfaceProblem.png",
+    "sha256": "89ac025cd12633b476988146d8f98929d6d7f052761c91e34aa3bccbe750882e"
+  },
+  {
+    "sample_id": "719632b42f40bab11d92",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/719632b42f40bab11d92__gsv-pittsburgh-6716-SurfaceProblem.png",
+    "sha256": "de8140e176a7d64be1addf4eec647be8ef3faf1db788774d221d5a350a62ecae"
+  },
+  {
+    "sample_id": "71a635ff2d5524b6ccf6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/71a635ff2d5524b6ccf6__gsv-pittsburgh-10126-SurfaceProblem.png",
+    "sha256": "d19aaa066f8148e8d90d6b193407f55097130bee21d94715816ea78bfb73972b"
+  },
+  {
+    "sample_id": "71b8bfc5f176a31e5358",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/71b8bfc5f176a31e5358__2026-10-29-163307_hyprshot.png",
+    "sha256": "ad1af820f513e1e31c91048f374c179013daac9894b4cead76c8cb284d2d32b5"
+  },
+  {
+    "sample_id": "7232ba26dc78f9e2c64c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/7232ba26dc78f9e2c64c__gsv-pittsburgh-3155-CurbRamp.png",
+    "sha256": "600dc37e25c4a439bce15b0ff2d3b17ace28f83d204ed0f90a8c579903fef180"
+  },
+  {
+    "sample_id": "728ce6fa0c5c478ad91e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/728ce6fa0c5c478ad91e__gsv-pittsburgh-12055-CurbRamp.png",
+    "sha256": "e5075b70a572af99c21c1ca2273c6dae35e64845f4752ba255bf411c29771608"
+  },
+  {
+    "sample_id": "73553b3c4b8de5ed2151",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/73553b3c4b8de5ed2151__gsv-pittsburgh-98-SurfaceProblem.png",
+    "sha256": "d098c81891458dc7847bf086b3df81e050039d3b5becfd4f80e0b15f7dab0780"
+  },
+  {
+    "sample_id": "735b633de3c3e517bb82",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/735b633de3c3e517bb82__gsv-pittsburgh-2397-SurfaceProblem.png",
+    "sha256": "0b5ba16f5bd4a62d1567c82b4dfc674f717c02325a4f4dc66e2e1143613720a6"
+  },
+  {
+    "sample_id": "73df47a438a49b8ff6fb",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/73df47a438a49b8ff6fb__2026-10-29-163759_hyprshot.png",
+    "sha256": "8efc13cd1cd077889226efae94e51a0aadff98c145bf6e0a22dddf98bc6b85d4"
+  },
+  {
+    "sample_id": "742539d904b97ee3f91a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/742539d904b97ee3f91a__gsv-pittsburgh-1874-SurfaceProblem.png",
+    "sha256": "5c4125f6f92476b97c2d8a69226621d234006001b7defd56e102dd251489b4dd"
+  },
+  {
+    "sample_id": "764378f4cca4ba5c6ab4",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/764378f4cca4ba5c6ab4__gsv-pittsburgh-6073-CurbRamp.png",
+    "sha256": "b814f9f032a299f014d31304ca3eb1f162277e21e1c8a149ec69e2045b4ff070"
+  },
+  {
+    "sample_id": "7861c382e96e8cee0a2b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/7861c382e96e8cee0a2b__gsv-pittsburgh-91-SurfaceProblem.png",
+    "sha256": "34ccc2ae319a5a8a42ff39c4803a3caeba059f05fcfe1c52669eda716e1a2d13"
+  },
+  {
+    "sample_id": "78e9d011943e2a5b3914",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/78e9d011943e2a5b3914__gsv-pittsburgh-167-CurbRamp.png",
+    "sha256": "df6549f6cdd3a055e4ba0d1e32f0d99526aed6bffd9ada7953f034d0452ed157"
+  },
+  {
+    "sample_id": "798333be30345b9cb108",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/798333be30345b9cb108__gsv-pittsburgh-11279-CurbRamp.png",
+    "sha256": "d2f53126eee3a3c4635876a71470ec4bf0aa53b731e89ead125ba4a3b3c17968"
+  },
+  {
+    "sample_id": "79d0e0b8e7efe8a39830",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/79d0e0b8e7efe8a39830__2026-10-29-164744_hyprshot.png",
+    "sha256": "70fb38abfb182d8f420ccdb8bc6279e3c23c3c30a5a2a9d4bf1e61309e0aa49e"
+  },
+  {
+    "sample_id": "7b70ac13d7b27c8187d4",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/7b70ac13d7b27c8187d4__gsv-pittsburgh-6071-SurfaceProblem.png",
+    "sha256": "d2c410e0eae97d5e9700fb5097d7e3a65469702a0dcebcf122497025253cfc61"
+  },
+  {
+    "sample_id": "7d2bd41919e5c944a707",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/7d2bd41919e5c944a707__gsv-pittsburgh-17718-Crosswalk.png",
+    "sha256": "326cbf813be3c952944968b3d3632cd663d88f0e5968f89dd6f391532876f362"
+  },
+  {
+    "sample_id": "7ef19f25f680b6295094",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/7ef19f25f680b6295094__gsv-pittsburgh-14951-CurbRamp.png",
+    "sha256": "08db3f0185d75a07d90a018a2f388d693a8530e1c9f087488efd3ce64e3dd84c"
+  },
+  {
+    "sample_id": "7fcce0c51bfa37eb65e3",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/7fcce0c51bfa37eb65e3__gsv-pittsburgh-8597-Obstacle.png",
+    "sha256": "df6d542c72b80bf15a02092d4c8e65157cc0d02a713b771f3aaf4c824a0b03ab"
+  },
+  {
+    "sample_id": "815e4f32dd1caa8d277b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/815e4f32dd1caa8d277b__gsv-pittsburgh-10326-CurbRamp.png",
+    "sha256": "03632666cc961d965f6392d4f6239c2a4f5d7cebf14db69d4000693106578036"
+  },
+  {
+    "sample_id": "81a437911d8651103f1b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/81a437911d8651103f1b__gsv-pittsburgh-3861-CurbRamp.png",
+    "sha256": "6ee8b58167334aef1304a0e1e3bf0e520de49d6155ff48d6da15842989e5ab39"
+  },
+  {
+    "sample_id": "81f988bd652beecaeb32",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/81f988bd652beecaeb32__gsv-pittsburgh-6725-SurfaceProblem.png",
+    "sha256": "f2aaa0d0448096a897e5155b7b6c70a77cf1e7a8eb65aba3263b7e67cf1234b9"
+  },
+  {
+    "sample_id": "828ef572f4f359fee9fd",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/828ef572f4f359fee9fd__gsv-pittsburgh-3024-CurbRamp.png",
+    "sha256": "1c2560b36b4b0eb43c8854b2f5a65dbb53d4c6db06d581834f3aed47520afcbe"
+  },
+  {
+    "sample_id": "83158c699ed063af64bf",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/83158c699ed063af64bf__2026-10-29-164631_hyprshot.png",
+    "sha256": "9976b1d054f668d20d80410194b817aa8359fc1197df67137474d904b7017758"
+  },
+  {
+    "sample_id": "836d91876bce826f7282",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/836d91876bce826f7282__2026-10-29-165151_hyprshot.png",
+    "sha256": "e4e9025a6b4cf5597ba7a07e55dbd32a7c3e5b90f6e9580ffd82fedb60967aa2"
+  },
+  {
+    "sample_id": "85eb48b7ae8b21f0875c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/85eb48b7ae8b21f0875c__gsv-pittsburgh-8975-no_obstacles.png",
+    "sha256": "baf8f3a3e5fbf702bdd8cb65d32cd2d43ca297ba4cb6453f539e056bb8f32430"
+  },
+  {
+    "sample_id": "86a042c360a7b5025607",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/86a042c360a7b5025607__gsv-pittsburgh-6358-SurfaceProblem.png",
+    "sha256": "bf60e57ae6fb889fdc31d97c0987bb28a6ecd9b6c748390025e63a6797ddf03a"
+  },
+  {
+    "sample_id": "86d9af143e0652c40024",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/86d9af143e0652c40024__gsv-pittsburgh-9264-CurbRamp.png",
+    "sha256": "8dda7165bb577e44ea996f7a3a3675ab1a79ac4c38ba8672bc3050970de85d49"
+  },
+  {
+    "sample_id": "871a5f12ea5eb1bacd0a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/871a5f12ea5eb1bacd0a__gsv-pittsburgh-15479-CurbRamp.png",
+    "sha256": "4d6839ffe44d53ecd683a5d1301e3c5836bb2100eeb86ca471cc82f6943f4743"
+  },
+  {
+    "sample_id": "87a61e2a3fb377884d75",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/87a61e2a3fb377884d75__gsv-pittsburgh-12635-no_obstacles.png",
+    "sha256": "36360bacc0ecfbd406f0420523b054a922f8950aa696f559916ced80f5283c0e"
+  },
+  {
+    "sample_id": "87c397a9fa9bc9b324a9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/87c397a9fa9bc9b324a9__gsv-pittsburgh-3819-CurbRamp.png",
+    "sha256": "29d54bda5b2caaf3f52d67641a04bf08df37e74643adc077a4d0c243ae7fc8c7"
+  },
+  {
+    "sample_id": "889a7bc8ee0f28a510c8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/889a7bc8ee0f28a510c8__gsv-pittsburgh-19715-Obstacle.png",
+    "sha256": "44f3eedaeceda764e58418b3dceed4aa01b0c82e5f2b189d742783a1453d89a1"
+  },
+  {
+    "sample_id": "88d2f38e516eaafc360d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/88d2f38e516eaafc360d__2026-10-29-164022_hyprshot.png",
+    "sha256": "9d121fc905eca63522098091a6439f374340847c2f2f3f69b9b2dd0ef176fa56"
+  },
+  {
+    "sample_id": "896beeb0b59085bf70ec",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/896beeb0b59085bf70ec__gsv-pittsburgh-3112-CurbRamp.png",
+    "sha256": "c5b9a3a258812e9a8711b7b417f2393f64abaf984a5aaaeb61150830ebaaf61d"
+  },
+  {
+    "sample_id": "899f4be2bae755307e1f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/899f4be2bae755307e1f__gsv-pittsburgh-13982-SurfaceProblem.png",
+    "sha256": "a99c4a8101cb759a29229171c0836d70448f58bc4c9d3c82589a130c94594566"
+  },
+  {
+    "sample_id": "8a48c567bddb4b810454",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8a48c567bddb4b810454__gsv-pittsburgh-8636-SurfaceProblem.png",
+    "sha256": "d9f0b18320379d7ca953cc303887b48303fcd86df25fe45d17017c00aab0057a"
+  },
+  {
+    "sample_id": "8ac1b8436097eb5b8325",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8ac1b8436097eb5b8325__gsv-pittsburgh-166-CurbRamp.png",
+    "sha256": "df6549f6cdd3a055e4ba0d1e32f0d99526aed6bffd9ada7953f034d0452ed157"
+  },
+  {
+    "sample_id": "8ada3327c7049b7041e7",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8ada3327c7049b7041e7__gsv-pittsburgh-14963-CurbRamp.png",
+    "sha256": "1914d6f9258583dd9baa74b5376919fa6ebd7050924766f5bdaf2f8a65e6d83f"
+  },
+  {
+    "sample_id": "8b003f6b81183f9b3213",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/8b003f6b81183f9b3213__gsv-pittsburgh-16251-CurbRamp.png",
+    "sha256": "9649a6dc755714a53f8a8de3dc7a18036bda485d73dfeb98587264cd08dc332f"
+  },
+  {
+    "sample_id": "8b0b6f46ae8721452d66",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8b0b6f46ae8721452d66__gsv-pittsburgh-7960-no_obstacles.png",
+    "sha256": "b43d8caa1fe481ff231cb599e224e7b91377cdb8956909d73d1bd084315f0a79"
+  },
+  {
+    "sample_id": "8c5b24be42decc3f5f75",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8c5b24be42decc3f5f75__gsv-pittsburgh-12646-CurbRamp.png",
+    "sha256": "a7e12af0a5e7cd6ca6aca7aa79f81354106a45bb8f0102d72d4c24b0510888b0"
+  },
+  {
+    "sample_id": "8ca5e59e45a13b04dd53",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8ca5e59e45a13b04dd53__gsv-pittsburgh-8584-CurbRamp.png",
+    "sha256": "3a440416c7e6706d79b08f92bd69527897e00d1ee2fabeafee01b8c2dcd42eba"
+  },
+  {
+    "sample_id": "8d27146aa3a4f22dbe36",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8d27146aa3a4f22dbe36__gsv-pittsburgh-17419-no_obstacles.png",
+    "sha256": "2826b5dbb02b45a96607179f83e6ede904070662521245b46700239783c7f4a2"
+  },
+  {
+    "sample_id": "8d547fd455c337327c0a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8d547fd455c337327c0a__gsv-pittsburgh-11972-SurfaceProblem.png",
+    "sha256": "3ceefc2b586ee6d578369c410b98a97b23d8f159bce8dc5a2dcda562a9b238e3"
+  },
+  {
+    "sample_id": "8d69b542283dc7eb06ed",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8d69b542283dc7eb06ed__gsv-pittsburgh-382-Obstacle.png",
+    "sha256": "141c0260e59fbc141fa4d49fb4559012fcb6e787f241c1c89ae89f5cd365b097"
+  },
+  {
+    "sample_id": "8d9c46a77fe313ebf241",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8d9c46a77fe313ebf241__2026-10-29-163624_hyprshot.png",
+    "sha256": "ea5abf751737fe03525d855befb072f8c25290bb324feeafc3fa46334df197ac"
+  },
+  {
+    "sample_id": "8d9f3a29aff3c1b2223a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8d9f3a29aff3c1b2223a__gsv-pittsburgh-3039-SurfaceProblem.png",
+    "sha256": "2f2dc8ca8bd66970820e8a560e87519cff71f8d4d7371240344e141c553450c3"
+  },
+  {
+    "sample_id": "8e1603786b52d2d6b861",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/8e1603786b52d2d6b861__gsv-pittsburgh-11184-Obstacle.png",
+    "sha256": "05592855c2c046f846912b08544b106561697bf984c4a06d72816577c52cfc24"
+  },
+  {
+    "sample_id": "8e64d96aa63e30f2c528",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/8e64d96aa63e30f2c528__gsv-pittsburgh-8529-CurbRamp.png",
+    "sha256": "b2726cdeafd5b306f54a8b8838aa91da68c73bbddd0adfdd34220ebfe524c3a9"
+  },
+  {
+    "sample_id": "8fb130a6b5a3f9a09589",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/8fb130a6b5a3f9a09589__gsv-pittsburgh-5886-SurfaceProblem.png",
+    "sha256": "4d8891a451fb1d717e054e853adfe58c36fb75055fa64953cf5ca9a75bc2514c"
+  },
+  {
+    "sample_id": "8ff5d897dcba048274ba",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/8ff5d897dcba048274ba__gsv-pittsburgh-14734-SurfaceProblem.png",
+    "sha256": "639313aad8d22087952cfdf6c5d07652c7bd38bc45229b60873274d157a5d0e6"
+  },
+  {
+    "sample_id": "91514b5bab239fc4bbbc",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/91514b5bab239fc4bbbc__2026-10-29-164847_hyprshot.png",
+    "sha256": "167434998c584eed2c4c2c5d9feab940412b8da248295208f0aabf3f2f974d64"
+  },
+  {
+    "sample_id": "916bc6af87b72978e5b0",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/916bc6af87b72978e5b0__2026-10-29-165335_hyprshot.png",
+    "sha256": "421389f875a99216c597f51bfb10c6fbd96a37a2bd6f65b800a8e94b4f92e1b8"
+  },
+  {
+    "sample_id": "919874d0dace7e5d3b26",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/919874d0dace7e5d3b26__2026-10-29-163903_hyprshot.png",
+    "sha256": "12c5128e137e4d127f831294f78d8a2e7e5954fdac2f232da54e749203ea8623"
+  },
+  {
+    "sample_id": "9323b4c6b0669aa7f519",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/9323b4c6b0669aa7f519__gsv-pittsburgh-1881-SurfaceProblem.png",
+    "sha256": "4d1243e7072430e437e96040acb7a1e2b6d5c037d6c7895031c213de1c1b7bc9"
+  },
+  {
+    "sample_id": "93a951dba60dab81a2d9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/93a951dba60dab81a2d9__gsv-pittsburgh-7527-CurbRamp.png",
+    "sha256": "f72289de65b63298bbc5537f045524b00cc2da0230db8b065464fbad8e217399"
+  },
+  {
+    "sample_id": "944b7bde780f1ca0896c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/944b7bde780f1ca0896c__gsv-pittsburgh-16454-CurbRamp.png",
+    "sha256": "2ad5160495a7c89620493e2267490825c99450bb3bd1b1ceeb5cdf3b87697da5"
+  },
+  {
+    "sample_id": "9577e138f962c6ea6704",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/9577e138f962c6ea6704__gsv-pittsburgh-11980-SurfaceProblem.png",
+    "sha256": "8c6d79c32437612af4e2b57bf429002703b4e65420ec9503862c51ebd075f1d0"
+  },
+  {
+    "sample_id": "959afeaf063a8fad4bcf",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/959afeaf063a8fad4bcf__gsv-pittsburgh-15960-CurbRamp.png",
+    "sha256": "7a1e53e7efc65ad8803dd0f80f7dc81c67cc9e5474010c4b6844fa8bc39e9470"
+  },
+  {
+    "sample_id": "95a1ef8a49b1d8ffab6f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/95a1ef8a49b1d8ffab6f__gsv-pittsburgh-11175-SurfaceProblem.png",
+    "sha256": "9942ca5dbecf6803a99a39a6de4781c465134a37ae425f2262d5095244758531"
+  },
+  {
+    "sample_id": "95b7afed1c8825c31822",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/95b7afed1c8825c31822__2026-10-29-163533_hyprshot.png",
+    "sha256": "aab7ab6e36a24a955f8b5da13697c6096f8d00d792301596d6e3a3fc41a8bdb5"
+  },
+  {
+    "sample_id": "967f63000ef64c109ce1",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/967f63000ef64c109ce1__gsv-pittsburgh-46-SurfaceProblem.png",
+    "sha256": "8e211ce3983769092d5aa80d6358bc18e69b2c39d3f3c635f81a438199d39d13"
+  },
+  {
+    "sample_id": "969b2cc7365d6689d01f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/969b2cc7365d6689d01f__gsv-pittsburgh-10129-CurbRamp.png",
+    "sha256": "a357aeb1446f486818002e0ee2b5765886e43f3f4635c66c24f22bad8b7dd429"
+  },
+  {
+    "sample_id": "96b4b427354259e0f754",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/96b4b427354259e0f754__gsv-pittsburgh-6114-SurfaceProblem.png",
+    "sha256": "a05759c62358e45a9d3ba3485f8dd089b56f491f7a4d1a208749e8ed8216f7ac"
+  },
+  {
+    "sample_id": "971007e139db3e60f1a8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/971007e139db3e60f1a8__gsv-pittsburgh-9240-CurbRamp.png",
+    "sha256": "801af971a5cce9b849e9db3adad5c8ebab1e1e05a12db14516637c2a0b62bea1"
+  },
+  {
+    "sample_id": "971673ed4f79fca2f440",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/971673ed4f79fca2f440__gsv-pittsburgh-5652-SurfaceProblem.png",
+    "sha256": "a90a4259df27f0448adbd325cae20b736c769fb4636f2e25f3e8ed2334cc620b"
+  },
+  {
+    "sample_id": "9851a34c368059176b56",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/9851a34c368059176b56__gsv-pittsburgh-8517-CurbRamp.png",
+    "sha256": "55d7ff797c14c856ef46230d442bee9b8b515cb55e1bd54f2ab7049ad0752bd9"
+  },
+  {
+    "sample_id": "987c80d7d69143cd6a03",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/987c80d7d69143cd6a03__gsv-pittsburgh-15399-CurbRamp.png",
+    "sha256": "77186480347181722a551762236f96e1f71600560ab419a2ba97e48bcb6a9d6a"
+  },
+  {
+    "sample_id": "9881c727ccaf98f0a216",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/9881c727ccaf98f0a216__gsv-pittsburgh-14966-SurfaceProblem.png",
+    "sha256": "d96542fcf7e9e69f5816146190486c89bd8925a5a06ba3b866ad4c2f51e7e949"
+  },
+  {
+    "sample_id": "99d812040902cd96bf2b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/99d812040902cd96bf2b__gsv-pittsburgh-4437-CurbRamp.png",
+    "sha256": "4c2042ca9533524b8c0bddc76ed4f1f50ff249acd6e4418870fd514864b63989"
+  },
+  {
+    "sample_id": "9a256e16a11f0a0fa615",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/9a256e16a11f0a0fa615__gsv-pittsburgh-6665-SurfaceProblem.png",
+    "sha256": "259f706e5ee426e61345b319b7b317e14874501dd43ba7a939d93184e58e1391"
+  },
+  {
+    "sample_id": "9aab0b8e20cf2ad3a250",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/9aab0b8e20cf2ad3a250__2026-10-29-163823_hyprshot.png",
+    "sha256": "9e9f4dba08b2c3d6dd8f09b1669666269790097a6a5aa81c3f5785af3516d70d"
+  },
+  {
+    "sample_id": "9b223c396b47b702ef94",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/9b223c396b47b702ef94__gsv-pittsburgh-5553-CurbRamp.png",
+    "sha256": "ad1b4be2b7d146ddedd7db01ab73377e4de190b6bcdfe7db6926931c2787a640"
+  },
+  {
+    "sample_id": "9bc798d8ecab38f61233",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/9bc798d8ecab38f61233__gsv-pittsburgh-15417-CurbRamp.png",
+    "sha256": "7d174413cde4a542931675dc8ca404184c5447a973fecb5ecfe2f8b434fb79c6"
+  },
+  {
+    "sample_id": "9bcce464f1649271e33a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/9bcce464f1649271e33a__gsv-pittsburgh-8429-SurfaceProblem.png",
+    "sha256": "943295610ed70034abcedd739eef965fdc8ba79717a7a36ad3d255d9b8992ade"
+  },
+  {
+    "sample_id": "9be5e116548ae00d4325",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/9be5e116548ae00d4325__gsv-pittsburgh-21993-Obstacle.png",
+    "sha256": "3a85e7ca1d573d1c2692104a00ae5fe0684396ef04afd44a12844dee72e16bf2"
+  },
+  {
+    "sample_id": "9c04dd3d0d485daea9f7",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/9c04dd3d0d485daea9f7__gsv-pittsburgh-13757-no_obstacles.png",
+    "sha256": "42b00c06fd2bf03f236906cdbc737a9e3992dac453f66f6702c5d80bb10355b3"
+  },
+  {
+    "sample_id": "9c44d6dfdc58cadf3af4",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/9c44d6dfdc58cadf3af4__gsv-pittsburgh-1983-CurbRamp.png",
+    "sha256": "649352e45bae3debb376048bf6f8e1e5a4228e403dda22211172a43e1a393336"
+  },
+  {
+    "sample_id": "9dc6c4759fe01ecbf5cc",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/9dc6c4759fe01ecbf5cc__gsv-pittsburgh-2792-SurfaceProblem.png",
+    "sha256": "ff7ba0726ac8847a1b280f049c07e31c43e03cc993fdfa6711344497c9ebae39"
+  },
+  {
+    "sample_id": "9e1f1bbfad7be106e485",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/9e1f1bbfad7be106e485__gsv-pittsburgh-158-CurbRamp.png",
+    "sha256": "da274c1c5bcb7e1810f4d2eb0c598670f8d6a98e70daa5b00c86ca34b91e88c5"
+  },
+  {
+    "sample_id": "9ebb5094b084bc852b1b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/9ebb5094b084bc852b1b__gsv-pittsburgh-17138-Crosswalk.png",
+    "sha256": "05d4f030d5c5cd44eb78a53c228f943622caecc59778c33527ab066510b53517"
+  },
+  {
+    "sample_id": "a07bdc43e610688b4974",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/a07bdc43e610688b4974__gsv-pittsburgh-14962-CurbRamp.png",
+    "sha256": "1914d6f9258583dd9baa74b5376919fa6ebd7050924766f5bdaf2f8a65e6d83f"
+  },
+  {
+    "sample_id": "a195573ad63f713d1638",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/a195573ad63f713d1638__gsv-pittsburgh-4486-SurfaceProblem.png",
+    "sha256": "f0dbef7dec816dd32e6e61d5d6af7ba65b97df0b3c59c6269511417eba4d5024"
+  },
+  {
+    "sample_id": "a242cbf92bad86727bd6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/a242cbf92bad86727bd6__gsv-pittsburgh-8652-SurfaceProblem.png",
+    "sha256": "ebbaa4b38d5de65ad29e43be4b4e8ea7328e93a13b1f42e5b8766f50ee000eaf"
+  },
+  {
+    "sample_id": "a50a8db74afe89f19b1f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/a50a8db74afe89f19b1f__gsv-pittsburgh-159-CurbRamp.png",
+    "sha256": "da274c1c5bcb7e1810f4d2eb0c598670f8d6a98e70daa5b00c86ca34b91e88c5"
+  },
+  {
+    "sample_id": "a518d7b78abd57ac2707",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/a518d7b78abd57ac2707__gsv-pittsburgh-14878-CurbRamp.png",
+    "sha256": "aae43effbfe242b9af2dd4b2a77a90056ea3fd734c28621657c9d6b78b63a36f"
+  },
+  {
+    "sample_id": "a7023a7462f8bcf5b869",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/a7023a7462f8bcf5b869__2026-10-29-164222_hyprshot.png",
+    "sha256": "cd0774c9e6ca11bb45ee45ea5ef63446d851de3ef7f4b6c21a725b85e12791ca"
+  },
+  {
+    "sample_id": "a757db5ecb5aa04a7360",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/a757db5ecb5aa04a7360__gsv-pittsburgh-181-CurbRamp.png",
+    "sha256": "9db4f266cb99f87635c15989c045e2029c6be0ff22a408313deecd91ee5013d9"
+  },
+  {
+    "sample_id": "a79878b4986690acbfa7",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/a79878b4986690acbfa7__gsv-pittsburgh-157-CurbRamp.png",
+    "sha256": "43547095c751a9f8b9ab326afb7f292db8aa6c2fceacc594a3ca99c784f0c463"
+  },
+  {
+    "sample_id": "a79a24c235245f8e485c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/a79a24c235245f8e485c__gsv-pittsburgh-6115-SurfaceProblem.png",
+    "sha256": "a05759c62358e45a9d3ba3485f8dd089b56f491f7a4d1a208749e8ed8216f7ac"
+  },
+  {
+    "sample_id": "a7c58347d72ae3df3009",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/a7c58347d72ae3df3009__gsv-pittsburgh-15823-no_obstacles.png",
+    "sha256": "b8d00f4c72903214edbe73cf3dda881011a5794c657e90c5c955bb1f8d8ff5f4"
+  },
+  {
+    "sample_id": "a8ac2c0cd8cb3ed6423d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/a8ac2c0cd8cb3ed6423d__gsv-pittsburgh-4321-SurfaceProblem.png",
+    "sha256": "91cb98f9ca9d1922631a0b6448fe4198c3e7d686e02d995985e430d868e1f868"
+  },
+  {
+    "sample_id": "aa2ac7ebf28d0bbe8152",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/aa2ac7ebf28d0bbe8152__2026-10-29-164446_hyprshot.png",
+    "sha256": "7a0bc1b9e14e1d1ce330342208f0a385925e9dc9dda532694e71b3379eb49fa8"
+  },
+  {
+    "sample_id": "ab789ec580e1d75726b5",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/ab789ec580e1d75726b5__gsv-pittsburgh-14902-CurbRamp.png",
+    "sha256": "dde50b545f75287e9296fb1acc0f684e07ec53485e1874ced45d8ccd79101b9f"
+  },
+  {
+    "sample_id": "acb61d22acbd7204f69d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/acb61d22acbd7204f69d__gsv-pittsburgh-12815-no_obstacles.png",
+    "sha256": "d6496dd64fe0d1a8f7a5c3b1a4b21d5cc1f1ea1367a91efa4741e8e59531129b"
+  },
+  {
+    "sample_id": "ae2af75a129deed0cdd2",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/ae2af75a129deed0cdd2__gsv-pittsburgh-21437-Obstacle.png",
+    "sha256": "c0a336b1e8cedbff338da98091dc88f1e809a57e21a820ca7e9545ff11c180d7"
+  },
+  {
+    "sample_id": "aea90481cc62af0f98c7",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/aea90481cc62af0f98c7__gsv-pittsburgh-11339-SurfaceProblem.png",
+    "sha256": "f24022b68f19e6026a8cf7256a1b4854e0eccf51a628d4ce8e2364c95e8ffdda"
+  },
+  {
+    "sample_id": "afcdf2970c5dee508011",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/afcdf2970c5dee508011__gsv-pittsburgh-10132-CurbRamp.png",
+    "sha256": "1ac436f3f32b92d0ae94abef544804aac474efa8f4771179ec6b4e253f76d1cf"
+  },
+  {
+    "sample_id": "b00a28e629da21fd9d3c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/b00a28e629da21fd9d3c__gsv-pittsburgh-13778-SurfaceProblem.png",
+    "sha256": "64ca6ea0103ba8ed2a4045b04e00fa81b4db0cdde509a87b46bcee69d6b0b461"
+  },
+  {
+    "sample_id": "b0cae6b2d8bd0d3d1501",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/b0cae6b2d8bd0d3d1501__gsv-pittsburgh-5118-SurfaceProblem.png",
+    "sha256": "22fbc1e9810100a558c16f247af5ddb2af2249aa88d2477c340426f31a8def1e"
+  },
+  {
+    "sample_id": "b1b68872ce82aa204d8b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/b1b68872ce82aa204d8b__gsv-pittsburgh-9986-CurbRamp.png",
+    "sha256": "7940b228cf221cc7a05f5d6e65838e3ac5eccf56c6dddfff58c35c9125ca2ad8"
+  },
+  {
+    "sample_id": "b1eaffde0196c4dad3e8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/b1eaffde0196c4dad3e8__gsv-pittsburgh-6586-CurbRamp.png",
+    "sha256": "d8c5506472880489e8ea905ea329b39796ebbcb71dc7312ac96e9d6dcf405cc8"
+  },
+  {
+    "sample_id": "b21cfb421623d330e4de",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/b21cfb421623d330e4de__gsv-pittsburgh-4304-SurfaceProblem.png",
+    "sha256": "e9c075338d07e96294616247df47d752f9791ae2760140ca910fe61ce2f04743"
+  },
+  {
+    "sample_id": "b25db5b8e974dc6689f6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/b25db5b8e974dc6689f6__gsv-pittsburgh-5837-SurfaceProblem.png",
+    "sha256": "0917b984ce376f2a17775f7aab3d07a122fd405ccb0d42fffe1a7c58a89d4672"
+  },
+  {
+    "sample_id": "b2bebe13b859ecc817a3",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/b2bebe13b859ecc817a3__gsv-pittsburgh-6666-CurbRamp.png",
+    "sha256": "259f706e5ee426e61345b319b7b317e14874501dd43ba7a939d93184e58e1391"
+  },
+  {
+    "sample_id": "b3d2fbd1ce29ebf0685f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/b3d2fbd1ce29ebf0685f__2026-10-29-164307_hyprshot.png",
+    "sha256": "87ffce617ca670d44866c69e96275f9613304d8d73cd08a709e0d8a0b33c991a"
+  },
+  {
+    "sample_id": "b5bc6cc6d6a7ca0ab4b2",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/b5bc6cc6d6a7ca0ab4b2__gsv-pittsburgh-16135-CurbRamp.png",
+    "sha256": "0857571298139c5e3541a884b1a94de1f3f5c87f2349a399a747e7615b0b50e3"
+  },
+  {
+    "sample_id": "b5c948525e5fe1f8cdcf",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/b5c948525e5fe1f8cdcf__gsv-pittsburgh-6082-SurfaceProblem.png",
+    "sha256": "2ab3fab08e65c8bdcbd8e5a7936eca5f6a6c11b2a17095fded77974b71d007f8"
+  },
+  {
+    "sample_id": "b8321645ec89712df32d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/b8321645ec89712df32d__gsv-pittsburgh-8607-Obstacle.png",
+    "sha256": "8ef44752f55af9d1a823aa790d7d30a77833a35ba3c7be203c59250146979536"
+  },
+  {
+    "sample_id": "b8853f99fcc292d775a8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/b8853f99fcc292d775a8__gsv-pittsburgh-9779-no_obstacles.png",
+    "sha256": "38f8773b93cca9a520ec8334ce50e9025d294277712d0e204b289499bedf0a82"
+  },
+  {
+    "sample_id": "b9141013567e5b3dfa60",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/b9141013567e5b3dfa60__gsv-pittsburgh-16460-CurbRamp.png",
+    "sha256": "a8b4d1a892fda43002086c4eca7578883ed8b77d398354b7bb0400e95dad57d3"
+  },
+  {
+    "sample_id": "b954c06d30a78c30877c",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/b954c06d30a78c30877c__gsv-pittsburgh-3943-CurbRamp.png",
+    "sha256": "0c31b3ef64a151f8beb1666c31a4592d1d024d0730ef2ca82e7e4f889b22a33e"
+  },
+  {
+    "sample_id": "b954cd076975f864dff2",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/b954cd076975f864dff2__gsv-pittsburgh-185-CurbRamp.png",
+    "sha256": "23804fe90f1ed03e235aebcb5b5c69a8fa4fa6f1e862d3d6706e465e287a2b7e"
+  },
+  {
+    "sample_id": "ba2886fafa36921fd76f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ba2886fafa36921fd76f__gsv-pittsburgh-5660-SurfaceProblem.png",
+    "sha256": "e4788c3c8e1744f267db388247a91228041e464ac04511cb206175688e50984c"
+  },
+  {
+    "sample_id": "baf11415a996e09938fe",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/baf11415a996e09938fe__gsv-pittsburgh-10585-SurfaceProblem.png",
+    "sha256": "f967b0ecc7c9603c047b5ff95db21bf5ec437cd58f1731b74a867b3094cf6410"
+  },
+  {
+    "sample_id": "bb534fabf6496f2d5372",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/bb534fabf6496f2d5372__gsv-pittsburgh-16055-CurbRamp.png",
+    "sha256": "431af2abd8aedeebe992d8ac0238576352e6f672ac2aaf04dc401a7f6df1ad04"
+  },
+  {
+    "sample_id": "bc287f6f22fe5bb385d9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/bc287f6f22fe5bb385d9__2026-10-29-163848_hyprshot.png",
+    "sha256": "d83b06053c30e755a9853c51471eebbc1364333378e7e684a2935b18f8ac55cc"
+  },
+  {
+    "sample_id": "bd45234bc959f725eace",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/bd45234bc959f725eace__gsv-pittsburgh-6684-CurbRamp.png",
+    "sha256": "b057ce3771a66fae43a37c91c76b5b38daafe8059b62be8dcbd23723fe3d766d"
+  },
+  {
+    "sample_id": "c0fc8449220651af8d29",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c0fc8449220651af8d29__gsv-pittsburgh-140-SurfaceProblem.png",
+    "sha256": "912bbb0e4187621d05ef8a064ad87411588a31eb574ab419c03e40ff79a48872"
+  },
+  {
+    "sample_id": "c12f22266128f7fd0c4d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c12f22266128f7fd0c4d__2026-10-29-163606_hyprshot.png",
+    "sha256": "3449cad6c11ee416f75a82b68b46aaa057d98180fc91c7aa5edc482232ba67b4"
+  },
+  {
+    "sample_id": "c17eff90cf8d64dd8c8a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c17eff90cf8d64dd8c8a__gsv-pittsburgh-15328-CurbRamp.png",
+    "sha256": "5565b1bde5a884c01f9b7856fb94ddd8595135e2e4bb88389e665c967cc7c785"
+  },
+  {
+    "sample_id": "c25c262991870d15bd86",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c25c262991870d15bd86__gsv-pittsburgh-5477-CurbRamp.png",
+    "sha256": "51b1fdd113c18985227a7482527f10e4d25e65cd138d81a7d5819291758f8c5d"
+  },
+  {
+    "sample_id": "c2910bae4d5b64d43e80",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c2910bae4d5b64d43e80__2026-10-29-164419_hyprshot.png",
+    "sha256": "296ae132d6dd748c14d2d981a506c6ecbfa0229c7e6c1d419fb0c878437984c2"
+  },
+  {
+    "sample_id": "c468db2574b28ba1e7b8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c468db2574b28ba1e7b8__gsv-pittsburgh-14942-no_obstacles.png",
+    "sha256": "bb27373f9498b77702b69998961fae315eff725f924591e798f029059c501bfa"
+  },
+  {
+    "sample_id": "c4f21a44e57c67b4e1e2",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c4f21a44e57c67b4e1e2__gsv-pittsburgh-2832-SurfaceProblem.png",
+    "sha256": "cbe6515be783087f77626ca554aa636db791f262702c5396bf5b9eaf87aa6670"
+  },
+  {
+    "sample_id": "c53ed71c939c2bab2868",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c53ed71c939c2bab2868__gsv-pittsburgh-18880-no_obstacles.png",
+    "sha256": "a378091ad58f3d4dce03018a6c29656ff5724ba213091a962bba014caf62d2af"
+  },
+  {
+    "sample_id": "c5a6ee215b275ebebb3a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c5a6ee215b275ebebb3a__gsv-pittsburgh-11130-no_obstacles.png",
+    "sha256": "491386d81cff0e29c420b807ec6193f045a3942410b8c5b557c1e69f3ead5127"
+  },
+  {
+    "sample_id": "c6609045ef08d44480e1",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/c6609045ef08d44480e1__gsv-pittsburgh-2627-CurbRamp.png",
+    "sha256": "0fdaf47f5a1b269c3fc3199f473bd26163adcaac0c68db64fc5879988d874496"
+  },
+  {
+    "sample_id": "c67935a1ff5df1c36604",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c67935a1ff5df1c36604__2026-10-29-163936_hyprshot.png",
+    "sha256": "3388b454481c8de0d7aab035e65afb5b453d4e67324c127ca8f945d350430bab"
+  },
+  {
+    "sample_id": "c68af880a7da29300d38",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c68af880a7da29300d38__gsv-pittsburgh-21110-no_obstacles.png",
+    "sha256": "499427e8c1bdb06465e7dbd0de584acbb811e4adb097b219d34cdd5eaa261859"
+  },
+  {
+    "sample_id": "c734fc8ac2ff776b2e93",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c734fc8ac2ff776b2e93__gsv-pittsburgh-12801-CurbRamp.png",
+    "sha256": "15cf713e8206d1a5cd22b3f0f73a880210c53cce892e0d78b73ec9cb7f2347dc"
+  },
+  {
+    "sample_id": "c7c87aff88f014706f75",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/c7c87aff88f014706f75__gsv-pittsburgh-14511-Obstacle.png",
+    "sha256": "c462a61bda2e0a91bbfccfc018ff1f4cfec4fe6f72f2007ae8691e28f590477e"
+  },
+  {
+    "sample_id": "c8411075755baecf36b8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/c8411075755baecf36b8__gsv-pittsburgh-12438-SurfaceProblem.png",
+    "sha256": "d07808601dc2f528be819f308f968745298a1264da840a05674c832414c1d762"
+  },
+  {
+    "sample_id": "c8529598c1365e37bb92",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/c8529598c1365e37bb92__gsv-pittsburgh-9791-SurfaceProblem.png",
+    "sha256": "e3873a83869d15bc7ba0e7ac81f4438a62a365f14fd0ee57fdb230e30da696e2"
+  },
+  {
+    "sample_id": "ca251351af8e111ffb10",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ca251351af8e111ffb10__gsv-pittsburgh-1935-SurfaceProblem.png",
+    "sha256": "1b46c384fbf8e78099ee33fc9948613b2821c9105781e0e32898fe5edd53b09f"
+  },
+  {
+    "sample_id": "ca99e32f321b138df75e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ca99e32f321b138df75e__gsv-pittsburgh-15968-Obstacle.png",
+    "sha256": "647fabb4c7c5940c407c30aa220fdfe5a7fec558327acc6dd5ac205865db5849"
+  },
+  {
+    "sample_id": "caec38857d75b5f04698",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/caec38857d75b5f04698__gsv-pittsburgh-10467-CurbRamp.png",
+    "sha256": "16b5433578576f95acc0b17fd959bd6db534b82d7809af0c5dd5907ad437bac6"
+  },
+  {
+    "sample_id": "cb3958a7ce368b94a9d9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/cb3958a7ce368b94a9d9__gsv-pittsburgh-9838-SurfaceProblem.png",
+    "sha256": "4417e6424ab799f29e370497c96340a1402fc9ae91dc2871a8f29eaa3c0fd164"
+  },
+  {
+    "sample_id": "cbedac60554f772972cd",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/cbedac60554f772972cd__2026-10-29-164650_hyprshot.png",
+    "sha256": "4cc49020c055b9265aa34f3f23a6076bc1e51cd4e7868ff085316cfcf6d6802e"
+  },
+  {
+    "sample_id": "ccfb35b2870fd6e56703",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ccfb35b2870fd6e56703__gsv-pittsburgh-1338-CurbRamp.png",
+    "sha256": "649d5f332f3047717796ebc44d15eb7f8c34616423f01385b243055d0c5a95cf"
+  },
+  {
+    "sample_id": "cd0e8f8540554456a7ae",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/cd0e8f8540554456a7ae__gsv-pittsburgh-15288-CurbRamp.png",
+    "sha256": "10e12a014361cf0b23afccf57ec682b32d95cf6341396b58610e49c5e48974e4"
+  },
+  {
+    "sample_id": "ce675f982d90074f7429",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ce675f982d90074f7429__gsv-pittsburgh-5297-CurbRamp.png",
+    "sha256": "69cb3925a7a454564814bf5c30c38bcd6078c55247a31aca5302f06f1d48b1c6"
+  },
+  {
+    "sample_id": "cf1f87d6de31d4984ffe",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/cf1f87d6de31d4984ffe__gsv-pittsburgh-17901-no_obstacles.png",
+    "sha256": "62fd46041383f3461074e45498ee6d4dc75d869cf0a9aaff7c9522c505d0ff91"
+  },
+  {
+    "sample_id": "cf7e1386cdca56d1981f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/cf7e1386cdca56d1981f__gsv-pittsburgh-3264-CurbRamp.png",
+    "sha256": "3b2540afded2a0cdf9547dcb5884075017d953b20b3a2326b20af7510841e906"
+  },
+  {
+    "sample_id": "cf92f25f6f5968556c2f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/cf92f25f6f5968556c2f__gsv-pittsburgh-8642-CurbRamp.png",
+    "sha256": "18965fa3ebf369f8123ecc2ee1e66f2aa6f85c2fc81e42c56f94a567932ddb76"
+  },
+  {
+    "sample_id": "cff69291eed0f954a3ee",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/cff69291eed0f954a3ee__gsv-pittsburgh-8629-SurfaceProblem.png",
+    "sha256": "db758b5775033e73c35d90c3fd394a9eafe810f9e21fedd3c2b68d4146a526b2"
+  },
+  {
+    "sample_id": "d088642758c188b2f90a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/d088642758c188b2f90a__gsv-pittsburgh-16255-CurbRamp.png",
+    "sha256": "0aa7034e0edee2246e23191d3c6340aa6c788203a4a18310e20540af9ddcd62d"
+  },
+  {
+    "sample_id": "d0de917ca5e7421793ad",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/d0de917ca5e7421793ad__gsv-pittsburgh-6072-SurfaceProblem.png",
+    "sha256": "d2c410e0eae97d5e9700fb5097d7e3a65469702a0dcebcf122497025253cfc61"
+  },
+  {
+    "sample_id": "d11ba28fe7074053bcca",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/d11ba28fe7074053bcca__gsv-pittsburgh-14090-SurfaceProblem.png",
+    "sha256": "2a97eeb3fc404815fc4cfd924973e905272d6900f0b4272f96d9f3b9fa1101b7"
+  },
+  {
+    "sample_id": "d25dd9c2014188cd1de4",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/d25dd9c2014188cd1de4__gsv-pittsburgh-6070-SurfaceProblem.png",
+    "sha256": "d2c410e0eae97d5e9700fb5097d7e3a65469702a0dcebcf122497025253cfc61"
+  },
+  {
+    "sample_id": "d3004e4d604e94cc3331",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/d3004e4d604e94cc3331__gsv-pittsburgh-7897-SurfaceProblem.png",
+    "sha256": "1308df2a1bede3e2dc2b6758078af99d84bf6a58f8cd098558c14de8e1387ce6"
+  },
+  {
+    "sample_id": "d57dd709cf91989746f8",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/d57dd709cf91989746f8__gsv-pittsburgh-5649-SurfaceProblem.png",
+    "sha256": "b5ad0d64614392573606ca2b1ae63bd226aeadccac408e78b9e7eaa0b1b46a27"
+  },
+  {
+    "sample_id": "d6bd05a5321e37cfa051",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/d6bd05a5321e37cfa051__gsv-pittsburgh-3137-CurbRamp.png",
+    "sha256": "b6f1e80515dee008f868bd175e52f2834cf4b65e76a3a19257864f210cd5cfe0"
+  },
+  {
+    "sample_id": "d9098b36e5c0d868db52",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/d9098b36e5c0d868db52__gsv-pittsburgh-2027-CurbRamp.png",
+    "sha256": "9873749881336110fb6df19a940bc5136723750d58a7771cc618d818ff1df869"
+  },
+  {
+    "sample_id": "da2715e30606deb05a8f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/da2715e30606deb05a8f__gsv-pittsburgh-22596-SurfaceProblem.png",
+    "sha256": "95064565388bf5062b4db1c22c6bb332b3e153a99c3ab697f6b5d79876ca4115"
+  },
+  {
+    "sample_id": "dab8cb005f1e34695056",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/dab8cb005f1e34695056__gsv-pittsburgh-21181-SurfaceProblem.png",
+    "sha256": "ac072e5dce2376b0b6728841cd19d73331726f775e1460993dd2f723f33f8c6f"
+  },
+  {
+    "sample_id": "dab90cb82b713ffdd4cf",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/dab90cb82b713ffdd4cf__gsv-pittsburgh-10356-CurbRamp.png",
+    "sha256": "7eceb37ac077fe8a4d8337bbdedd91ae5bc6442f6e09f4f13a0687db0800ad21"
+  },
+  {
+    "sample_id": "dae9b3b85dcf643f56be",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/dae9b3b85dcf643f56be__gsv-pittsburgh-8542-CurbRamp.png",
+    "sha256": "2e9e320f9a6a7cc945d7624d981fe92d0ecb003ff05658af1968851edf3bf3eb"
+  },
+  {
+    "sample_id": "db882923916b30a7faab",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/db882923916b30a7faab__gsv-pittsburgh-7523-SurfaceProblem.png",
+    "sha256": "9958a3e6e4461a93999d3b567c97aee255524f741a6dfbfc7d8e35d33cb1f50e"
+  },
+  {
+    "sample_id": "db9b23b363bb69afbf69",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/db9b23b363bb69afbf69__gsv-pittsburgh-16516-CurbRamp.png",
+    "sha256": "0cdf2708d392e5a3151d3c7aaf408b201d67d655270f1ae859af38ad755d355d"
+  },
+  {
+    "sample_id": "dbeaea969c8fff99ebe7",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/dbeaea969c8fff99ebe7__gsv-pittsburgh-19917-Crosswalk.png",
+    "sha256": "b612110f71ca241921a82361f5f0be5dd19e95c6e9ea416d8ccf88ec65cc306b"
+  },
+  {
+    "sample_id": "dc5c31a96a059716a1aa",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/dc5c31a96a059716a1aa__gsv-pittsburgh-8635-CurbRamp.png",
+    "sha256": "d9f0b18320379d7ca953cc303887b48303fcd86df25fe45d17017c00aab0057a"
+  },
+  {
+    "sample_id": "de5643a9d464e2eebaae",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/de5643a9d464e2eebaae__2026-10-29-163958_hyprshot.png",
+    "sha256": "ec568392faf74fbb99382aa636257b20dc73b09078293ecb30d8c2f215b3c1e4"
+  },
+  {
+    "sample_id": "de60c0452ed7bc473105",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/de60c0452ed7bc473105__gsv-pittsburgh-6827-SurfaceProblem.png",
+    "sha256": "992ac901541908bf865dd889dc725aae12f3343dd0ccae698782343dd8c38bb6"
+  },
+  {
+    "sample_id": "de77c50815cabe17da6b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/de77c50815cabe17da6b__gsv-pittsburgh-14351-no_obstacles.png",
+    "sha256": "b0277a7861422d02537fda373745f5525c0c2d5058338ee94c753c70eb9663f7"
+  },
+  {
+    "sample_id": "df4603cf5a2c41df3c87",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/df4603cf5a2c41df3c87__gsv-pittsburgh-4248-no_obstacles.png",
+    "sha256": "96f930ecb21c6bbb280ac1841d7567594f8e3ea0047f36ad65c8c531e31747ee"
+  },
+  {
+    "sample_id": "df7111bd308e6d40bc35",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/df7111bd308e6d40bc35__gsv-pittsburgh-15906-CurbRamp.png",
+    "sha256": "ab475cce4467f4d979e4b4ef4e07d44d4e0034195426e215f974c3ebe794d36e"
+  },
+  {
+    "sample_id": "e299a5fc3a9733c4b484",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/e299a5fc3a9733c4b484__gsv-pittsburgh-16486-SurfaceProblem.png",
+    "sha256": "18742b9bf2574426cae8edb155eafc0f069a6f57e587c3b5b584a3da37a56ebc"
+  },
+  {
+    "sample_id": "e4049f6bfc4a3f981ca3",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/e4049f6bfc4a3f981ca3__gsv-pittsburgh-5657-SurfaceProblem.png",
+    "sha256": "80aa3a4e5339e1a5ffdfbe90121a19c10b1b0f818747a340ce96d3976c4361f7"
+  },
+  {
+    "sample_id": "e4128b53852424bbe4b6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/e4128b53852424bbe4b6__gsv-pittsburgh-1218-CurbRamp.png",
+    "sha256": "2b901e960eed140f47395560e4c54746c11d8a5b9678bf29e511567eb14560f5"
+  },
+  {
+    "sample_id": "e5be99a383e8451f09f9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/e5be99a383e8451f09f9__gsv-pittsburgh-8568-SurfaceProblem.png",
+    "sha256": "311119b6b03af549fd6d83500a29f7ebd0809a2d5e4b66a8b68748a88ec3ad23"
+  },
+  {
+    "sample_id": "e63f2a559e66409b821e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/e63f2a559e66409b821e__gsv-pittsburgh-1816-CurbRamp.png",
+    "sha256": "6727c6793a4a48a891823b33fa984af4606c69888f010f915d7599b82ea205c8"
+  },
+  {
+    "sample_id": "e9941ab801eb16f6a421",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/e9941ab801eb16f6a421__gsv-pittsburgh-145-CurbRamp.png",
+    "sha256": "bf4d923b1c6a96b398f79fc1f589930f3fcf183abbadb520bd4054a4a462b00b"
+  },
+  {
+    "sample_id": "ea7466f780f656dd8ede",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/ea7466f780f656dd8ede__gsv-pittsburgh-6585-CurbRamp.png",
+    "sha256": "1337f17dd9f628cf2b878aabef817534c3967ac5d79b917542e1e4c8c0827563"
+  },
+  {
+    "sample_id": "ea8551a6b47fa0890c7a",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ea8551a6b47fa0890c7a__gsv-pittsburgh-15000-CurbRamp.png",
+    "sha256": "8b56f7c516c6aa89f9f1cb1ef1212956a9275c0b353d75d862b318aeeed8fb2c"
+  },
+  {
+    "sample_id": "eba5179d7ac74be0a56d",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/eba5179d7ac74be0a56d__gsv-pittsburgh-11244-SurfaceProblem.png",
+    "sha256": "ff1eab807340b4c89e768e313f53d2e88a90684510d6a3ae30e602235332a90e"
+  },
+  {
+    "sample_id": "ebb0a36472f7d7f6afc9",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ebb0a36472f7d7f6afc9__gsv-pittsburgh-161-SurfaceProblem.png",
+    "sha256": "3a5ac5c6a1783a2addcf4173d9518bd9daaf268e5856f71dc5ebd2aaafe9a4c2"
+  },
+  {
+    "sample_id": "ebb6cf61bff2a856bed3",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ebb6cf61bff2a856bed3__2026-10-29-163831_hyprshot.png",
+    "sha256": "6094e2725052d48a4ef9b1725e82780bc3bbfba772b0e2b939cc080d7554b1ed"
+  },
+  {
+    "sample_id": "ebedda0689a5bc101634",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ebedda0689a5bc101634__gsv-pittsburgh-11959-SurfaceProblem.png",
+    "sha256": "aba8c1bfb1f6658a6a09ef247fa5fded3cb121cc7809165b1b5a63bd28a7e351"
+  },
+  {
+    "sample_id": "ec60e00c5a25a5c8a9ae",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ec60e00c5a25a5c8a9ae__2026-10-29-165055_hyprshot.png",
+    "sha256": "97a8a9fa2bdbf68b0cc3c4627827dc285b7309954c79034cc7aaf359eef56d34"
+  },
+  {
+    "sample_id": "edc953e06cb9fd157226",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/edc953e06cb9fd157226__2026-10-29-164457_hyprshot.png",
+    "sha256": "efeaaa88f436bdda19695dd7638ab941a74189e3756202b37931e2e9b685ef6c"
+  },
+  {
+    "sample_id": "eee99ea37c34a5b8cc35",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/eee99ea37c34a5b8cc35__gsv-pittsburgh-4725-Obstacle.png",
+    "sha256": "54284a395101e103acec95cbed784f529a5868bfa2749560633759c84127b06f"
+  },
+  {
+    "sample_id": "ef1d1aff23bcf6d2a093",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/ef1d1aff23bcf6d2a093__gsv-pittsburgh-16254-CurbRamp.png",
+    "sha256": "0aa7034e0edee2246e23191d3c6340aa6c788203a4a18310e20540af9ddcd62d"
+  },
+  {
+    "sample_id": "ef758bf97e81effd70e6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/ef758bf97e81effd70e6__gsv-pittsburgh-6743-SurfaceProblem.png",
+    "sha256": "dc2cb72caba2df97b5baf3f34275d3a9c9acdd8738cca50e75b466b136da3406"
+  },
+  {
+    "sample_id": "efa0e14568203106f972",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/efa0e14568203106f972__gsv-pittsburgh-8427-SurfaceProblem.png",
+    "sha256": "eceba267e588bad65b0f7ee32645e5a5d1eb31ec10bf2657c738461ad4a87e08"
+  },
+  {
+    "sample_id": "f0f37047920258a72122",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/f0f37047920258a72122__gsv-pittsburgh-7142-SurfaceProblem.png",
+    "sha256": "da5f22c984239dbc9d79cf0dae00c8bba2d671efd115caf76b8dadfbbde77ea0"
+  },
+  {
+    "sample_id": "f28b8e8372d857dbf71e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f28b8e8372d857dbf71e__gsv-pittsburgh-9714-SurfaceProblem.png",
+    "sha256": "975183b30cd35677f01ceb57c74efd43d12c12d80b44807b491edd3e10026fea"
+  },
+  {
+    "sample_id": "f2c0eab71b9acc070f12",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/f2c0eab71b9acc070f12__gsv-pittsburgh-7832-SurfaceProblem.png",
+    "sha256": "a366766e9b257193d04c08dc720b047153b5850c168afaa6ac4ddec3fd3b574d"
+  },
+  {
+    "sample_id": "f4064b9edd04eefd23ac",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/f4064b9edd04eefd23ac__gsv-pittsburgh-9785-SurfaceProblem.png",
+    "sha256": "47af1441d41f57f0eb9e1abc7b719043e915d4e3bf4f36fcf6d46c61c39aa49c"
+  },
+  {
+    "sample_id": "f46ebcd5b01a46d20a28",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f46ebcd5b01a46d20a28__gsv-pittsburgh-13715-CurbRamp.png",
+    "sha256": "f1d78d4e91b0741761d8e73f0637c2b24b1a4e932957d12da1341aedb455fe61"
+  },
+  {
+    "sample_id": "f59cd84d8176e6839522",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f59cd84d8176e6839522__gsv-pittsburgh-12437-SurfaceProblem.png",
+    "sha256": "d07808601dc2f528be819f308f968745298a1264da840a05674c832414c1d762"
+  },
+  {
+    "sample_id": "f5e0677f2bae90e95120",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f5e0677f2bae90e95120__gsv-pittsburgh-6664-SurfaceProblem.png",
+    "sha256": "259f706e5ee426e61345b319b7b317e14874501dd43ba7a939d93184e58e1391"
+  },
+  {
+    "sample_id": "f67a47bd5450eb6d1928",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f67a47bd5450eb6d1928__gsv-pittsburgh-11105-CurbRamp.png",
+    "sha256": "5a4f26e503ffe265e602dbab550f047c38d0f88d3ba3c54e93d007342d372cfc"
+  },
+  {
+    "sample_id": "f69c5a28d741f6b8adff",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f69c5a28d741f6b8adff__gsv-pittsburgh-16248-CurbRamp.png",
+    "sha256": "95725a56ed7c95109a2e688cd537c5931c0c1b0d8d126149a1f94053671162ea"
+  },
+  {
+    "sample_id": "f6add862272174585129",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f6add862272174585129__gsv-pittsburgh-14735-SurfaceProblem.png",
+    "sha256": "639313aad8d22087952cfdf6c5d07652c7bd38bc45229b60873274d157a5d0e6"
+  },
+  {
+    "sample_id": "f716525fa794d57a621e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/f716525fa794d57a621e__gsv-pittsburgh-16154-CurbRamp.png",
+    "sha256": "03a10a193e46f22f876a84511590e0ae3b2515b975972fc54f4a243b2c418517"
+  },
+  {
+    "sample_id": "f7df3dd947859075e2da",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f7df3dd947859075e2da__gsv-pittsburgh-13151-SurfaceProblem.png",
+    "sha256": "42a2a693cb72273b39ddf574a7a94a333bb286487137263249782b27edf23b12"
+  },
+  {
+    "sample_id": "f840608657ab12ed30ee",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f840608657ab12ed30ee__gsv-pittsburgh-4434-SurfaceProblem.png",
+    "sha256": "50f8ba3aef227bc69a888b99669c70f1e4409274eef7c024019e0f38c4b12bce"
+  },
+  {
+    "sample_id": "f89d7d74af0d144908d6",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/f89d7d74af0d144908d6__gsv-pittsburgh-2684-CurbRamp.png",
+    "sha256": "b78532d7ace76869a560360727d2ce88ded2527c1e4487e2aad118a208420684"
+  },
+  {
+    "sample_id": "f8ab7b02d61c2aecff4e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/f8ab7b02d61c2aecff4e__gsv-pittsburgh-6924-SurfaceProblem.png",
+    "sha256": "6999463891714c66b0f5bbf3fbca617bc6f511a3bb4e6048d44cc7efdb59b173"
+  },
+  {
+    "sample_id": "f8c6d5c61774d063c53b",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/f8c6d5c61774d063c53b__gsv-pittsburgh-15776-CurbRamp.png",
+    "sha256": "db03db55c378f5e565c63a86dece46424a228cc175d84803169be334ad3c7592"
+  },
+  {
+    "sample_id": "fa9b8ee8dc2b0c3791dc",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/fa9b8ee8dc2b0c3791dc__gsv-pittsburgh-21578-SurfaceProblem.png",
+    "sha256": "47bc8c2f9ee3b4329fea29d4f8b49885cfbe4da69d774de0e5c01df1597e4f8b"
+  },
+  {
+    "sample_id": "fb9402acae52e175e250",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/fb9402acae52e175e250__gsv-pittsburgh-9219-CurbRamp.png",
+    "sha256": "522baf2b3f9a4222b766cd22939c60f8be062b318b65c710371cbbf0538c492b"
+  },
+  {
+    "sample_id": "fb960e7e8b6e3d7329ee",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/fb960e7e8b6e3d7329ee__gsv-pittsburgh-12647-CurbRamp.png",
+    "sha256": "6c793d9e57c227151b15b6ee9f165a258f9af6a2e13d5e2b5075d036891ff1dc"
+  },
+  {
+    "sample_id": "fbae4b2169133a9dc45f",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/fbae4b2169133a9dc45f__gsv-pittsburgh-14949-CurbRamp.png",
+    "sha256": "3f10664f12306f15dbd782cf244c60f7063768eb7e506fa8ab682e564abdb586"
+  },
+  {
+    "sample_id": "fbeba10d760590e8fbda",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/fbeba10d760590e8fbda__gsv-pittsburgh-11357-CurbRamp.png",
+    "sha256": "e474911dae6cd5ed2c95c9382611d5ef3e0301130e4a83224dd4330409fe88d9"
+  },
+  {
+    "sample_id": "fc205e10bfd465ebdad5",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/fc205e10bfd465ebdad5__gsv-pittsburgh-10801-SurfaceProblem.png",
+    "sha256": "4fa702241f06ed28376ef9b89ea0504fba22a72a9e4dac87c6d744f25fd3ff24"
+  },
+  {
+    "sample_id": "fc781e41e36740aea8fe",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/fc781e41e36740aea8fe__2026-10-29-163422_hyprshot.png",
+    "sha256": "fd5d53833eda19749a3f2ad01654fad4d1d886550c78af85d456985ff93428b8"
+  },
+  {
+    "sample_id": "fe36c62efca61c868c93",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/fe36c62efca61c868c93__gsv-pittsburgh-7913-SurfaceProblem.png",
+    "sha256": "7a93d7e7edcc5b56541a8c091cec21c975f9b9716797c5ac489ace43c5e7de97"
+  },
+  {
+    "sample_id": "fefb2d50dc3b4fb8ad7e",
+    "split": "pitt-val",
+    "image_path": "pitt-val/non_hazard/fefb2d50dc3b4fb8ad7e__gsv-pittsburgh-22562-Crosswalk.png",
+    "sha256": "4ad5daf0c1a2a59ad8b342843e48974d2d397f933214a00f3b514a8079a0a0e6"
+  },
+  {
+    "sample_id": "ff74d49e028ab4f352fe",
+    "split": "pitt-val",
+    "image_path": "pitt-val/hazard/ff74d49e028ab4f352fe__gsv-pittsburgh-12893-CurbRamp.png",
+    "sha256": "b2fad12bab7b1d8a6594950d66105f9d7ce0c85c2d7e6a7e9ab2d6ffc4be6a01"
+  },
+  {
+    "sample_id": "0018dd0a77de7bee728c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/0018dd0a77de7bee728c__gsv-pittsburgh-6694-SurfaceProblem.png",
+    "sha256": "6628f91306d14db1c2804b7960d757be919f65707da1ee6234f44a964f4f3a7d"
+  },
+  {
+    "sample_id": "00e960fcdf586cb58656",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/00e960fcdf586cb58656__gsv-pittsburgh-6570-CurbRamp.png",
+    "sha256": "a44a0ac1eb78e7d56ffe4a75473536b9c5712b6089e26cdf4ed9f36d9a5d0f4b"
+  },
+  {
+    "sample_id": "00edc54b0348f71685b2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/00edc54b0348f71685b2__gsv-pittsburgh-14050-SurfaceProblem.png",
+    "sha256": "5f1f0450b1938eb74a1ed42220cb19601680e0238e90d7c5a9f86873678dc3aa"
+  },
+  {
+    "sample_id": "016429455cbd8bacae30",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/016429455cbd8bacae30__gsv-pittsburgh-14692-CurbRamp.png",
+    "sha256": "229d40317972c3d5ce6011bc4bdaff8b7e4a96f3e6f34f2f31e07180e9343ae2"
+  },
+  {
+    "sample_id": "016d9548f297d455691d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/016d9548f297d455691d__2026-10-29-163549_hyprshot.png",
+    "sha256": "4d1693621ccc3fa3962635b254833bf8f0e97395b3fb1f99fa3d726f4d768839"
+  },
+  {
+    "sample_id": "0290b51985525f0ac546",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/0290b51985525f0ac546__2026-10-29-163542_hyprshot.png",
+    "sha256": "c2177b31d866caf8902fb279b284f6622e45fbb2cfc01976d0bf962f7b4bfba6"
+  },
+  {
+    "sample_id": "02b29533132f033ef053",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/02b29533132f033ef053__gsv-pittsburgh-8475-CurbRamp.png",
+    "sha256": "cc16a18731590950d67121bb85204a6e9128cc0a15dedac481a83e222a60fa67"
+  },
+  {
+    "sample_id": "02e2eb285451aa78346d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/02e2eb285451aa78346d__gsv-pittsburgh-12096-CurbRamp.png",
+    "sha256": "554738931de6fe65ab1406b90234a5a95c9d5967515e15e6d76c11867cc8e15b"
+  },
+  {
+    "sample_id": "02e58e2129c818f02eb2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/02e58e2129c818f02eb2__gsv-pittsburgh-15469-CurbRamp.png",
+    "sha256": "2eff24e08129d95c6c37fdbf9e92546fd780c2e2d646510665cbfc93750896fe"
+  },
+  {
+    "sample_id": "030847b5529029488312",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/030847b5529029488312__gsv-pittsburgh-1579-SurfaceProblem.png",
+    "sha256": "edd704fbc30bb3ba8b1391f5a881694933043eab547e209a1411c4e54ab877c5"
+  },
+  {
+    "sample_id": "0371479a3206b310814b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/0371479a3206b310814b__gsv-pittsburgh-3243-SurfaceProblem.png",
+    "sha256": "9b18388ed2698e0a7ec1da9b9e079a2768f447c95b0f521cfa0d9073b11de77a"
+  },
+  {
+    "sample_id": "0440901fb6529b440b6b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/0440901fb6529b440b6b__2026-10-29-163924_hyprshot.png",
+    "sha256": "8a5e835540737c5add13e2db6651e8f1401eb229975eacbbf925dc92e967b126"
+  },
+  {
+    "sample_id": "05045a395834b7fd369a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/05045a395834b7fd369a__gsv-pittsburgh-6419-SurfaceProblem.png",
+    "sha256": "f90c19372a660f1d85af8c3eb66cf5c4476c91fefbf56491a70b0311a3c7848a"
+  },
+  {
+    "sample_id": "051b917ece0c60e6397e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/051b917ece0c60e6397e__gsv-pittsburgh-4379-SurfaceProblem.png",
+    "sha256": "71ffc4552fb4a923b7eb746f047b7cc7c584ae4520967e5c13e492ef40a93175"
+  },
+  {
+    "sample_id": "05553a3e0831e4cddfe1",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/05553a3e0831e4cddfe1__gsv-pittsburgh-5831-CurbRamp.png",
+    "sha256": "090b71f9157abaad47b47499c7583c256e240277250275de74312cd3464dd01e"
+  },
+  {
+    "sample_id": "056308c23873e4105dba",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/056308c23873e4105dba__gsv-pittsburgh-62-SurfaceProblem.png",
+    "sha256": "1df12ef2de278ad5e21e6e378dce55feecf5560a3a2dd6aa7007d06a2ec263f4"
+  },
+  {
+    "sample_id": "056a116ec28b53541f91",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/056a116ec28b53541f91__gsv-pittsburgh-1011-CurbRamp.png",
+    "sha256": "a49b288cebfb07bccadfd13659b41e468fe4d6079e0a57c05a8999ec4e27f489"
+  },
+  {
+    "sample_id": "0872ee7c2e046d0448c8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/0872ee7c2e046d0448c8__gsv-pittsburgh-14019-SurfaceProblem.png",
+    "sha256": "52ea4c6bbed8862f119cf0eaa5a62e63b1233b911b9b2355035e6b5300f72d0a"
+  },
+  {
+    "sample_id": "088b4358879b3f901c0f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/088b4358879b3f901c0f__gsv-pittsburgh-1012-CurbRamp.png",
+    "sha256": "1c231fe983a3520b111f870319404d6078842637459d25051b85124ff7e59a80"
+  },
+  {
+    "sample_id": "08b6f39331534c478cd0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/08b6f39331534c478cd0__gsv-pittsburgh-2030-CurbRamp.png",
+    "sha256": "e0f9cd5f862bcbc6ed3253bc69f17d46534e90c9d659f6cc36a7dd4dcadd5ac8"
+  },
+  {
+    "sample_id": "09c0a0e39fe554dd0a1c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/09c0a0e39fe554dd0a1c__gsv-pittsburgh-10766-SurfaceProblem.png",
+    "sha256": "85d75e8ddfd78ef4fe8e6c55c659b5e273d99f13e01c0d5f4b7cb761be7d8629"
+  },
+  {
+    "sample_id": "0a551e3153e6fa39268a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/0a551e3153e6fa39268a__gsv-pittsburgh-1232-CurbRamp.png",
+    "sha256": "6fab0a96967c7ec4de35837a804c788c83b7b5cf3df58a1b038ab5337f22d21d"
+  },
+  {
+    "sample_id": "0a8d6a8833528811f81a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/0a8d6a8833528811f81a__gsv-pittsburgh-3341-SurfaceProblem.png",
+    "sha256": "9aafc203c80ca9a1d333736f0b6ee80ca51cbde17e943e0eec9c60366a1e89f6"
+  },
+  {
+    "sample_id": "0ab152909ffcf311a380",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/0ab152909ffcf311a380__gsv-pittsburgh-14211-SurfaceProblem.png",
+    "sha256": "3635ee4df42e22c3a2bb4c18f1e76880e667282ec34ab0b3284f4603babde5da"
+  },
+  {
+    "sample_id": "0ad5a51e1695d4847082",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/0ad5a51e1695d4847082__gsv-pittsburgh-7178-SurfaceProblem.png",
+    "sha256": "e0ec61b5815cc8089ae07fb2bf4a73872fb9559fcc4db2c9bf00e4b76c3dfa6b"
+  },
+  {
+    "sample_id": "0ca7760b102fdf0d50e7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/0ca7760b102fdf0d50e7__gsv-pittsburgh-20144-Crosswalk.png",
+    "sha256": "cf3d4c0f976d2a707da80153ae4537a749ccf10725065e0164b75199ff1d2444"
+  },
+  {
+    "sample_id": "0d4afad59118289f2888",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/0d4afad59118289f2888__gsv-pittsburgh-8674-no_obstacles.png",
+    "sha256": "3c0d4e457765ec2baccb312b2492421a84bff34004cf16c383f8529c9fe6809b"
+  },
+  {
+    "sample_id": "0db7d4b2c0e90e3eb57a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/0db7d4b2c0e90e3eb57a__gsv-pittsburgh-14996-no_obstacles.png",
+    "sha256": "2f7c39d36f41e12ed75c009cff388361c896c1700baa0f3c7ff43669f4ff1b63"
+  },
+  {
+    "sample_id": "0f4eb8856280059fa436",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/0f4eb8856280059fa436__gsv-pittsburgh-15124-CurbRamp.png",
+    "sha256": "42e11dbc876ca654be44dff46b00c3a7cc4dbb2a824f4d6f516893e3ec7524e4"
+  },
+  {
+    "sample_id": "0f9053a463bc61d0983b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/0f9053a463bc61d0983b__gsv-pittsburgh-3591-CurbRamp.png",
+    "sha256": "2120fce9df205eb0615cb626ba64133c40b6f3309a344291963e7fc6567174fd"
+  },
+  {
+    "sample_id": "1084c3dabdf09975f468",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/1084c3dabdf09975f468__gsv-pittsburgh-7144-SurfaceProblem.png",
+    "sha256": "ffb9a39f25ca624536cd10295944373e8a2dbd40bb1fd00bc11759e6b5741a2f"
+  },
+  {
+    "sample_id": "10a08637251178a1d9bd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/10a08637251178a1d9bd__gsv-pittsburgh-20945-SurfaceProblem.png",
+    "sha256": "eea21e6d346fb5626230632e704ed447900e9367f15320816dfdbd5172b2fa7d"
+  },
+  {
+    "sample_id": "10e3d8ebd1c1b2f0e9db",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/10e3d8ebd1c1b2f0e9db__2026-10-29-163428_hyprshot.png",
+    "sha256": "f19355733e1c7050d9f4ef9fe76ee3c38fe49e34aa09cae46a48af23285435ee"
+  },
+  {
+    "sample_id": "114e8021d3e1e31f974c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/114e8021d3e1e31f974c__gsv-pittsburgh-19307-SurfaceProblem.png",
+    "sha256": "fd297fde4d5e7f61a07c8706fa1d2bd3149cf01e14c555e0d4e682104a4cf60d"
+  },
+  {
+    "sample_id": "11790c807c86ccca0de0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/11790c807c86ccca0de0__gsv-pittsburgh-11298-CurbRamp.png",
+    "sha256": "2e8bb3cbb392c9a7b401546f1964923a98b36fa0b856c1b04297c4c3a2571fd4"
+  },
+  {
+    "sample_id": "12a89b125b3a9086b01b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/12a89b125b3a9086b01b__gsv-pittsburgh-10599-SurfaceProblem.png",
+    "sha256": "219e903ea16021cbb0121e4b084d55e5307ab2ef90b9c126f53f074408997bb8"
+  },
+  {
+    "sample_id": "135e22b95faddb7b2e6d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/135e22b95faddb7b2e6d__gsv-pittsburgh-13248-SurfaceProblem.png",
+    "sha256": "fb780a751eeda753fa92eaa401851ec4acb2d73f27e8e8eb5729c87ae91c4980"
+  },
+  {
+    "sample_id": "145e9aeb1ce6934f00e9",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/145e9aeb1ce6934f00e9__gsv-pittsburgh-11296-SurfaceProblem.png",
+    "sha256": "a55e6c2c62bcfc5b8d3237669455696d208b063d0a0ca30886241bb6ea39d695"
+  },
+  {
+    "sample_id": "15098d7a044147e75359",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/15098d7a044147e75359__gsv-pittsburgh-9569-CurbRamp.png",
+    "sha256": "877b0ed2c30493b9a6aa0354cb011810c2158b55ca793c886d4a4058ea83463b"
+  },
+  {
+    "sample_id": "150bbcd87cda2fbc498e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/150bbcd87cda2fbc498e__gsv-pittsburgh-12546-CurbRamp.png",
+    "sha256": "e7b8a03290bea0362dc0e02d39e7ef059799188b830703ac78392112c543bb17"
+  },
+  {
+    "sample_id": "150cd307d5c831c2eba7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/150cd307d5c831c2eba7__gsv-pittsburgh-7731-CurbRamp.png",
+    "sha256": "4a08cb3e399c74125ea5a59b016b8d80b266806fff893c33584253761dd3d787"
+  },
+  {
+    "sample_id": "163e4637dba14162a9a3",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/163e4637dba14162a9a3__gsv-pittsburgh-15244-SurfaceProblem.png",
+    "sha256": "07b152019d5c3e79780273262e292f8a438cad541757ea37f246fe89386fb5b5"
+  },
+  {
+    "sample_id": "16cfbcea6b856a95e964",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/16cfbcea6b856a95e964__gsv-pittsburgh-15117-CurbRamp.png",
+    "sha256": "d7e985739757d002b7e8efee64ab9464903f39608a34c3923195fb9c24e8c691"
+  },
+  {
+    "sample_id": "173d10d7b2289b92e5e8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/173d10d7b2289b92e5e8__gsv-pittsburgh-9642-SurfaceProblem.png",
+    "sha256": "3b5a3f58f74a11a7b752f11443cd5d07fe0786ca1d34282c66e3f61948fcb549"
+  },
+  {
+    "sample_id": "173e8641868cc9888139",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/173e8641868cc9888139__gsv-pittsburgh-14053-SurfaceProblem.png",
+    "sha256": "c04901eba045e765dcd67f54606c128dd1eaf0ebee54db1a74234b06b79501fb"
+  },
+  {
+    "sample_id": "175024b2f9c0c07dca5c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/175024b2f9c0c07dca5c__gsv-pittsburgh-15848-CurbRamp.png",
+    "sha256": "87a3f09bd34bb47b217fcad5517f472ab9bcea5d4e56e2a5ffcadf2bdef649db"
+  },
+  {
+    "sample_id": "17faa3d893e7fbaec9d3",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/17faa3d893e7fbaec9d3__gsv-pittsburgh-2788-no_obstacles.png",
+    "sha256": "a522b8f12cfb333fd15d81402d6a40176fe9467c11eda63e554b2f8c2d390006"
+  },
+  {
+    "sample_id": "18b7b225e3ad7f6e583e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/18b7b225e3ad7f6e583e__gsv-pittsburgh-88-SurfaceProblem.png",
+    "sha256": "00886b28df30b5d9a36b750914fd268f36b12e75e0470c9d95b055a1ae301fd8"
+  },
+  {
+    "sample_id": "193b41ba21101c37e2af",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/193b41ba21101c37e2af__gsv-pittsburgh-9236-CurbRamp.png",
+    "sha256": "57883803f1bf862c7d2af97ac79ee4bffdd94a59f343f70ffe21f63d5096d096"
+  },
+  {
+    "sample_id": "195a3bb51e6f5fa10eb4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/195a3bb51e6f5fa10eb4__gsv-pittsburgh-8916-Obstacle.png",
+    "sha256": "e80dd5982154135020c83756c34a1f9a3eda0fc5739b8349a3d54a3e3e058550"
+  },
+  {
+    "sample_id": "1996cc3887ecb0ed7244",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/1996cc3887ecb0ed7244__2026-10-29-165035_hyprshot.png",
+    "sha256": "04a0660e1d17c299f9fac5ef7ff5c67fa3c5deb40e3f2a12a2d889e8d57a91f1"
+  },
+  {
+    "sample_id": "1a6c34e7b7597d80d1cc",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/1a6c34e7b7597d80d1cc__gsv-pittsburgh-15140-CurbRamp.png",
+    "sha256": "37683bf8be54a2b56950d3fd1f91ab18da1df0e31255abee68b49baca3abeca0"
+  },
+  {
+    "sample_id": "1a850e14fe114608000e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/1a850e14fe114608000e__gsv-pittsburgh-13531-CurbRamp.png",
+    "sha256": "412c36767250a1c52c5d93dd8466ce01fedef21165578c5a8540ef580ce1f86f"
+  },
+  {
+    "sample_id": "1bf2ca5f978ced12d89a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/1bf2ca5f978ced12d89a__gsv-pittsburgh-5841-SurfaceProblem.png",
+    "sha256": "b7c681c0fbda301bb60bbea46c21486ff8c82bfa568ede578a262c39b3bfeb55"
+  },
+  {
+    "sample_id": "1d43d60517d290397592",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/1d43d60517d290397592__gsv-pittsburgh-5117-SurfaceProblem.png",
+    "sha256": "a8a70ae6d2184d2632bfef54f8f8f721034964b1e576c332648de71a023b2bc0"
+  },
+  {
+    "sample_id": "1d6209171361c4530935",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/1d6209171361c4530935__gsv-pittsburgh-7456-SurfaceProblem.png",
+    "sha256": "1e9740f5c0348df5a99d38b5fb58b30723d4ae29c1b40ef01f4dd31e0d459128"
+  },
+  {
+    "sample_id": "1da4bd779adbaa55a035",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/1da4bd779adbaa55a035__2026-10-29-164950_hyprshot.png",
+    "sha256": "42687f59ddd3b7b19a7db5796751d46fda51e162d7055fee647be28a49385426"
+  },
+  {
+    "sample_id": "1f0c6627d1bbc0395075",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/1f0c6627d1bbc0395075__gsv-pittsburgh-15141-CurbRamp.png",
+    "sha256": "bb32bb6bc0d717ed09a7cc6a20039b670f5af0cd90beaceec038a5140a53c713"
+  },
+  {
+    "sample_id": "1fe614645a23cec0244d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/1fe614645a23cec0244d__2026-10-29-164249_hyprshot.png",
+    "sha256": "20a99b907f9537a892c55c242934e399a6c76d05a7037e336dfe00dfde989199"
+  },
+  {
+    "sample_id": "20109cf372bff9a6b07f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/20109cf372bff9a6b07f__gsv-pittsburgh-11426-SurfaceProblem.png",
+    "sha256": "7fb2c89ba9c7081e99fe81d8c50156317f636f603758a80be4ff096c18c14b83"
+  },
+  {
+    "sample_id": "21e28398bf0e85b95fb6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/21e28398bf0e85b95fb6__gsv-pittsburgh-15058-CurbRamp.png",
+    "sha256": "6035070a45a92c37af96bc69084b1a0407c2d344ef08f4035fd48802accbe1e9"
+  },
+  {
+    "sample_id": "236a084453bcafd982c2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/236a084453bcafd982c2__gsv-pittsburgh-5014-SurfaceProblem.png",
+    "sha256": "f5390c28a133cb5dd0744703dcea1876d3ec8011dd1f13d90cc00f3dd2ee977a"
+  },
+  {
+    "sample_id": "255c61da944da2be2449",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/255c61da944da2be2449__gsv-pittsburgh-19724-Crosswalk.png",
+    "sha256": "8bacf4b66d3dd9721c59c16dfd2de5071128fa4270fd9495ee37628d44f63b30"
+  },
+  {
+    "sample_id": "25b653116ac0076b58b8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/25b653116ac0076b58b8__gsv-pittsburgh-16475-CurbRamp.png",
+    "sha256": "06d456d6ae56a31f7c8d71dd2936600fab1ba5614e03ef7e90eeb5632bc995fa"
+  },
+  {
+    "sample_id": "25e8c518accfb91a7f42",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/25e8c518accfb91a7f42__gsv-pittsburgh-10016-CurbRamp.png",
+    "sha256": "21008b158bb0ea4306e34857329b087242e18f3a88cefa530bbefbf0501081f4"
+  },
+  {
+    "sample_id": "26ac11b954ff03aee19a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/26ac11b954ff03aee19a__gsv-pittsburgh-8608-SurfaceProblem.png",
+    "sha256": "b5f2ffefcbfd80033b34b4cbcefc32a64f881cffb5b07860d6082abdd548cdf5"
+  },
+  {
+    "sample_id": "26ae32430e61091dd262",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/26ae32430e61091dd262__gsv-pittsburgh-6660-CurbRamp.png",
+    "sha256": "0f5b4ec5b9782093597ff3ec8030e295c3427c944c60195fb22883919a6a733d"
+  },
+  {
+    "sample_id": "271b71f75b3795956860",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/271b71f75b3795956860__gsv-pittsburgh-2282-CurbRamp.png",
+    "sha256": "7b8c594dd7bf5d67a0a390f5f3fbd22498329c93c3a52b2e8be902bcf7fc2b42"
+  },
+  {
+    "sample_id": "27448120289364842a32",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/27448120289364842a32__gsv-pittsburgh-19726-Crosswalk.png",
+    "sha256": "8b11b617f7441429a3daa2aa5d93a5f2eff394aba802d42626bf1f6ec41eef36"
+  },
+  {
+    "sample_id": "28315ce4468f598332a1",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/28315ce4468f598332a1__2026-10-29-163505_hyprshot.png",
+    "sha256": "91cb27a6f2d15d6c021bc03035ba06df7fc71e1cbcff0c049794d91260fc616b"
+  },
+  {
+    "sample_id": "284cb9cf32f398a3bed2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/284cb9cf32f398a3bed2__gsv-pittsburgh-7317-CurbRamp.png",
+    "sha256": "c6687de89284132aabc758a8c30580700f12336a0c463a5508c5c0b1ef91b51f"
+  },
+  {
+    "sample_id": "285dc678a60350a6dd57",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/285dc678a60350a6dd57__gsv-pittsburgh-5658-SurfaceProblem.png",
+    "sha256": "f2389e42341bc27490510b635074b9bf557c3d8ba309a13f5c83ea5debcbf983"
+  },
+  {
+    "sample_id": "2946e0c2b35dac267efd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/2946e0c2b35dac267efd__gsv-pittsburgh-14627-CurbRamp.png",
+    "sha256": "d820516f2c92177a38feca857b1c7fec8d00b61b30d11630b75fa7f0ffa56289"
+  },
+  {
+    "sample_id": "2bc152ef357148b965e6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/2bc152ef357148b965e6__gsv-pittsburgh-6122-SurfaceProblem.png",
+    "sha256": "e8d3363c99592537a34d0ebcca08f8633a2e227eafaf4ce5430f4722ece90ba3"
+  },
+  {
+    "sample_id": "2bd9c13e9298173255a6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/2bd9c13e9298173255a6__gsv-pittsburgh-14532-CurbRamp.png",
+    "sha256": "3b5eedf5d4d4718e87c2f0105325f1a5f3f1335d4aa898724a944362a602413f"
+  },
+  {
+    "sample_id": "2c0603afca4bd81b73b7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/2c0603afca4bd81b73b7__2026-10-29-164941_hyprshot.png",
+    "sha256": "3eda6655b09db34239d39fdf0c50ddc790538e56b2b897ff5f8ed68fb888bede"
+  },
+  {
+    "sample_id": "2c2eb2a6c2674ee1cf19",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/2c2eb2a6c2674ee1cf19__gsv-pittsburgh-15631-SurfaceProblem.png",
+    "sha256": "55108f091fa59695eb023b2e5791b7a5824d6c911d9a6540461bf46f12c9a9a9"
+  },
+  {
+    "sample_id": "2c8942ced2c2d7444124",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/2c8942ced2c2d7444124__gsv-pittsburgh-4230-no_obstacles.png",
+    "sha256": "bd858431017a59228c96221f067538f706dc4e0d2460afd9e3e5020e57a0408c"
+  },
+  {
+    "sample_id": "2d8208475406775c892b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/2d8208475406775c892b__gsv-pittsburgh-15494-CurbRamp.png",
+    "sha256": "00644cd9b28aa91389e43ab0cd3ad247e2c938d947aa14f8a198a4ef7912c419"
+  },
+  {
+    "sample_id": "2f5f2a8507725713847c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/2f5f2a8507725713847c__gsv-pittsburgh-15138-CurbRamp.png",
+    "sha256": "c54866e136027f56adde3a05e5000924f999327bd141b1b639111015f37f9633"
+  },
+  {
+    "sample_id": "2f71bebfd3fcfb6ca834",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/2f71bebfd3fcfb6ca834__gsv-pittsburgh-14641-Obstacle.png",
+    "sha256": "8b567f7ec32e50d10adec8e394d6b66ba8ec3f57fb740c50c20af4ea5ab82cf0"
+  },
+  {
+    "sample_id": "2fb11088d1b4622b92db",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/2fb11088d1b4622b92db__gsv-pittsburgh-21645-Crosswalk.png",
+    "sha256": "3907fd5c95243e7eeb778628e4313c4e7fe8f3b79eea9ea5de2c90f9ed0f4475"
+  },
+  {
+    "sample_id": "300f669813ff8b3c9cab",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/300f669813ff8b3c9cab__gsv-pittsburgh-16265-CurbRamp.png",
+    "sha256": "0ae091f965a2911395b50d9120c137153f33507e5e119df5f1d0745e83793b01"
+  },
+  {
+    "sample_id": "31b838f6ff069113e9d7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/31b838f6ff069113e9d7__gsv-pittsburgh-16495-CurbRamp.png",
+    "sha256": "53eec52f4033abf50cd5282526538a98d8e4d232644cc7b0586d38e0f3db4294"
+  },
+  {
+    "sample_id": "3213544c6d72c2c8887b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/3213544c6d72c2c8887b__2026-10-29-163226_hyprshot.png",
+    "sha256": "50587487cef77cb53f1506d99f7e4ed51dd2289e6dc809eaef7e31d5a7f8719b"
+  },
+  {
+    "sample_id": "327699e9a01b78da986d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/327699e9a01b78da986d__2026-10-29-165441_hyprshot.png",
+    "sha256": "acef356dd4d82c4683af5b17f520c8011de931b6dbe2b3e3a26eb7ef9959865b"
+  },
+  {
+    "sample_id": "32dbe0ed7061b17425ba",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/32dbe0ed7061b17425ba__gsv-pittsburgh-11593-CurbRamp.png",
+    "sha256": "66802a927f509f9f39c81872b95dc5646992500b669a884f9b27f42feec5d853"
+  },
+  {
+    "sample_id": "32fe82a432a02ba51abd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/32fe82a432a02ba51abd__2026-10-29-164729_hyprshot.png",
+    "sha256": "d023e9673a5dd2dbb26476591a14a13a194f595dff4f89e527cb04dbc55ec5a4"
+  },
+  {
+    "sample_id": "347004981cbc518341c2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/347004981cbc518341c2__2026-10-29-163633_hyprshot.png",
+    "sha256": "3beebe392947ddc1a56e4c3ba7d6bf7bba23fedb355a98b2cb467bb5bc67a1f0"
+  },
+  {
+    "sample_id": "3511af995bc4bea7860f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/3511af995bc4bea7860f__gsv-pittsburgh-21-CurbRamp.png",
+    "sha256": "8bcf8fc35987462dce67d80680d3c8267d6a2872f8350b4279c6ac798a95ca6e"
+  },
+  {
+    "sample_id": "35a7fb66018d46c2a6d1",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/35a7fb66018d46c2a6d1__gsv-pittsburgh-6726-SurfaceProblem.png",
+    "sha256": "ca7a2535df2a2411b4bf2293d576975acc80f6b526961d2d367604f6c6eb4abe"
+  },
+  {
+    "sample_id": "3646412863b88aec1661",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/3646412863b88aec1661__gsv-pittsburgh-16035-no_obstacles.png",
+    "sha256": "947f25ea39be6588e05889c4d717852a69331f30427881c56cbf2925b39f8472"
+  },
+  {
+    "sample_id": "3704aa5d83bc0db7c840",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/3704aa5d83bc0db7c840__gsv-pittsburgh-12393-SurfaceProblem.png",
+    "sha256": "07cf67b6ad1ea17906d7b7ad46bef3db2b0a3c60d9eb47a39f17e38c6b11d40a"
+  },
+  {
+    "sample_id": "372f10c7c5a5436b6c0b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/372f10c7c5a5436b6c0b__gsv-pittsburgh-13520-CurbRamp.png",
+    "sha256": "16d941f8ed519baacf1834a7b374e0dc64b11770cc4f34ef736205890ca74309"
+  },
+  {
+    "sample_id": "381d78daa1506b6cbcab",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/381d78daa1506b6cbcab__gsv-pittsburgh-10017-CurbRamp.png",
+    "sha256": "21008b158bb0ea4306e34857329b087242e18f3a88cefa530bbefbf0501081f4"
+  },
+  {
+    "sample_id": "38c375226f24ae6d2945",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/38c375226f24ae6d2945__gsv-pittsburgh-5040-SurfaceProblem.png",
+    "sha256": "b30a041ed8869065b2d0d0f62c4268db4fc74a84702fceddeb8eab0dd8b0278d"
+  },
+  {
+    "sample_id": "38ea85a0700670079782",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/38ea85a0700670079782__gsv-pittsburgh-8093-CurbRamp.png",
+    "sha256": "0ba1a39939993ccfd59a2be8c2890bda56e54b26aaa3f373413ffb21c4f82e84"
+  },
+  {
+    "sample_id": "3905ffbf5177b7f97f74",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/3905ffbf5177b7f97f74__gsv-pittsburgh-11460-CurbRamp.png",
+    "sha256": "b0ca9d68fdd02043d5ec98d8a86a894478010046d865abc89df33434395b731d"
+  },
+  {
+    "sample_id": "3a12a25bc7176e3ca2e8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/3a12a25bc7176e3ca2e8__gsv-pittsburgh-7082-CurbRamp.png",
+    "sha256": "9d06e64dd3e1eb67426e353dacbe52d04fab353d4e7aaf1a763237c80ab3b3a5"
+  },
+  {
+    "sample_id": "3a3c326f1e4a135cd66b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/3a3c326f1e4a135cd66b__gsv-pittsburgh-1914-SurfaceProblem.png",
+    "sha256": "0e6f6f9608a2efb6643b61aba909265dbf611a611a40fa1f7c0512a58793d352"
+  },
+  {
+    "sample_id": "3d30c7721e08293f72fa",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/3d30c7721e08293f72fa__gsv-pittsburgh-7973-CurbRamp.png",
+    "sha256": "c6707c332adedd0ecca1be4b35ee9dc3d1213ff2ad19f4f2b05fbd1508562530"
+  },
+  {
+    "sample_id": "3da7599124671266f074",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/3da7599124671266f074__gsv-pittsburgh-13788-SurfaceProblem.png",
+    "sha256": "8643f062a5a7014bb737902609eb7fd118c3f261910771b56d2428fbe52903ab"
+  },
+  {
+    "sample_id": "3dec49bae0a36b2a213f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/3dec49bae0a36b2a213f__2026-10-29-163812_hyprshot.png",
+    "sha256": "c935e715da1df521204c02e75bdc98eef81b491cc4bb31f1f0ac36e03752cd29"
+  },
+  {
+    "sample_id": "3e27ac660b05cc1c474f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/3e27ac660b05cc1c474f__gsv-pittsburgh-16365-Obstacle.png",
+    "sha256": "e3f265c1746b30780fa3cb5cc6c7cb303cb356ca754c82d9b4106779172a4ca0"
+  },
+  {
+    "sample_id": "3e9a91b0644bdcd14398",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/3e9a91b0644bdcd14398__gsv-pittsburgh-9657-SurfaceProblem.png",
+    "sha256": "826468ee9a27e6a6da4d78ceda5804386b3d26127b7792af7f1699493e0093f1"
+  },
+  {
+    "sample_id": "3f06ad7b7777c8df74b2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/3f06ad7b7777c8df74b2__gsv-pittsburgh-16851-SurfaceProblem.png",
+    "sha256": "1c49b858e14a00c1b8958c300113ad13c77d2937a3366a40d3dc55ed3f3413b5"
+  },
+  {
+    "sample_id": "3f5f2904b8a12a29633f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/3f5f2904b8a12a29633f__gsv-pittsburgh-28624-no_obstacles.png",
+    "sha256": "1475ec4656a0047bb18782a94f5f13723fc1812bd28d1b808271786757631703"
+  },
+  {
+    "sample_id": "410891152f90d15c5031",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/410891152f90d15c5031__gsv-pittsburgh-1828-Obstacle.png",
+    "sha256": "d9f23f85c8610da053e59c6a0ae0ed46bda377921e1f9bee5908a11a2134373c"
+  },
+  {
+    "sample_id": "4130e9545da87f23ae43",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/4130e9545da87f23ae43__gsv-pittsburgh-10448-SurfaceProblem.png",
+    "sha256": "d879f4feb1b3e69be13177d97715be682ffb7414585244e9382d78a94dc156f1"
+  },
+  {
+    "sample_id": "446041e0916665baa12d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/446041e0916665baa12d__gsv-pittsburgh-14703-no_obstacles.png",
+    "sha256": "12d6293b13c5aada19b2586c0734847e58f58163c187911aa26f83fe8ac518f6"
+  },
+  {
+    "sample_id": "456440816f4aa7fb5def",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/456440816f4aa7fb5def__gsv-pittsburgh-15031-CurbRamp.png",
+    "sha256": "9f6b76c1efc339a154d2ac48237ae75a459fecb93f5a4a075f241f18b8f8ef1b"
+  },
+  {
+    "sample_id": "45c24c08ac1f33027c70",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/45c24c08ac1f33027c70__gsv-pittsburgh-8508-SurfaceProblem.png",
+    "sha256": "979ad678f1eb2bff15d2e2754923bfc544c1881e25d148ce73ab148e4747e43e"
+  },
+  {
+    "sample_id": "47469a8f5695b507a4bd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/47469a8f5695b507a4bd__2026-10-29-164639_hyprshot.png",
+    "sha256": "0a1681ab974c3349f0b822a7681f75f86806c98ed0a425a0cbe623f85296721e"
+  },
+  {
+    "sample_id": "491851dbf26025db046e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/491851dbf26025db046e__gsv-pittsburgh-16221-CurbRamp.png",
+    "sha256": "8377d02ead09444ebed7e046c90ac81b4194ec5ed3c2409048a999e1922ade28"
+  },
+  {
+    "sample_id": "4a22bbdd5259e9dc10e0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/4a22bbdd5259e9dc10e0__gsv-pittsburgh-1989-CurbRamp.png",
+    "sha256": "01bf7d35fe7945a59ada4dbe3bf24c611f36c8e26ac68424e2c68a0aec69a874"
+  },
+  {
+    "sample_id": "4b0970e0894c2fdfa828",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/4b0970e0894c2fdfa828__gsv-pittsburgh-22563-Crosswalk.png",
+    "sha256": "99f97573c4fc5792b752a2decf98c0049eafb5e50f438a2386270c83263e17e4"
+  },
+  {
+    "sample_id": "4bca18498760cb7403ee",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/4bca18498760cb7403ee__gsv-pittsburgh-11943-CurbRamp.png",
+    "sha256": "3b8b2b9e3c0aa077ada622b6efc689271380e48080c6740e97e9143a1679f888"
+  },
+  {
+    "sample_id": "4bdfabad448857143b7a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/4bdfabad448857143b7a__2026-10-29-163244_hyprshot.png",
+    "sha256": "b49f8c2addeb5aa4276a786f340d2a444a94ab88533683673af795c396bd8c20"
+  },
+  {
+    "sample_id": "4cee3e929826fd2fafe1",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/4cee3e929826fd2fafe1__gsv-pittsburgh-9579-CurbRamp.png",
+    "sha256": "33a0d2b497ba27536d006d47d7ee0237b9c68cb159dd4dcf683f979fe59d9af3"
+  },
+  {
+    "sample_id": "4cf66468b4c4441fe314",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/4cf66468b4c4441fe314__gsv-pittsburgh-2024-CurbRamp.png",
+    "sha256": "1c9c56910c0ebcbb4f294a7f5f41da12470287eaad12a6cdc083ce6fa9e024b6"
+  },
+  {
+    "sample_id": "4d4857033e55d449623c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/4d4857033e55d449623c__gsv-pittsburgh-5295-CurbRamp.png",
+    "sha256": "ddae4c70e247159c81f7439db0a7f356243f0bac2e7e168ddb4a2cb6f60458be"
+  },
+  {
+    "sample_id": "4e65c31c230d268093fa",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/4e65c31c230d268093fa__gsv-pittsburgh-14064-SurfaceProblem.png",
+    "sha256": "bc6e0d6bf855690db4a72118c012c196b301d9f7d37a5201399e5de6ca360285"
+  },
+  {
+    "sample_id": "4eabd8ff396a2b25249e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/4eabd8ff396a2b25249e__gsv-pittsburgh-3768-SurfaceProblem.png",
+    "sha256": "66d8d41d61cfc86d621d8b7b750bcedd68041af35a3126492dddf1f9d5a621d1"
+  },
+  {
+    "sample_id": "4edf6f46cbeb8ce4f5ee",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/4edf6f46cbeb8ce4f5ee__gsv-pittsburgh-2657-SurfaceProblem.png",
+    "sha256": "5737f2380709e430817b1facf8d9a62306d0c3e89c0bd95c1c3a3e0a660f4db8"
+  },
+  {
+    "sample_id": "4ef18783a6c08b170453",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/4ef18783a6c08b170453__gsv-pittsburgh-8082-CurbRamp.png",
+    "sha256": "57133d7b460d1b98bf8d6c4b523c2201102daaaf493003feb9f48e0142adf704"
+  },
+  {
+    "sample_id": "4f7203c0fcdd254b9aab",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/4f7203c0fcdd254b9aab__gsv-pittsburgh-9673-CurbRamp.png",
+    "sha256": "976ca49154e938113dd903dc95daa2df1d7db8921f8f1b0057e88eb2a3c61b05"
+  },
+  {
+    "sample_id": "50a01f3a6cf9b2424949",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/50a01f3a6cf9b2424949__gsv-pittsburgh-9869-CurbRamp.png",
+    "sha256": "1e1a0ce245e35efc91da86b539bbe9349b6c9e9cc50a1a2aaccd92531811f090"
+  },
+  {
+    "sample_id": "50b619339c04ee585f5b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/50b619339c04ee585f5b__gsv-pittsburgh-12097-CurbRamp.png",
+    "sha256": "a13666ce7de50728b6d9de711b00cfc73328a8ce03121724685cd79beb76e0e6"
+  },
+  {
+    "sample_id": "5131029682afa4bfd574",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/5131029682afa4bfd574__gsv-pittsburgh-8474-SurfaceProblem.png",
+    "sha256": "7688e6d1465a5ccf8fa7f6b589f5e897d8fcf04929f185611fcd82d2c7005474"
+  },
+  {
+    "sample_id": "51659fa7e8b2a8df216c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/51659fa7e8b2a8df216c__gsv-pittsburgh-21822-Crosswalk.png",
+    "sha256": "f57836d0968c2a3cb7a267863e21d6c6851025cdbefaf970e60ee68908fcb19c"
+  },
+  {
+    "sample_id": "52d922b2d5edf34bd9f6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/52d922b2d5edf34bd9f6__gsv-pittsburgh-6973-SurfaceProblem.png",
+    "sha256": "ff912870a242bd4eb6318354f2586b6d0b00930e7aab0da5810a82f74ba9ae6a"
+  },
+  {
+    "sample_id": "55a5183790b89b8e6aff",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/55a5183790b89b8e6aff__gsv-pittsburgh-14067-SurfaceProblem.png",
+    "sha256": "499f865d9297aff30248960b56044a78dbc47d977b8baad71cc8abc55abbe5b2"
+  },
+  {
+    "sample_id": "55ca50922124ec357e88",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/55ca50922124ec357e88__gsv-pittsburgh-2578-SurfaceProblem.png",
+    "sha256": "fb9afdf42ada2204bf767da7c2e89576456c1daf659704e0fe09a8753ebcc7f6"
+  },
+  {
+    "sample_id": "568e19892a785df59ee6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/568e19892a785df59ee6__2026-10-29-164559_hyprshot.png",
+    "sha256": "6fd305f4e8df9d097d0b463863eb1f9c5d547ca00433e36bb67b04b85a4eae34"
+  },
+  {
+    "sample_id": "568e8af2021833f9ad4f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/568e8af2021833f9ad4f__gsv-pittsburgh-6695-SurfaceProblem.png",
+    "sha256": "6628f91306d14db1c2804b7960d757be919f65707da1ee6234f44a964f4f3a7d"
+  },
+  {
+    "sample_id": "56d5a8685fdc2dac7e92",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/56d5a8685fdc2dac7e92__2026-10-29-165303_hyprshot.png",
+    "sha256": "2f6d3533048a565648ee720e0a040ea95f72cf0d3fa499ef721737c4eb2205f1"
+  },
+  {
+    "sample_id": "56fe6c53c4f7c1015711",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/56fe6c53c4f7c1015711__gsv-pittsburgh-4380-SurfaceProblem.png",
+    "sha256": "71ffc4552fb4a923b7eb746f047b7cc7c584ae4520967e5c13e492ef40a93175"
+  },
+  {
+    "sample_id": "5745364a31d5613270de",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/5745364a31d5613270de__gsv-pittsburgh-15030-CurbRamp.png",
+    "sha256": "28577a09929b2f2dd7c1bebecef8520bee85db7cd7b84dad375bea969b00af4d"
+  },
+  {
+    "sample_id": "5767deb6018030b064e4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/5767deb6018030b064e4__gsv-pittsburgh-21743-Crosswalk.png",
+    "sha256": "a8dca161725c368d6c32e32a957ebe00be26aebbdae7fd74609732327fb11482"
+  },
+  {
+    "sample_id": "578d496e5330a83e4e82",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/578d496e5330a83e4e82__gsv-pittsburgh-4294-SurfaceProblem.png",
+    "sha256": "e77ce451d4f5eff960c8ffb251b16e6fb1258a01326a92de20f34c1b5a97420b"
+  },
+  {
+    "sample_id": "57c906e6c290948ff25e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/57c906e6c290948ff25e__gsv-pittsburgh-14107-SurfaceProblem.png",
+    "sha256": "49887c0120ca46b76cd89b16f694a07d1909e77ae7258da01bcb42706a047a66"
+  },
+  {
+    "sample_id": "5850df1558329c1909c6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/5850df1558329c1909c6__gsv-pittsburgh-10495-no_obstacles.png",
+    "sha256": "1bd5161d25f0e7505d76ff81d923733743d518b0ce961b96dfd573aed762c012"
+  },
+  {
+    "sample_id": "599458a220c3c863f145",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/599458a220c3c863f145__gsv-pittsburgh-10120-CurbRamp.png",
+    "sha256": "c1a28285872daa443fa7f686adad9cabd181e01c427de0886da6179cd08efe82"
+  },
+  {
+    "sample_id": "5a738b133f81e0976025",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/5a738b133f81e0976025__gsv-pittsburgh-3902-CurbRamp.png",
+    "sha256": "dc46e8d849225843825c230e21275ebc8d28dc4734fa10b5b3b69ab5e9f2efcd"
+  },
+  {
+    "sample_id": "5a86a2ed11b2c5584368",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/5a86a2ed11b2c5584368__gsv-pittsburgh-11870-Obstacle.png",
+    "sha256": "45df7f84361f8cd3caca0a2271ab644b5feda9d7afd1bb510caa667ead785192"
+  },
+  {
+    "sample_id": "5acd5891e7f294eaef69",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/5acd5891e7f294eaef69__gsv-pittsburgh-14275-CurbRamp.png",
+    "sha256": "3ef8641f41957bdbf5badfe804034448b374299251840ae41c1060b5443c5fc7"
+  },
+  {
+    "sample_id": "5be2d6eb0d37e06a3a69",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/5be2d6eb0d37e06a3a69__2026-10-29-163705_hyprshot.png",
+    "sha256": "4ee68953ed4bd4c1d1d118455515e8c73b9c7398cfef77fdbc00b9f9bf31b0da"
+  },
+  {
+    "sample_id": "5c9039224f9739056bb8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/5c9039224f9739056bb8__gsv-pittsburgh-10365-SurfaceProblem.png",
+    "sha256": "e24eac3c46cdae086f11b84d2583fc5aee1f3b98377a44cd843d9b025782b957"
+  },
+  {
+    "sample_id": "5e03b4bb1f1e9133f8ec",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/5e03b4bb1f1e9133f8ec__gsv-pittsburgh-16056-CurbRamp.png",
+    "sha256": "07957939d60aa7f84544d7ec1029ce5e59ea3a5e6bd33fab2960d371c921e2b8"
+  },
+  {
+    "sample_id": "5e5f33794ea5634a7cf6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/5e5f33794ea5634a7cf6__gsv-pittsburgh-5536-CurbRamp.png",
+    "sha256": "efcc665c8cd1c02b55e512dfd13e526ad587878465e3b7cc4a31fca8f19962d3"
+  },
+  {
+    "sample_id": "5ee9b9db42087f79acca",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/5ee9b9db42087f79acca__gsv-pittsburgh-137-CurbRamp.png",
+    "sha256": "de55e3a32190e56d39bb991411a7f2e16b0a38a3505cb9237a6033b8d73e29f2"
+  },
+  {
+    "sample_id": "5f26bc2cf4bba3b295b4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/5f26bc2cf4bba3b295b4__gsv-pittsburgh-13886-SurfaceProblem.png",
+    "sha256": "757149f31168fff9bf38b10be4229fbca6aa5f1b2d86d8b102dd30a7ef39427d"
+  },
+  {
+    "sample_id": "5faf4ed1d95800eebd05",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/5faf4ed1d95800eebd05__gsv-pittsburgh-1878-SurfaceProblem.png",
+    "sha256": "01f8f940fe1bb96053bf1ff7a89ae7301bf73feba957622e7a29e1ff0a4de1c9"
+  },
+  {
+    "sample_id": "60c0e1efec77e801d04a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/60c0e1efec77e801d04a__gsv-pittsburgh-18296-Crosswalk.png",
+    "sha256": "141e346e4f0e2a381bb398cfb96cb322d2ca4d0fd0839e3a9eed5e13420520c2"
+  },
+  {
+    "sample_id": "6150539fa179de298e95",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/6150539fa179de298e95__gsv-pittsburgh-15304-CurbRamp.png",
+    "sha256": "4fc2fc9e007d3c4b6f87f529ba28427eb97e344dede3ad5b2c1bd3d4f6df1e3f"
+  },
+  {
+    "sample_id": "61f83107302039ea2def",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/61f83107302039ea2def__gsv-pittsburgh-11268-SurfaceProblem.png",
+    "sha256": "3a28ccd9f8834b30e42ad853a50f5ae706109883e5fa93c6bc2ecee70f345f9d"
+  },
+  {
+    "sample_id": "6222ca6df1927343cdb8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/6222ca6df1927343cdb8__gsv-pittsburgh-15257-CurbRamp.png",
+    "sha256": "018dc8dc1e5b2c501cbd5341b260faa383b081179d1ebb53ca8b15ae40a0548c"
+  },
+  {
+    "sample_id": "6236ef2fab230d0a8b20",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/6236ef2fab230d0a8b20__gsv-pittsburgh-14141-CurbRamp.png",
+    "sha256": "ef7b7df1850d67698bdfb6f00cf5b4803cdc2a83024c4e057921f7fe1641b4d6"
+  },
+  {
+    "sample_id": "6395db7bd8592a5a3565",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/6395db7bd8592a5a3565__gsv-pittsburgh-8162-CurbRamp.png",
+    "sha256": "3e6c7d88513c288a73f3868f58df6be2912ed41817c8392960ccdca614ed1aec"
+  },
+  {
+    "sample_id": "6540f0b8b766cd894aba",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/6540f0b8b766cd894aba__gsv-pittsburgh-3033-CurbRamp.png",
+    "sha256": "febd23a7967a40d62d9fe6aacaf9b835e285ca0725b6af781726188c9976f440"
+  },
+  {
+    "sample_id": "65c2eca112ddaebe1cd0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/65c2eca112ddaebe1cd0__gsv-pittsburgh-8619-SurfaceProblem.png",
+    "sha256": "89fc2e410cad3257889720f2c463fe40a4186562ca6f68aafc2e855183e47f62"
+  },
+  {
+    "sample_id": "65e9d989af9522d05507",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/65e9d989af9522d05507__2026-10-29-165315_hyprshot.png",
+    "sha256": "e30b6e549dbadd03024a223cec0cd75876d870c6d154193010afc392bcf8d393"
+  },
+  {
+    "sample_id": "662f090b9ac626d36327",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/662f090b9ac626d36327__gsv-pittsburgh-8950-Obstacle.png",
+    "sha256": "28c6e354cf9b6000c76734c8b27b96a413df96f258c01b7ecaa76775dcbae8b5"
+  },
+  {
+    "sample_id": "66616f111808f37a5056",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/66616f111808f37a5056__gsv-pittsburgh-7121-CurbRamp.png",
+    "sha256": "d51b9bb78d876330f06f93a351141c3b0ebad46b093f0ff52c37ea60674f664d"
+  },
+  {
+    "sample_id": "6676303f27d8374106e4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/6676303f27d8374106e4__gsv-pittsburgh-8646-SurfaceProblem.png",
+    "sha256": "5e6d863ad39ab34d3c6fc49fe9cc953fbc8ac020c0ed6c5b16eccf1505bfaa06"
+  },
+  {
+    "sample_id": "67e343f0a18853bad741",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/67e343f0a18853bad741__gsv-pittsburgh-7281-SurfaceProblem.png",
+    "sha256": "080cffc021d38d9120f0261f66d58dbb422d29a3c7866465a663c4ee30c771f7"
+  },
+  {
+    "sample_id": "67f39b5282a0f088d652",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/67f39b5282a0f088d652__gsv-pittsburgh-9612-Obstacle.png",
+    "sha256": "00b19b3a732421ba223594d9e5b35a13aa318bf78e9abec49787a96e2db7ebb1"
+  },
+  {
+    "sample_id": "68c13d66bd3453589971",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/68c13d66bd3453589971__gsv-pittsburgh-7143-SurfaceProblem.png",
+    "sha256": "51a820aca31afb53b5c6a7f0ef2b522dfb5ad10d3e860ae60edad72ce03388c0"
+  },
+  {
+    "sample_id": "699c6b48529643d607e8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/699c6b48529643d607e8__gsv-pittsburgh-10169-SurfaceProblem.png",
+    "sha256": "a6cc4e1624d4c53a166da7b45bd61f7034a1c99b5549da69eebe1296964d9858"
+  },
+  {
+    "sample_id": "6a1b0fc517227b956d3e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/6a1b0fc517227b956d3e__2026-10-29-164438_hyprshot.png",
+    "sha256": "e2b6060656aa89a8d206f5ceb93c6106273f3e2465e39860079ec044515420c3"
+  },
+  {
+    "sample_id": "6ab6fce2fe8e60722158",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/6ab6fce2fe8e60722158__gsv-pittsburgh-3370-CurbRamp.png",
+    "sha256": "8913becb440637dff842ed1e8b3859cccae0cc2c193025785ab85a5228d742ce"
+  },
+  {
+    "sample_id": "6d01538ca81e16da2f81",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/6d01538ca81e16da2f81__2026-10-29-163615_hyprshot.png",
+    "sha256": "7b067bd6109101304eb701e328ca3b0bba08732e5e45919c5ae241f0eb13a6bc"
+  },
+  {
+    "sample_id": "6e61d55b65c6103660f3",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/6e61d55b65c6103660f3__gsv-pittsburgh-11848-CurbRamp.png",
+    "sha256": "f0f8c683f3f5d710edd35afb010219aea80a06e48040f10af08930f608768520"
+  },
+  {
+    "sample_id": "6ed214e40431c44c7347",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/6ed214e40431c44c7347__gsv-pittsburgh-9746-SurfaceProblem.png",
+    "sha256": "2bf8d20c49f189a9fb4c50b0fb2544e14a75e8ca683a3a67ae445c01c9355a89"
+  },
+  {
+    "sample_id": "6f32319c1f286290954e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/6f32319c1f286290954e__gsv-pittsburgh-15497-CurbRamp.png",
+    "sha256": "50c3b22128b64b543d841017d049082f74c2cc0c50df4bb22d9ba0d572d69843"
+  },
+  {
+    "sample_id": "6fa7d0923a4404f57e1a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/6fa7d0923a4404f57e1a__gsv-pittsburgh-10594-SurfaceProblem.png",
+    "sha256": "4d1b5bbdbb4a60804ee92c6e57f925c91fa6ab600fba5d5742c47a34401087a9"
+  },
+  {
+    "sample_id": "6fdc571a9d75be927b93",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/6fdc571a9d75be927b93__gsv-pittsburgh-13178-Obstacle.png",
+    "sha256": "6baef95c6142b1a6a200cb42736a2afc7afbd3552639100ed48878b939c4f9ad"
+  },
+  {
+    "sample_id": "6ffc03232879ba4c6053",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/6ffc03232879ba4c6053__gsv-pittsburgh-10487-CurbRamp.png",
+    "sha256": "f42db43abe0c431f02f4d8601b88fac59dc4f97dcb1ddd01c38b5f25fcd74d9e"
+  },
+  {
+    "sample_id": "706c627fac583f1dfb86",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/706c627fac583f1dfb86__gsv-pittsburgh-15491-SurfaceProblem.png",
+    "sha256": "a7886f0bff9fc535a44805aff42916cd114124d7e79eeb5537036be49d75dd52"
+  },
+  {
+    "sample_id": "70e7ab75617b3411b2c3",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/70e7ab75617b3411b2c3__gsv-pittsburgh-9424-SurfaceProblem.png",
+    "sha256": "cc92945c6ea4e6ab972f47cadb62c24aebc4393854cb654a250b4a80db8e5667"
+  },
+  {
+    "sample_id": "71fded021c14b60a25fd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/71fded021c14b60a25fd__gsv-pittsburgh-13273-CurbRamp.png",
+    "sha256": "287e476d4a4a9998e7bcacc33a84f8a9485265eb7d3ba6ca124542ff43068dad"
+  },
+  {
+    "sample_id": "73c0d27374f22b32a214",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/73c0d27374f22b32a214__gsv-pittsburgh-11307-CurbRamp.png",
+    "sha256": "a75e65e3c4cd4aac8ddcca2a29a183bb224094881409fa95cda082c8464c28b6"
+  },
+  {
+    "sample_id": "73cf277856ed0508a0fa",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/73cf277856ed0508a0fa__gsv-pittsburgh-11053-CurbRamp.png",
+    "sha256": "d3d3db326ae3b37c233717b64eafaf0487afb393202b649dc3d8c32d26fe2efc"
+  },
+  {
+    "sample_id": "73e70c09beb7af22007b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/73e70c09beb7af22007b__2026-10-29-164332_hyprshot.png",
+    "sha256": "b9e213366240fe64c76281105a2dc98e243d86d82d3f688fe1f3f86cc4b2d0d9"
+  },
+  {
+    "sample_id": "74ca26cbec56d69eb9e3",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/74ca26cbec56d69eb9e3__gsv-pittsburgh-15156-CurbRamp.png",
+    "sha256": "41a4cbdaab71eb7bc02b24e738b8bcd58636b51a25226a90796b3acc49ecf8b7"
+  },
+  {
+    "sample_id": "75d6362df93877c9199d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/75d6362df93877c9199d__gsv-pittsburgh-1839-SurfaceProblem.png",
+    "sha256": "68876b41adb9896a5aebd20e6a22a6aad40d3d3438e2e2de4d7f65637d507693"
+  },
+  {
+    "sample_id": "797fed07a20869cb5dd4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/797fed07a20869cb5dd4__gsv-pittsburgh-4376-CurbRamp.png",
+    "sha256": "d060010c8f495c7ec55e7e57ea15629dd03fdc1f13faf7fb0b739139634e132d"
+  },
+  {
+    "sample_id": "7a3eeff13049176c1535",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/7a3eeff13049176c1535__gsv-pittsburgh-1455-CurbRamp.png",
+    "sha256": "f7ecc0948e0ec377de404e1c040c741ffea76dd8e54701d3061a2ba7d92bcaf4"
+  },
+  {
+    "sample_id": "7bdd7a7d254f99751764",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/7bdd7a7d254f99751764__gsv-pittsburgh-11293-CurbRamp.png",
+    "sha256": "14e45888041b36aa2d7cef1864428db21fd29b2405f688189012ebab5405dc13"
+  },
+  {
+    "sample_id": "7c60f585fb963c94db43",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/7c60f585fb963c94db43__gsv-pittsburgh-22356-no_obstacles.png",
+    "sha256": "08d08eb6718a963664aa6418b02ed1d22691cbee20b62b9cc3469f43f1f4c684"
+  },
+  {
+    "sample_id": "7cea9436b0ac81c3e89e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/7cea9436b0ac81c3e89e__gsv-pittsburgh-5126-SurfaceProblem.png",
+    "sha256": "96009ce1d061397d830ffeddd80a16ed7176d5f23ba1ddfbfe1b6b0a74141d78"
+  },
+  {
+    "sample_id": "7e4a800df2cb121acc89",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/7e4a800df2cb121acc89__gsv-pittsburgh-992-CurbRamp.png",
+    "sha256": "5b86321ea356ae563fa67a3e3fc4a69bfd8210a3413aa07a42a4b75a39ba5b27"
+  },
+  {
+    "sample_id": "7eb359a858d74dba00c0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/7eb359a858d74dba00c0__2026-10-29-164511_hyprshot.png",
+    "sha256": "2ce4516b560252dd5c31d1d26946e79be367bb88b772ac2e3b6806705c339994"
+  },
+  {
+    "sample_id": "7ec3b09abf66657a07d1",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/7ec3b09abf66657a07d1__2026-10-29-163640_hyprshot.png",
+    "sha256": "6a113afe066d7b4b4f7cbccafd3f17b82b11e2d1ff6685364fca4108fe1b462f"
+  },
+  {
+    "sample_id": "7ef61a9c36fb0c11daf0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/7ef61a9c36fb0c11daf0__gsv-pittsburgh-15250-CurbRamp.png",
+    "sha256": "d42a50890623b065d91dc98cf7b6c3b312217fbb04aa0ff2de1944e8ec7d75fa"
+  },
+  {
+    "sample_id": "7f070ddf7086ac71db09",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/7f070ddf7086ac71db09__gsv-pittsburgh-11250-CurbRamp.png",
+    "sha256": "651f34a6beb0e3d2da818c248958816e238e0d058ae064e1fbce6c8bc71ce068"
+  },
+  {
+    "sample_id": "7f371834979391f8e5f4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/7f371834979391f8e5f4__gsv-pittsburgh-1750-CurbRamp.png",
+    "sha256": "a3365828624f663eace6dcd2d63171afb6f8aabfe1d2cf9b249eda87c8f40540"
+  },
+  {
+    "sample_id": "806aa56876b68b2bd33c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/806aa56876b68b2bd33c__gsv-pittsburgh-9544-CurbRamp.png",
+    "sha256": "d56f8b44e88bb82b99c27333fa7b346e11c7daa204da7f01f242cbb937df3735"
+  },
+  {
+    "sample_id": "80d66774f0c89d6839c7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/80d66774f0c89d6839c7__gsv-pittsburgh-5575-SurfaceProblem.png",
+    "sha256": "be0153a059db8fc2ee1919ee5c15bc1ce313b5a53189cf005ebdce101b02bccf"
+  },
+  {
+    "sample_id": "8112c39b305f9e2f6163",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/8112c39b305f9e2f6163__gsv-pittsburgh-1001-SurfaceProblem.png",
+    "sha256": "02ed08e4d88db5f48251801e66812abd7b18692c008c6fd89a21212ff2ecd742"
+  },
+  {
+    "sample_id": "814180ac81ff7aefd9e4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/814180ac81ff7aefd9e4__2026-10-29-165113_hyprshot.png",
+    "sha256": "898e91461acad3ddf0d49bfd1f09d573ffcadb90501c7c4656924d258bee8e43"
+  },
+  {
+    "sample_id": "8144d12b3a318d71f43e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/8144d12b3a318d71f43e__gsv-pittsburgh-8612-SurfaceProblem.png",
+    "sha256": "4735a5551c4268bf89377f3e62c8b967a51399fb890927006d8226d562c00691"
+  },
+  {
+    "sample_id": "815da0133380cb726f8a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/815da0133380cb726f8a__gsv-pittsburgh-19791-Crosswalk.png",
+    "sha256": "934d2b566f3328b02e36114a4fcf2b80a325c87fe52d16bd83d28fb5d92077cd"
+  },
+  {
+    "sample_id": "81b364f971ce304e4a31",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/81b364f971ce304e4a31__gsv-pittsburgh-10977-SurfaceProblem.png",
+    "sha256": "32770421783b8dde71e1b55a33a9fab7096bef2e99391c9dbced371c07f34874"
+  },
+  {
+    "sample_id": "82ce02e939ae5ec047ea",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/82ce02e939ae5ec047ea__gsv-pittsburgh-15315-CurbRamp.png",
+    "sha256": "37f1e97dbba95f48dc50838084ac8e5f52ef9ec6616b8b44804b7abbd4297829"
+  },
+  {
+    "sample_id": "83adee8598d124791c7a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/83adee8598d124791c7a__gsv-pittsburgh-7337-CurbRamp.png",
+    "sha256": "62deb37d231d0596c713ff48e854f312d345799c3a7d3ac20906af71bf966319"
+  },
+  {
+    "sample_id": "8489a32467acb405d4cd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/8489a32467acb405d4cd__gsv-pittsburgh-18457-CurbRamp.png",
+    "sha256": "eb638310fb510bbdf9c48aea76e5b48e1f98518fc59ad8aaa9d635ae4237a147"
+  },
+  {
+    "sample_id": "877c170b628881113248",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/877c170b628881113248__gsv-pittsburgh-16959-no_obstacles.png",
+    "sha256": "af4ac7fffcfa543fbb9606f92f40cbc8da2e8efdbed3920c00f3eba23a6f1548"
+  },
+  {
+    "sample_id": "87e5953ffdc64a1ebcf0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/87e5953ffdc64a1ebcf0__gsv-pittsburgh-9630-SurfaceProblem.png",
+    "sha256": "4409536d8141fe556c1d9db59b12be8013931652d318d42e518ae7f342f7881c"
+  },
+  {
+    "sample_id": "8974f981df839fb60f5e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/8974f981df839fb60f5e__gsv-pittsburgh-9537-SurfaceProblem.png",
+    "sha256": "806d3751d7ec0395824fc6a9035dde0dac643be495acf1e3282bba47f8dc8fef"
+  },
+  {
+    "sample_id": "89c0f92f6e41bb9c6cd6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/89c0f92f6e41bb9c6cd6__gsv-pittsburgh-22566-no_obstacles.png",
+    "sha256": "11d0c4c8fcd62ec68aa8e2779b3d9b9d9ed45e12cfd63b8b20612e4da412131b"
+  },
+  {
+    "sample_id": "8addf796d9cf015fa8a8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/8addf796d9cf015fa8a8__2026-10-29-163340_hyprshot.png",
+    "sha256": "f6ffde02181602e919f66565045606ccc62993f010f33e8e1ec2d63335871f07"
+  },
+  {
+    "sample_id": "8b6e04d7517c68a7af76",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/8b6e04d7517c68a7af76__gsv-pittsburgh-10194-CurbRamp.png",
+    "sha256": "0ed35dacbebfd4cf442c94684aab5c55f2e0c9a28028b44bf0731aed55c5b78a"
+  },
+  {
+    "sample_id": "8d6f9eb8a0fd4773bff1",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/8d6f9eb8a0fd4773bff1__gsv-pittsburgh-7093-CurbRamp.png",
+    "sha256": "5c9d85f2cbb49abdc620a7628742c9d590aef76a3b9910927615942d72772b99"
+  },
+  {
+    "sample_id": "8d95d38a2016b55ba603",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/8d95d38a2016b55ba603__2026-10-29-165237_hyprshot.png",
+    "sha256": "86e1a605d6bb07fe082e1fa3cdea1960775e18902d3045130e902833248cffa5"
+  },
+  {
+    "sample_id": "8de5a91f8ff428b2651d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/8de5a91f8ff428b2651d__gsv-pittsburgh-8580-CurbRamp.png",
+    "sha256": "08338fdd770ce5a90b46637d0f5121b096c0c35ebeec982873ff6235f9161ad3"
+  },
+  {
+    "sample_id": "8ea6115eca6274bb844c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/8ea6115eca6274bb844c__gsv-pittsburgh-14066-SurfaceProblem.png",
+    "sha256": "bb8e7607a1aba45147cce58d8c38bf5e0fb84de40d46b21833e894f062a40468"
+  },
+  {
+    "sample_id": "8eac58a75e515276bdf4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/8eac58a75e515276bdf4__2026-10-29-164209_hyprshot.png",
+    "sha256": "ee3a01f97fa5dd17c6cad54445b54f32effbff2ce7ac14cf5e25c22c6572cbe4"
+  },
+  {
+    "sample_id": "8f24501afc3b14d05211",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/8f24501afc3b14d05211__gsv-pittsburgh-9075-CurbRamp.png",
+    "sha256": "630ed49024ab1469d71f003affd95e5c25f23d1e30cc1f29c3f640e761e463c7"
+  },
+  {
+    "sample_id": "8f2b20e5978ef7b7ea61",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/8f2b20e5978ef7b7ea61__gsv-pittsburgh-4023-SurfaceProblem.png",
+    "sha256": "460d14ad18c3b85cc66958d4de85514b544f057a987ec6c8b5188d5ec68e35ef"
+  },
+  {
+    "sample_id": "8f925adcd3889934cf1f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/8f925adcd3889934cf1f__gsv-pittsburgh-10301-CurbRamp.png",
+    "sha256": "0fe0445f0ecdb76631bc160147f49da22b56c1728d57ee7fe585fd874b4048f7"
+  },
+  {
+    "sample_id": "9028c85662efe74a83b4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9028c85662efe74a83b4__gsv-pittsburgh-8349-SurfaceProblem.png",
+    "sha256": "77cc192ddeea2ef1f082df280f91ddbeb59b665319ef4a9575092403b5df5b73"
+  },
+  {
+    "sample_id": "923e70818e59151e7651",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/923e70818e59151e7651__gsv-pittsburgh-3457-SurfaceProblem.png",
+    "sha256": "a6739dcea27e56c638a21ffbc4c2ec9313f7308d3fdd17616d81c0fb869089fa"
+  },
+  {
+    "sample_id": "927298cd2e157a1dbc0d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/927298cd2e157a1dbc0d__gsv-pittsburgh-10702-Obstacle.png",
+    "sha256": "7c9f09271183337d2ee5f64d4ea23cbf1afec3dc3e954b05f2308dad46ae2dcd"
+  },
+  {
+    "sample_id": "93d7635113195bee8178",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/93d7635113195bee8178__2026-10-29-163234_hyprshot.png",
+    "sha256": "a5877630ae48a68c069dd9176f217e5b4b7b564d63a6a1c48aad72d9bcace394"
+  },
+  {
+    "sample_id": "944c9a869c5559a81e96",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/944c9a869c5559a81e96__gsv-pittsburgh-15442-no_obstacles.png",
+    "sha256": "83df46b2aecb0dcf22878c65bb42a42fed88aebcfbe1e2b02865026cd556e630"
+  },
+  {
+    "sample_id": "94a171dce410fdcf1643",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/94a171dce410fdcf1643__gsv-pittsburgh-7862-SurfaceProblem.png",
+    "sha256": "4078261d7008d3b6e283817b2438ea0f813bff29a2bea0de46e032b59905b380"
+  },
+  {
+    "sample_id": "94b1101d3a08d7b7f619",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/94b1101d3a08d7b7f619__2026-10-29-165136_hyprshot.png",
+    "sha256": "298c694883811da269af034a365b96de68e75d8690e32f2a72c76e65b3547897"
+  },
+  {
+    "sample_id": "94b3df289236b7bb0f87",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/94b3df289236b7bb0f87__gsv-pittsburgh-15866-CurbRamp.png",
+    "sha256": "094e88f57fa33abda1744b80d00accd3f74db80c54dd0ff4a06a22cbcd84153d"
+  },
+  {
+    "sample_id": "94da2e7da3dff2708e36",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/94da2e7da3dff2708e36__gsv-pittsburgh-9665-CurbRamp.png",
+    "sha256": "61eda6c28d3ec7e1b6373b8e0e8216ad6d4abf091f4958f5e38f51b62ef02517"
+  },
+  {
+    "sample_id": "95e47c5cbc330fc588f4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/95e47c5cbc330fc588f4__gsv-pittsburgh-1121-SurfaceProblem.png",
+    "sha256": "b363bd2e7c4d68c885c00928b4bdba76d11bf0cb74ea5763e2bf74b312a7f777"
+  },
+  {
+    "sample_id": "967481892b69c346e137",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/967481892b69c346e137__gsv-pittsburgh-20-CurbRamp.png",
+    "sha256": "15062eb0ce2d26e7d6d08027b57476d6b66d42129a28966654b4d8b16b3edc12"
+  },
+  {
+    "sample_id": "9727ea7b184e14f9ff72",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9727ea7b184e14f9ff72__gsv-pittsburgh-11470-SurfaceProblem.png",
+    "sha256": "a379f961325a479244c03a8c856084c4782f2847448768fc4726cde5acf03792"
+  },
+  {
+    "sample_id": "9735a3b048cd30748e95",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9735a3b048cd30748e95__gsv-pittsburgh-2682-CurbRamp.png",
+    "sha256": "c98fdab9bc5193eb7beb0b58cfd529cf37628970adfd701eacf77d11ade9c106"
+  },
+  {
+    "sample_id": "97ae6533038d8da835a0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/97ae6533038d8da835a0__2026-10-29-164903_hyprshot.png",
+    "sha256": "73d3797c975d44695798f0d73d01ae00340986ec48a0990e43c27f1aaa9e6a91"
+  },
+  {
+    "sample_id": "991887f324ff614ea9be",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/991887f324ff614ea9be__gsv-pittsburgh-22359-SurfaceProblem.png",
+    "sha256": "b0edf30df5f0c7f9f38bd36ce84afca741297817234a7a2f275f59626313fab4"
+  },
+  {
+    "sample_id": "99ec359c15fa4c56099e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/99ec359c15fa4c56099e__gsv-pittsburgh-12652-SurfaceProblem.png",
+    "sha256": "0522bc4be5108b6d5ed5786d8203f3d27dfdf821a9861c270b05ca4a5cf74b95"
+  },
+  {
+    "sample_id": "9a135903cff3b4671dda",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9a135903cff3b4671dda__gsv-pittsburgh-1631-SurfaceProblem.png",
+    "sha256": "a859c6c6f8725e02c01289a4af2e6e4a3113ca31341696ea9c36d1d73e07702b"
+  },
+  {
+    "sample_id": "9a7ac16d771e04421b74",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/9a7ac16d771e04421b74__gsv-pittsburgh-8432-SurfaceProblem.png",
+    "sha256": "03140d256f4ab42ad04086a54ce422f5d81abf6c6eb80bce229191aaee6d84bf"
+  },
+  {
+    "sample_id": "9b499eb41adfcd5fa573",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9b499eb41adfcd5fa573__gsv-pittsburgh-4320-SurfaceProblem.png",
+    "sha256": "e49e5ac570dddfb5f47cf06d48486df5813575d2d8408a6c7d10ed263732299a"
+  },
+  {
+    "sample_id": "9c048df2772966099918",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9c048df2772966099918__gsv-pittsburgh-10242-CurbRamp.png",
+    "sha256": "658402bca24a8c7e8493b5f66dcef1cdd1c98d09e5a6df53c21ee907135deb4f"
+  },
+  {
+    "sample_id": "9d19097ad77e6d8a32e4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9d19097ad77e6d8a32e4__gsv-pittsburgh-12386-CurbRamp.png",
+    "sha256": "c0dea0a18ad308193194a6c54352a6ed6f093367e1a8f0b90ee5b7fb4c619252"
+  },
+  {
+    "sample_id": "9d86a8122232afc1cf85",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9d86a8122232afc1cf85__gsv-pittsburgh-15457-CurbRamp.png",
+    "sha256": "81f967a0c16b63c3d6073a0eebb205c4c48454bc5a9f0f52225ee0a2d2b42cca"
+  },
+  {
+    "sample_id": "9d8cc72b58687d5c9f8e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9d8cc72b58687d5c9f8e__gsv-pittsburgh-10464-SurfaceProblem.png",
+    "sha256": "f4a1b062c813bbe07efa1dfe80de1226b3d7c89a5482ee7db308fc868745b0c2"
+  },
+  {
+    "sample_id": "9dff67bae7ccd7ea2f98",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/9dff67bae7ccd7ea2f98__gsv-pittsburgh-12401-SurfaceProblem.png",
+    "sha256": "b52cc9a7a565d4c246bc8f7dc98e10ae210f3e40cf135d55987d2641f6cd8da9"
+  },
+  {
+    "sample_id": "9e0203f46ed14f3bad1a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/9e0203f46ed14f3bad1a__gsv-pittsburgh-10800-CurbRamp.png",
+    "sha256": "8f2b880a03c66de15ed2e5e6279c31898cf2e8be793623b3457984a5ebb7dd62"
+  },
+  {
+    "sample_id": "9e1a14e4fdaeaf640f23",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/9e1a14e4fdaeaf640f23__gsv-pittsburgh-7177-SurfaceProblem.png",
+    "sha256": "6a63494ca1f59acc529ac262c60659623874512e45a50830a5501dcabe7a2b73"
+  },
+  {
+    "sample_id": "9ed776f82bb13d9416d1",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/9ed776f82bb13d9416d1__gsv-pittsburgh-2689-SurfaceProblem.png",
+    "sha256": "b8b1dbf0ebf101f13b59c6bc359afd4bce4e1dd099fe0992c3d81f4e1f5b7732"
+  },
+  {
+    "sample_id": "9f972e808cabed04b0e8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/9f972e808cabed04b0e8__2026-10-29-164429_hyprshot.png",
+    "sha256": "fa1b1575b44e4f217ad26298493a84fe4acee36e11e7e7a28c8860af7a507587"
+  },
+  {
+    "sample_id": "a25a2b75c24519add552",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/a25a2b75c24519add552__gsv-pittsburgh-11183-no_obstacles.png",
+    "sha256": "50aba57b65b004b6306723f337ad469d7c83dcae35be8000bbebfc2fbfb8d7e7"
+  },
+  {
+    "sample_id": "a34814404ed5ef4d419a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/a34814404ed5ef4d419a__gsv-pittsburgh-11099-Obstacle.png",
+    "sha256": "755867fe4c1bf041dad6475a389bdac3438bc230504c3414197791b0440615d6"
+  },
+  {
+    "sample_id": "a391522ec544f44be43d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/a391522ec544f44be43d__gsv-pittsburgh-12954-CurbRamp.png",
+    "sha256": "1a0086af420549848242de6cf4f35c96c7f1ca72f69f20c31b666aa51abe3266"
+  },
+  {
+    "sample_id": "a4665a5097b5e9b94a76",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/a4665a5097b5e9b94a76__gsv-pittsburgh-107-CurbRamp.png",
+    "sha256": "c6e9112ec8d35b53968e97c51ea5028b3a393536b37356745b3f73d5aa69dbcb"
+  },
+  {
+    "sample_id": "a755b2fa6af9fb882b5a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/a755b2fa6af9fb882b5a__gsv-pittsburgh-10121-CurbRamp.png",
+    "sha256": "c1a28285872daa443fa7f686adad9cabd181e01c427de0886da6179cd08efe82"
+  },
+  {
+    "sample_id": "a7d8545a6b91b1e8361f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/a7d8545a6b91b1e8361f__gsv-pittsburgh-23740-SurfaceProblem.png",
+    "sha256": "851ff4f166ad5936c87dfb34fc8aba604174a6586c43d6954cf0a95fbd25425a"
+  },
+  {
+    "sample_id": "a81e2b91cd40663921ca",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/a81e2b91cd40663921ca__2026-10-29-163417_hyprshot.png",
+    "sha256": "736286376da4e7d7b5da9a2d427f915e0898149dda0b0968a1f633f18823ad4a"
+  },
+  {
+    "sample_id": "a901835345d22d670836",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/a901835345d22d670836__gsv-pittsburgh-5294-CurbRamp.png",
+    "sha256": "ddae4c70e247159c81f7439db0a7f356243f0bac2e7e168ddb4a2cb6f60458be"
+  },
+  {
+    "sample_id": "a91618b2c30dcc5fbc49",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/a91618b2c30dcc5fbc49__gsv-pittsburgh-11617-CurbRamp.png",
+    "sha256": "a5d2440a56f83610cdbf7d13fb6675288128b9764ea5a03c3210fa0483bd2901"
+  },
+  {
+    "sample_id": "aa279fbd4ce6170985ef",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/aa279fbd4ce6170985ef__gsv-pittsburgh-11360-SurfaceProblem.png",
+    "sha256": "b8d0c1ff58d3d16a0a4cf7ce4156c093a449a0f2981b5731ce09b71331b70a54"
+  },
+  {
+    "sample_id": "aa83e552abd672f55db0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/aa83e552abd672f55db0__gsv-pittsburgh-6858-CurbRamp.png",
+    "sha256": "a08848e6ac6dc0a87a732f2cfd4c47bbb7c59fa79fb14f47987f1b4eda76eef5"
+  },
+  {
+    "sample_id": "aa98099f65cd56603289",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/aa98099f65cd56603289__gsv-pittsburgh-8644-SurfaceProblem.png",
+    "sha256": "18e91e71c2f2e6506909d25150fcaff3efedcdbf96d7b468ba77693d91d90f0c"
+  },
+  {
+    "sample_id": "abf73a908498e8fd83dd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/abf73a908498e8fd83dd__gsv-pittsburgh-15726-CurbRamp.png",
+    "sha256": "f318b689ea7da25c61019eea141e37e2fa9df292c4731372d6eab7e289fcf876"
+  },
+  {
+    "sample_id": "aead8f6c35d0dec27606",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/aead8f6c35d0dec27606__gsv-pittsburgh-13521-CurbRamp.png",
+    "sha256": "16d941f8ed519baacf1834a7b374e0dc64b11770cc4f34ef736205890ca74309"
+  },
+  {
+    "sample_id": "afc996569eaac48d47a4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/afc996569eaac48d47a4__gsv-pittsburgh-21588-Crosswalk.png",
+    "sha256": "3e1628dd35acbf774d9e8dc9960f83842ed17aaa44c37f74d805d8541ec10509"
+  },
+  {
+    "sample_id": "b029764be2873826a4e2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b029764be2873826a4e2__gsv-pittsburgh-3253-SurfaceProblem.png",
+    "sha256": "02632b2bb3ddc299b3432b6fbe189fc3dd0deb7f5c7bd5aa975cd292265fb62b"
+  },
+  {
+    "sample_id": "b0f2547e83900ebf27fd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b0f2547e83900ebf27fd__2026-10-29-165120_hyprshot.png",
+    "sha256": "8236966494eba1b4ce4b2008dbb49c901e4d9ac617e632c72ce881d674a54f1e"
+  },
+  {
+    "sample_id": "b123570492f2ad443105",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b123570492f2ad443105__gsv-pittsburgh-22565-CurbRamp.png",
+    "sha256": "f86657e4a85210dcace0366da7218241d24d115098a8a73fb78e792345d81a46"
+  },
+  {
+    "sample_id": "b1f2648887d0dee8122a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b1f2648887d0dee8122a__gsv-pittsburgh-3793-CurbRamp.png",
+    "sha256": "fd9a7b44974a84f8ef7d4134af366e993609cb5cb4477c84b394c4ee90191062"
+  },
+  {
+    "sample_id": "b2891e33d3afd4a5790b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b2891e33d3afd4a5790b__gsv-pittsburgh-9261-no_obstacles.png",
+    "sha256": "5480e1865b17c317e068bae2dd17c2f8bbd8fd42541ea98f13f5214a379b5d03"
+  },
+  {
+    "sample_id": "b3fa9ba51df016039b6e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b3fa9ba51df016039b6e__gsv-pittsburgh-5654-SurfaceProblem.png",
+    "sha256": "234d85c29a7ce1aa7862796e3730cca29788101c233fd57a3bcb209062958eac"
+  },
+  {
+    "sample_id": "b42ea5ba73ff0f68f355",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b42ea5ba73ff0f68f355__gsv-pittsburgh-8538-CurbRamp.png",
+    "sha256": "3db112d8228016c19250e1028db7c2b261a3197069a2c2793e096146af15d583"
+  },
+  {
+    "sample_id": "b4b098e627b4c7470b1f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b4b098e627b4c7470b1f__gsv-pittsburgh-15048-CurbRamp.png",
+    "sha256": "768ad4d8b7a0f767086c83d28381325cc0351faaf00fc23cc8a5c8a22c9a020e"
+  },
+  {
+    "sample_id": "b4ca97d262939d76999a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b4ca97d262939d76999a__gsv-pittsburgh-20053-no_obstacles.png",
+    "sha256": "651d060565a15dc9035620da0d724e98d4dfe16a1fa897cea2d9a67d8f43795c"
+  },
+  {
+    "sample_id": "b4d54ae57f843437b936",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b4d54ae57f843437b936__gsv-pittsburgh-11619-CurbRamp.png",
+    "sha256": "3b59c73279fa218b5b2ac12c33297416861a11f7fc4674e17f0e3b6fa589e874"
+  },
+  {
+    "sample_id": "b5106985f50c2d9bbbd3",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b5106985f50c2d9bbbd3__gsv-pittsburgh-12125-SurfaceProblem.png",
+    "sha256": "5f189b36cb5be8e9b4a5c94ef7b4ac9887df474488d16c6394db5e090300c6d5"
+  },
+  {
+    "sample_id": "b558f3976fe256767c81",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b558f3976fe256767c81__gsv-pittsburgh-11720-CurbRamp.png",
+    "sha256": "9410cfda96481eba080e9933d12b4f9e1e3190a8f4262eebc4c370589ef4e70e"
+  },
+  {
+    "sample_id": "b55f4874084a3501b230",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b55f4874084a3501b230__gsv-pittsburgh-6671-SurfaceProblem.png",
+    "sha256": "270736df2fa1e63b89735cf78fb8a5c526a567bb47ba7bdf047717e9f069c17f"
+  },
+  {
+    "sample_id": "b5ed5c1904a0c58d3996",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b5ed5c1904a0c58d3996__gsv-pittsburgh-113-CurbRamp.png",
+    "sha256": "1ca7b316e1107eb6768bfadb92f7053ea9d10b3227352eeeba96b84ea20a36e6"
+  },
+  {
+    "sample_id": "b66b8d636d23923d9658",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b66b8d636d23923d9658__gsv-pittsburgh-7792-CurbRamp.png",
+    "sha256": "9ec9f9f7f12cc912091cfcd3264519190ff8a45bee20e8cd13d47b8df5f1161d"
+  },
+  {
+    "sample_id": "b681b5f46cd7ccb9b8e1",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b681b5f46cd7ccb9b8e1__2026-10-29-163856_hyprshot.png",
+    "sha256": "c49486921af2c67a0e68d870c4ca10ce1ca674fa65df241048566ae5c3d058e7"
+  },
+  {
+    "sample_id": "b6c431a2d7fde30cca4b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b6c431a2d7fde30cca4b__gsv-pittsburgh-15875-Obstacle.png",
+    "sha256": "586bb5aa4ef268186b5ba9c628ef0603773cba47e94dc6ee0b04d17eb6fdc599"
+  },
+  {
+    "sample_id": "b6d354b7f40699b74cdc",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b6d354b7f40699b74cdc__gsv-pittsburgh-16228-CurbRamp.png",
+    "sha256": "df3e643171bb06e2f92fbb3fca60fe88e2c5d9c1e18cb90f7ab0d1e5f610dde2"
+  },
+  {
+    "sample_id": "b6dd8bf95b0ab6dc1808",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b6dd8bf95b0ab6dc1808__gsv-pittsburgh-11434-CurbRamp.png",
+    "sha256": "6cba35c9f26e26f0f511996b17ae90cfa4a1f287b64f404c26ab64b6767075ba"
+  },
+  {
+    "sample_id": "b808ae2483ad6285d9de",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b808ae2483ad6285d9de__gsv-pittsburgh-9935-CurbRamp.png",
+    "sha256": "8e1c9091925470e9ac905f8222ca3ca3e8c0d4c4d3d90eee0349b3e5c3457062"
+  },
+  {
+    "sample_id": "b90a02091419b154ff57",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b90a02091419b154ff57__gsv-pittsburgh-9663-SurfaceProblem.png",
+    "sha256": "506cf38fa58a454d98b554225e4c6014751ca70a7568672a51005421b6d3258d"
+  },
+  {
+    "sample_id": "b942a40363bcbce72e0c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b942a40363bcbce72e0c__2026-10-29-164612_hyprshot.png",
+    "sha256": "b140249ae8c4a91fb447fde51fb6ce94b29a61af61ed622cd90efd122602d349"
+  },
+  {
+    "sample_id": "b99ac899df7193d77c56",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b99ac899df7193d77c56__gsv-pittsburgh-8622-CurbRamp.png",
+    "sha256": "bdfbd1d6d690e8ecf5b20d78671ca06979f8615696470d11a84ca58f6bbdde9a"
+  },
+  {
+    "sample_id": "b9d2af24d516a79d90cd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/b9d2af24d516a79d90cd__2026-10-29-164400_hyprshot.png",
+    "sha256": "2c892a5b8531f1ab8ecd55febb5491ea12964b8e307739d2bde02c854ef840d5"
+  },
+  {
+    "sample_id": "b9dd5ee4064edf63b035",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/b9dd5ee4064edf63b035__gsv-pittsburgh-2650-SurfaceProblem.png",
+    "sha256": "bb0f66f8940631f273e8f1fdc261c0b76b48b3160234578bce34666f45b586b3"
+  },
+  {
+    "sample_id": "ba214184602512ab88f4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/ba214184602512ab88f4__gsv-pittsburgh-13245-SurfaceProblem.png",
+    "sha256": "dacf37a03f20fb8d2ce424da6e28a967643c24b0803ca402bab19880e050b523"
+  },
+  {
+    "sample_id": "ba549466d8473bc36793",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/ba549466d8473bc36793__gsv-pittsburgh-5806-SurfaceProblem.png",
+    "sha256": "a3b19ebf008b4e6740752f2222eb870b304ebdf7a9e3ecd536e866c8db897d6e"
+  },
+  {
+    "sample_id": "ba6ae70bcd8e6a35c3e8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/ba6ae70bcd8e6a35c3e8__gsv-pittsburgh-3769-SurfaceProblem.png",
+    "sha256": "3235e908342203978e1fbdf6621bcdcbf2586423bb59921d2989587a11d5d9d0"
+  },
+  {
+    "sample_id": "bd640c671bb217b7a228",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/bd640c671bb217b7a228__gsv-pittsburgh-13943-SurfaceProblem.png",
+    "sha256": "e20ad337bd3f89337c15124fe7566662f696f6ab0517be93779898862ca168d1"
+  },
+  {
+    "sample_id": "be4fa44aa88c765fa0e7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/be4fa44aa88c765fa0e7__gsv-pittsburgh-58-SurfaceProblem.png",
+    "sha256": "5685f0770c2104cb8bd4ff530d8226f7e3dfb55bbdfc2dd76b9b3637f0badf46"
+  },
+  {
+    "sample_id": "bef32ed0825212f3744e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/bef32ed0825212f3744e__2026-10-29-163732_hyprshot.png",
+    "sha256": "f4ee030b967aa675c34f338ad55440ab0064ae78dc389b24d08ec1399ff35eee"
+  },
+  {
+    "sample_id": "bf0423c8957cdb96f56d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/bf0423c8957cdb96f56d__gsv-pittsburgh-12763-SurfaceProblem.png",
+    "sha256": "1f113aef3ae65303ed0c56f17e1b3ed31b6fceedba997e952b2afa1ee72b5046"
+  },
+  {
+    "sample_id": "bf9a0bec26f7e4fc256c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/bf9a0bec26f7e4fc256c__gsv-pittsburgh-6612-SurfaceProblem.png",
+    "sha256": "81af64f2a258414e43cc60c94b5d026cd53a923ecf01fab5c1c8dc81e1da09d8"
+  },
+  {
+    "sample_id": "bfb90831cdff18534fcd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/bfb90831cdff18534fcd__2026-10-29-164349_hyprshot.png",
+    "sha256": "6ef2518d89a2f00815912faee5738dccc04e4bf29450cf7327bc43e08f44378a"
+  },
+  {
+    "sample_id": "c300f2edccd1ae9faa61",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/c300f2edccd1ae9faa61__gsv-pittsburgh-14919-CurbRamp.png",
+    "sha256": "127106fbbceca8212bc720dac5953c23477cf78d870e1a4c81bb25e6638cf796"
+  },
+  {
+    "sample_id": "c4ddf1dc031d42f1959b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/c4ddf1dc031d42f1959b__gsv-pittsburgh-7877-CurbRamp.png",
+    "sha256": "b358e206bce2c6c92978347752db56ad7aa288ed0a744a2845b1b7d5f067c59e"
+  },
+  {
+    "sample_id": "c73da15d36b30e3215e8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/c73da15d36b30e3215e8__gsv-pittsburgh-22600-SurfaceProblem.png",
+    "sha256": "b6832699b73aa98fffd99e3dbdf16cf7ac1da2c2a269ea552a6a3977fe6e2e4a"
+  },
+  {
+    "sample_id": "c77a97c852b75e4c0363",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/c77a97c852b75e4c0363__2026-10-29-165014_hyprshot.png",
+    "sha256": "59c4e0d7a51a9dfd92c4f5ec6330e06a0a5a52c43fbc9a925aebb4d08130837e"
+  },
+  {
+    "sample_id": "c77b1c488a0a866651b5",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/c77b1c488a0a866651b5__gsv-pittsburgh-15425-Obstacle.png",
+    "sha256": "ece81ddc8f10b0f2ac0d11d9ada6f584694fab5d062a246e0de1ebcb434ddd82"
+  },
+  {
+    "sample_id": "c94bd182a3c6bfe3b4de",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/c94bd182a3c6bfe3b4de__gsv-pittsburgh-4623-CurbRamp.png",
+    "sha256": "12aa05546c64db8f1914b6418e7e219bdcdfd7df28d2763e67b297bce28c68a3"
+  },
+  {
+    "sample_id": "c993766813a246f043ee",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/c993766813a246f043ee__2026-10-29-163745_hyprshot.png",
+    "sha256": "25ad6bf7292b16d6e06cecb9a4a241887df067316778d27eaaa444f1f29f88f0"
+  },
+  {
+    "sample_id": "ca9efe727a9d0c4f3649",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/ca9efe727a9d0c4f3649__2026-10-29-164622_hyprshot.png",
+    "sha256": "a31196042fd8703e67449010fd589c2db7826800375e812b049e79b95e22a9d0"
+  },
+  {
+    "sample_id": "ccc7f25224ec897924f2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/ccc7f25224ec897924f2__gsv-pittsburgh-5677-SurfaceProblem.png",
+    "sha256": "eb5c8095d0cb98c9b067f95b2707b81adf068010f3344fe437a36a93a9800b7a"
+  },
+  {
+    "sample_id": "cd75ec04447511d4c148",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/cd75ec04447511d4c148__2026-10-29-163409_hyprshot.png",
+    "sha256": "028151f0af6e84534202a47161b7c9e1110773975df857827052af8dfe5f17b8"
+  },
+  {
+    "sample_id": "ce9b63b77b080d4557ca",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/ce9b63b77b080d4557ca__gsv-pittsburgh-1580-SurfaceProblem.png",
+    "sha256": "c019b540092f7535970e6030b1af6053ab9d24c0bd93d9317dddccddc1bdbc5e"
+  },
+  {
+    "sample_id": "cf07f3a2b7db33ad1ad3",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/cf07f3a2b7db33ad1ad3__gsv-pittsburgh-15471-CurbRamp.png",
+    "sha256": "2eff24e08129d95c6c37fdbf9e92546fd780c2e2d646510665cbfc93750896fe"
+  },
+  {
+    "sample_id": "d032161496f5a8155a47",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/d032161496f5a8155a47__gsv-pittsburgh-10494-no_obstacles.png",
+    "sha256": "9024cc7f5c034c263ff78b5daaac5798d931fec6cd6e65924e6a6bfea12b14ce"
+  },
+  {
+    "sample_id": "d221d6d3ee2234f00ae9",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/d221d6d3ee2234f00ae9__gsv-pittsburgh-138-CurbRamp.png",
+    "sha256": "5dfee93963a7e1dbc21e21275f056c7e9a63e984d96c289164ca486b7e2cf128"
+  },
+  {
+    "sample_id": "d26162cf2823bdafbda4",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/d26162cf2823bdafbda4__gsv-pittsburgh-18845-Obstacle.png",
+    "sha256": "e0aebb1221240c64ce774b01599558a5bdc92f63f4bb7ec4866627822d86b7bb"
+  },
+  {
+    "sample_id": "d345d1e67cd349f98375",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/d345d1e67cd349f98375__gsv-pittsburgh-14366-no_obstacles.png",
+    "sha256": "1a69b184595cd4469aebecf8962447ee07f3e30269214f75cf509cebc9933cba"
+  },
+  {
+    "sample_id": "d37489fb27554d6d071d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/d37489fb27554d6d071d__gsv-pittsburgh-4016-SurfaceProblem.png",
+    "sha256": "345f219838593cdd4cab280ca5dbf9b04b5ce1e0527e7d3b6800848ec6f309a1"
+  },
+  {
+    "sample_id": "d409833394e4504dbac9",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/d409833394e4504dbac9__gsv-pittsburgh-10260-SurfaceProblem.png",
+    "sha256": "0cc87d5f1e1171aa041624ee886288ed31ce737c8555ced3118d5e8c36f8865a"
+  },
+  {
+    "sample_id": "d412f422a0057089fd15",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/d412f422a0057089fd15__gsv-pittsburgh-21008-SurfaceProblem.png",
+    "sha256": "8d2f6b0b6637b470e52cdf584eeab54c17e376a37b62ecfdb76cba8fe0381cf5"
+  },
+  {
+    "sample_id": "d492e73442dcfcf79b9f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/d492e73442dcfcf79b9f__gsv-pittsburgh-5763-SurfaceProblem.png",
+    "sha256": "7fcd8190552a948be32acf0a05380c6b5a705cb1fa181b4ea66cba5dfd9c18ba"
+  },
+  {
+    "sample_id": "d59dabf26768300c95c6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/d59dabf26768300c95c6__2026-10-29-163220_hyprshot.png",
+    "sha256": "d5e4a488484b7960a63104fc721798f061ab3274e077be7e1a4936acd7e21b75"
+  },
+  {
+    "sample_id": "d5bb37c2ee751bf8a6ed",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/d5bb37c2ee751bf8a6ed__gsv-pittsburgh-13175-CurbRamp.png",
+    "sha256": "1ce580820b150c4f9bff8e9f0e8147a167da05d6f32a79f5d1942678a2b8008e"
+  },
+  {
+    "sample_id": "d6a460c43806b8db89de",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/d6a460c43806b8db89de__gsv-pittsburgh-3162-CurbRamp.png",
+    "sha256": "21a5f64a7f54fa2c765c8bbfebcd671c0be41d4107c6c02aaddf7ad04f35ac10"
+  },
+  {
+    "sample_id": "d764332af5b5a578289f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/d764332af5b5a578289f__gsv-pittsburgh-1013-CurbRamp.png",
+    "sha256": "1c231fe983a3520b111f870319404d6078842637459d25051b85124ff7e59a80"
+  },
+  {
+    "sample_id": "d7733d73aa705acc7bb6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/d7733d73aa705acc7bb6__gsv-pittsburgh-15220-CurbRamp.png",
+    "sha256": "fd3dc4e9c280fe7a216c2de9612aadbc2ed6a1386291fe142a03c213731e4cf3"
+  },
+  {
+    "sample_id": "d8fcac9a98927b9276af",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/d8fcac9a98927b9276af__gsv-pittsburgh-6148-SurfaceProblem.png",
+    "sha256": "d396b961e87667ff53fe72855b7a5923923e29d6b2804a44a1b157d842ee39be"
+  },
+  {
+    "sample_id": "d9b15cbc4e8a28ff86ea",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/d9b15cbc4e8a28ff86ea__gsv-pittsburgh-3201-CurbRamp.png",
+    "sha256": "bb22095898f0c0133e769a16a79584ddc9b64fb65973bccc61f9a782cd14e228"
+  },
+  {
+    "sample_id": "db3888e12267581e1d6e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/db3888e12267581e1d6e__gsv-pittsburgh-16496-CurbRamp.png",
+    "sha256": "53eec52f4033abf50cd5282526538a98d8e4d232644cc7b0586d38e0f3db4294"
+  },
+  {
+    "sample_id": "dc49754a976278848fd6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/dc49754a976278848fd6__gsv-pittsburgh-15738-CurbRamp.png",
+    "sha256": "b64685404371b9291252b387620bb5dfd16b24e07c324cca588b3858c63a9606"
+  },
+  {
+    "sample_id": "de0b8333d8f93594cb65",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/de0b8333d8f93594cb65__gsv-pittsburgh-13762-no_obstacles.png",
+    "sha256": "6013ef3eedfb2b5ab6e13204ed044aafee3f88685e21a4b5fd59bcf18ed76d82"
+  },
+  {
+    "sample_id": "de68a156890c69f5ae0a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/de68a156890c69f5ae0a__gsv-pittsburgh-20787-Crosswalk.png",
+    "sha256": "1ed21651324dc75587a0674bd2eb0b3f0feed1db2494f6220c10577c414ee706"
+  },
+  {
+    "sample_id": "dedbf6b3517f2eaf1362",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/dedbf6b3517f2eaf1362__gsv-pittsburgh-16153-SurfaceProblem.png",
+    "sha256": "970aa29b086072e1503c521278cdc97f46189945bc12d427f038086506ebbf4e"
+  },
+  {
+    "sample_id": "e0b1e9f2913c441e07f5",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e0b1e9f2913c441e07f5__gsv-pittsburgh-15505-SurfaceProblem.png",
+    "sha256": "aba43fab5d285dab536e1cc2e65ad532b8224a6f515bf3a3b59b272825075d9f"
+  },
+  {
+    "sample_id": "e2a8d03f011fe90a7167",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e2a8d03f011fe90a7167__gsv-pittsburgh-13472-SurfaceProblem.png",
+    "sha256": "ab25236f0470570803de163a342bf7474c05ca045b2c8fd14c97b262db65caab"
+  },
+  {
+    "sample_id": "e2bca5aeb0a86fd3f188",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/e2bca5aeb0a86fd3f188__gsv-pittsburgh-9235-CurbRamp.png",
+    "sha256": "a7982b3c7c13888db115d04eb6bc549c37866ca0e1cadb079b2b40e004e29d8a"
+  },
+  {
+    "sample_id": "e37bdc6482f4eb5e9f1b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/e37bdc6482f4eb5e9f1b__gsv-pittsburgh-1278-CurbRamp.png",
+    "sha256": "421e026a1bba6547b6a34de314ad8a86e0d9952fb171eb8ed50936f55f2ff79c"
+  },
+  {
+    "sample_id": "e43c1656c8abfcd537c6",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/e43c1656c8abfcd537c6__gsv-pittsburgh-3948-CurbRamp.png",
+    "sha256": "7b8e5af546026f9631352039d20703dd88e86897fa83c010459022ea54e29a73"
+  },
+  {
+    "sample_id": "e4f3d5b6cfc98fbf4cf7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/e4f3d5b6cfc98fbf4cf7__gsv-pittsburgh-9692-Obstacle.png",
+    "sha256": "b2b36dbb8543714cf0722b8387a44aa1d2cb86803837c17f769c54a1839a67fd"
+  },
+  {
+    "sample_id": "e51de09120e645b2f204",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e51de09120e645b2f204__2026-10-29-165406_hyprshot.png",
+    "sha256": "9d0741d1953fe26445d2a624c37e9afa9106c259df3fbeefdae28b4bf7dd1bba"
+  },
+  {
+    "sample_id": "e55718c399fd58fc6c33",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e55718c399fd58fc6c33__gsv-pittsburgh-26718-no_obstacles.png",
+    "sha256": "b1024df07b5cc6a704f621f6b9526907ebdcf867028483f2697dd2ebffd0f6b1"
+  },
+  {
+    "sample_id": "e582abfb4710eeb312f9",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e582abfb4710eeb312f9__gsv-pittsburgh-12528-SurfaceProblem.png",
+    "sha256": "361c579de5fdbc8019ebd68b7aab810afa68e1a7d5ee91773942b73b3d2fb856"
+  },
+  {
+    "sample_id": "e58ee5c133838ee93af7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e58ee5c133838ee93af7__2026-10-29-163139_hyprshot.png",
+    "sha256": "19e163932bcd1efffc22d34efbfc40480d7926bccaf916746524d423b95beefc"
+  },
+  {
+    "sample_id": "e7d0d865136eaa36d6c8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e7d0d865136eaa36d6c8__gsv-pittsburgh-1134-CurbRamp.png",
+    "sha256": "b40ce4b852f22b4dda5ce9cadcb0cb8c9eb2086012f2cec2d44e5895366e2ac6"
+  },
+  {
+    "sample_id": "e862ee4c56d1aaed3ad1",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/e862ee4c56d1aaed3ad1__gsv-pittsburgh-997-SurfaceProblem.png",
+    "sha256": "da0ada9e61c7181d74f2347c31874c16f58b061ff8cdc3aee79319536dd77ea8"
+  },
+  {
+    "sample_id": "e8931aea0905434f9fbe",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e8931aea0905434f9fbe__gsv-pittsburgh-22697-Obstacle.png",
+    "sha256": "24caaf6ad6ef125e0042ab5b8fabf464d1bd5927e6e9ee8cb98fc3f0d8197e4d"
+  },
+  {
+    "sample_id": "e8d4e8d9fd389dbc1a12",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e8d4e8d9fd389dbc1a12__gsv-pittsburgh-5663-SurfaceProblem.png",
+    "sha256": "407dbe7390dc32caec82c0144af975c1a1b6581f5709d2f3e63673f081b28b8a"
+  },
+  {
+    "sample_id": "e9bef05e4f9f73f2abdf",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/e9bef05e4f9f73f2abdf__gsv-pittsburgh-2690-SurfaceProblem.png",
+    "sha256": "b8b1dbf0ebf101f13b59c6bc359afd4bce4e1dd099fe0992c3d81f4e1f5b7732"
+  },
+  {
+    "sample_id": "e9d268b6459613122827",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/e9d268b6459613122827__gsv-pittsburgh-9427-CurbRamp.png",
+    "sha256": "cdd7573f229459938de6655a08ce235c5c918f7e888bf9be1e2247e5f9552374"
+  },
+  {
+    "sample_id": "ead48fcd1585917f86c2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/ead48fcd1585917f86c2__gsv-pittsburgh-15668-CurbRamp.png",
+    "sha256": "b2f81460ffd212c05a742d7361f63cba8e2ab7c862aed1bb9531a0a347126983"
+  },
+  {
+    "sample_id": "eb968a6dcf5dd8c20785",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/eb968a6dcf5dd8c20785__2026-10-29-164752_hyprshot.png",
+    "sha256": "604edd2fe6e03d47c9aeb5e072492e023d05c300d3dfa640512eab6c0c27749c"
+  },
+  {
+    "sample_id": "ebc8c7bc79038d1ff0c8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/ebc8c7bc79038d1ff0c8__gsv-pittsburgh-15131-CurbRamp.png",
+    "sha256": "937397e19ff7fe791f16347b3176204e4d0c8fad6cc751da62510da0bc4b110e"
+  },
+  {
+    "sample_id": "ebd8f91ce8cf43abde7e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/ebd8f91ce8cf43abde7e__gsv-pittsburgh-4197-CurbRamp.png",
+    "sha256": "4cb1c9e0a90ba2da9cbcb0180e4c49dbee4dd15bde3777d7c0a2392c62d5e595"
+  },
+  {
+    "sample_id": "ed1eca07c0843eff27f8",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/ed1eca07c0843eff27f8__gsv-pittsburgh-2404-CurbRamp.png",
+    "sha256": "1fab842bfa07f1b67194f2cc04b444728a44c084ea2e00804cc81a74b3d8eed3"
+  },
+  {
+    "sample_id": "ee1a9d5a982876c4e4bd",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/ee1a9d5a982876c4e4bd__gsv-pittsburgh-9820-CurbRamp.png",
+    "sha256": "01c7d63d6da53e3c6dd4879ff7aa008119d2232a9e754308418d3433d0c5b51e"
+  },
+  {
+    "sample_id": "efe4bd695f10ad3455f7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/efe4bd695f10ad3455f7__gsv-pittsburgh-3272-SurfaceProblem.png",
+    "sha256": "884e3bb7326c0168f2b3f4d6c20ba3de17c8de5d958e3fb220ffe286a34308fe"
+  },
+  {
+    "sample_id": "effb13768afc6b7da8d0",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/effb13768afc6b7da8d0__gsv-pittsburgh-6968-SurfaceProblem.png",
+    "sha256": "be2b701098fe1cd0634118a5483f7ad803e465d9ab4ec7402f0898d50a7100cc"
+  },
+  {
+    "sample_id": "f0257da070a8090ba668",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f0257da070a8090ba668__gsv-pittsburgh-16376-CurbRamp.png",
+    "sha256": "7ca4b7851ea1d3036681b6a581a93bed94988d628c5a5da886708100aed45871"
+  },
+  {
+    "sample_id": "f17de76f0ac1d0b5dc70",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/f17de76f0ac1d0b5dc70__gsv-pittsburgh-2022-SurfaceProblem.png",
+    "sha256": "93e8de0289a941fa04cf86b6ff84cbe90e85687bcb4a3f6ccfec0db48a39dc2a"
+  },
+  {
+    "sample_id": "f1e216e5a32c3edb16a9",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/f1e216e5a32c3edb16a9__gsv-pittsburgh-3602-CurbRamp.png",
+    "sha256": "66d5b261c1800dbc52c539fd2d94c7b8d4033886cc62fa983a9e92898377a30d"
+  },
+  {
+    "sample_id": "f24d61a5d2dc0f70f789",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f24d61a5d2dc0f70f789__gsv-pittsburgh-4704-CurbRamp.png",
+    "sha256": "09a66fb23b71cafc88977cfeaeb1d8abe0e66f2e03bc9ce1a43ca3a26fe8d806"
+  },
+  {
+    "sample_id": "f302147c26420be4a651",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f302147c26420be4a651__gsv-pittsburgh-10193-CurbRamp.png",
+    "sha256": "8d7bd40169ca529781b81c026f97857030dfa59fe96a4398d02c840a5efff338"
+  },
+  {
+    "sample_id": "f35aaba5fa3c8bc0a32b",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f35aaba5fa3c8bc0a32b__gsv-pittsburgh-22578-Crosswalk.png",
+    "sha256": "ef6732770b359331239f83f1441b7276d61b3a1f7baa84e962f8618b2470e30f"
+  },
+  {
+    "sample_id": "f3b55b1c6b09777b164c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/f3b55b1c6b09777b164c__gsv-pittsburgh-6310-CurbRamp.png",
+    "sha256": "a295926c68883d63a76e72211fbc6a7f357151c2c02cbe4ba2461ba49fe46b59"
+  },
+  {
+    "sample_id": "f406fd75b8494f1074ba",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f406fd75b8494f1074ba__gsv-pittsburgh-192-CurbRamp.png",
+    "sha256": "d1ee51196e5c7235d7a0af4c13e46c10d3d9d218f3de7480a2e45bb478327aa5"
+  },
+  {
+    "sample_id": "f4323a6ee191001011b7",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f4323a6ee191001011b7__gsv-pittsburgh-13584-no_obstacles.png",
+    "sha256": "4bcfa619ca8121351ad08baac9f8fbf6c7326400cdc910d8c6e1143655da396d"
+  },
+  {
+    "sample_id": "f43438160658629f27b2",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/f43438160658629f27b2__gsv-pittsburgh-1964-SurfaceProblem.png",
+    "sha256": "5b309a4864d337b59cfdcd55fd6cddd5cad7d6ed7d66c69b5da9c55c18ef5fbe"
+  },
+  {
+    "sample_id": "f4498ee98661de1d7721",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/f4498ee98661de1d7721__gsv-pittsburgh-5520-CurbRamp.png",
+    "sha256": "c7f221234644e7df9b379044eab3f5e479354bd2b7b488a3bb7fae51616e2934"
+  },
+  {
+    "sample_id": "f49f5281d19ce653aae9",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f49f5281d19ce653aae9__gsv-pittsburgh-9473-CurbRamp.png",
+    "sha256": "6d47632928a9f144add1715d25be51a321bab910c77497a4e65eea4127422491"
+  },
+  {
+    "sample_id": "f4b3e42e68e31d75b26a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f4b3e42e68e31d75b26a__gsv-pittsburgh-4289-Obstacle.png",
+    "sha256": "ed050a0910ca6060e279f68c10cf81b382d2e657f754d160f99e74e5171f39ce"
+  },
+  {
+    "sample_id": "f519aa216dd8c6647c5d",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f519aa216dd8c6647c5d__2026-10-29-164530_hyprshot.png",
+    "sha256": "760588d9eaf8a5a570e104b2ee180cdf65f0ce87c6afcb01fd40c7a11eca799e"
+  },
+  {
+    "sample_id": "f5964aefaaa2f28c6b8e",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f5964aefaaa2f28c6b8e__gsv-pittsburgh-7122-SurfaceProblem.png",
+    "sha256": "ec4b72851003792a4586ca314ea28c81d4037aef735229f8f2ab30412c1d1bdc"
+  },
+  {
+    "sample_id": "f69508d8d0fd582b4528",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/f69508d8d0fd582b4528__gsv-pittsburgh-5120-SurfaceProblem.png",
+    "sha256": "c2f954bf3cc08f22c8f66d0754b09e9695783d0f9a530f7545d780371533c0f2"
+  },
+  {
+    "sample_id": "f9b0f4e7a35436d1e45f",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/f9b0f4e7a35436d1e45f__gsv-pittsburgh-6969-SurfaceProblem.png",
+    "sha256": "be2b701098fe1cd0634118a5483f7ad803e465d9ab4ec7402f0898d50a7100cc"
+  },
+  {
+    "sample_id": "fa3c382be55043b37fd9",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/fa3c382be55043b37fd9__gsv-pittsburgh-162-SurfaceProblem.png",
+    "sha256": "db81371478805f718654783fa2a7a69592d1d0a8e9c4dafca9a490a93c28bb7d"
+  },
+  {
+    "sample_id": "fa65cc442151eed43f83",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/fa65cc442151eed43f83__gsv-pittsburgh-5653-SurfaceProblem.png",
+    "sha256": "234d85c29a7ce1aa7862796e3730cca29788101c233fd57a3bcb209062958eac"
+  },
+  {
+    "sample_id": "fa85bf76abff220c7d06",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/fa85bf76abff220c7d06__gsv-pittsburgh-5435-CurbRamp.png",
+    "sha256": "5e18117c6efb6fc1c58876149767c19d8de52b0422fa01bc30743bbe5c47fbae"
+  },
+  {
+    "sample_id": "fc867badb7cd2f44ef02",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/fc867badb7cd2f44ef02__gsv-pittsburgh-9291-CurbRamp.png",
+    "sha256": "adae0bb1be5e422e0e94c9b63f7fca4def0f1bb9e5bff6c1d9b77fa45f092acf"
+  },
+  {
+    "sample_id": "fd89fe17816ab91d3f1a",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/fd89fe17816ab91d3f1a__gsv-pittsburgh-6945-SurfaceProblem.png",
+    "sha256": "b595cd3713e531e448e166104f94f32f22cf71c3bebc9c9d8582afa10c17db1f"
+  },
+  {
+    "sample_id": "fdc98a05a10b5045ae2c",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/fdc98a05a10b5045ae2c__gsv-pittsburgh-13697-SurfaceProblem.png",
+    "sha256": "2bd6b9b59dddb798ab6622dba241482384acf5ef9c49488e50ecbb192226006b"
+  },
+  {
+    "sample_id": "fee912edca721625afec",
+    "split": "pitt-test",
+    "image_path": "pitt-test/hazard/fee912edca721625afec__gsv-pittsburgh-9968-CurbRamp.png",
+    "sha256": "03a9dd0240bb6726da190195e2dda0ed7db84d90fc7864f0fb66494e542cc900"
+  },
+  {
+    "sample_id": "ff4d851957382b3ccaff",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/ff4d851957382b3ccaff__2026-10-29-163211_hyprshot.png",
+    "sha256": "4b14d49231f960240929d9aa45463ac952cd601f3ca375d93ca569052703936c"
+  },
+  {
+    "sample_id": "ff9a5fae9a0a3d1b5b28",
+    "split": "pitt-test",
+    "image_path": "pitt-test/non_hazard/ff9a5fae9a0a3d1b5b28__gsv-pittsburgh-15258-CurbRamp.png",
+    "sha256": "d0b93ba4a19087557dd82ac3644e0e4a2a62fafb5d1f30e32575f98cfd7eb71d"
+  }
+]

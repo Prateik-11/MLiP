@@ -1,0 +1,52 @@
+{
+  "hazard": {
+    "negative": [
+      "a street photo of an even sidewalk with ample walking space and a curb ramp with tactile paving aligned with the pedestrian crossing",
+      "a street photo of an ordinary level sidewalk and accessible street corner with sufficient passage and turning space"
+    ],
+    "positive": [
+      "a street photo of a sidewalk with uneven pavement, a narrow passage, missing tactile paving at a curb ramp, or a curb ramp pointing into traffic",
+      "a street photo showing a sidewalk surface or level defect, restricted walking space, a ramp without a tactile warning, or a ramp misaligned with a pedestrian crossing"
+    ]
+  },
+  "surface_and_level_problems": {
+    "negative": [
+      "a street photo of an even, level sidewalk surface and a curb ramp flush with the street",
+      "a street photo of intact flat pavement with a smooth pedestrian walking surface"
+    ],
+    "positive": [
+      "a street photo of broken, bumpy or uneven sidewalk pavement, an abrupt height difference, or an uncovered manhole",
+      "a street photo of a steep or slanted sidewalk, stairs, pooled water, or a curb ramp with a raised edge at the street"
+    ]
+  },
+  "restricted_passage": {
+    "negative": [
+      "a street photo of a wide sidewalk with ample space for pedestrians to pass by street furniture",
+      "a street photo of a spacious curb ramp landing with enough room to turn and pass"
+    ],
+    "positive": [
+      "a street photo of a narrow sidewalk or pedestrian passage with very little space to pass",
+      "a street photo of a cramped curb ramp landing with insufficient space to turn or maneuver"
+    ]
+  },
+  "missing_tactile_warning": {
+    "negative": [
+      "a street photo of a curb ramp at a crossing with a visible textured tactile warning surface",
+      "a street photo of an ordinary mid-block sidewalk away from a crossing or curb ramp"
+    ],
+    "positive": [
+      "a street photo of a bare concrete curb ramp at a pedestrian crossing without tactile warning paving",
+      "a street photo of a curb ramp entering a roadway with the detectable tactile warning surface missing"
+    ]
+  },
+  "ramp_points_into_traffic": {
+    "negative": [
+      "a street photo of a curb ramp aligned directly with the intended pedestrian crosswalk",
+      "a street photo of an ordinary sidewalk continuing along the street away from a curb ramp"
+    ],
+    "positive": [
+      "a street photo of a curb ramp pointing into a vehicle traffic lane instead of the pedestrian crossing",
+      "a street photo of a misaligned curb ramp directing pedestrians into the road outside the intended crosswalk"
+    ]
+  }
+}

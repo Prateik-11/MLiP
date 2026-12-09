@@ -1,0 +1,17 @@
+{
+  "source": "/data/repo/MLiP/notebooks/colab_results/ensemble/128_bootstrap.zip",
+  "source_sha256": "806c54b8e09749ef5d677ee0dcbf7394793d7f87a9b9818cfef41b845ab000e0",
+  "destination": "data/ensemble_predictions.zip",
+  "members": [
+    "20261126T230142Z-92d44f/archive_manifest.json",
+    "20261126T230142Z-92d44f/config.json",
+    "20261126T230142Z-92d44f/prediction_schema.json",
+    "20261126T230142Z-92d44f/status.json",
+    "20261126T230142Z-92d44f/pitt-val_predictions.csv",
+    "20261126T230142Z-92d44f/pitt-val_probabilities.npz",
+    "20261126T230142Z-92d44f/dataset_metadata/pitt-val.csv",
+    "20261126T230142Z-92d44f/pitt-test_predictions.csv",
+    "20261126T230142Z-92d44f/pitt-test_probabilities.npz",
+    "20261126T230142Z-92d44f/dataset_metadata/pitt-test.csv"
+  ]
+}

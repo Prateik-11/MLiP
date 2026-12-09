@@ -1,0 +1,18 @@
+{
+  "source_notebook": "/data/repo/MLiP/notebooks/dino_sidewalk_data_3.ipynb",
+  "source_results_directory": "/data/repo/MLiP/notebooks/colab_results/dino_sidewalk_data_3_runs_extracted/20261119T230431Z-1cd3eb",
+  "configuration_id": "68caf0783493ae93",
+  "selection_sha256": "f157068164a0fa73ba265da500a51f7f66757a59fd4751fb1ee8f0968859f258",
+  "config_sha256": "c7d49f9598b2ddd429469fb268e83b648ab89ade4caed3e4f22d7dd1535cfc64",
+  "selected_configuration": {
+    "plan": "pitt",
+    "lr": 3e-05,
+    "weight_decay": 0.01,
+    "batch_size": 64,
+    "hazard_threshold": 0.5,
+    "precision_at_k_mean": 0.717391304347826,
+    "hazard_ba_mean": 0.6292663364000943
+  },
+  "original_selection_rule": "Maximum mean validation precision@46 (integer summed top-k hits); tie-break maximum mean hazard BA at selected threshold.",
+  "original_checkpoint_rule": "Final update only; no early-stopping/checkpoint search."
+}

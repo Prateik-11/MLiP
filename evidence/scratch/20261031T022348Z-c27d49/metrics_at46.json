@@ -1,0 +1,324 @@
+{
+  "source_archive": "/data/repo/MLiP/20261031T022348Z-c27d49-20261031T033654Z-1-001.zip",
+  "prediction_member": "20261031T022348Z-c27d49/val_predictions.csv",
+  "prediction_sha256": "47285d7a4a3e8f58c6ab6e8a4c6a60bfc2dde9aeae6d97c93a17a17916d54780",
+  "split": "pitt-val",
+  "n_images": 382,
+  "class_counts": {
+    "Crosswalk": 11,
+    "CurbRamp": 152,
+    "Obstacle": 14,
+    "SurfaceProblem": 124,
+    "no_obstacles": 81
+  },
+  "hazard_classes": [
+    "Obstacle",
+    "SurfaceProblem"
+  ],
+  "k": 46,
+  "top_k_hazards": 38,
+  "hazard_precision_at_46": 0.8260869565217391,
+  "top_k_class_counts": {
+    "SurfaceProblem": 35,
+    "Obstacle": 3,
+    "no_obstacles": 6,
+    "CurbRamp": 2
+  },
+  "top_k_boundary_scores": [
+    "0.99711037",
+    "0.99686414"
+  ],
+  "tie_break": "stable original prediction CSV order",
+  "threshold_rule": "positive probability >= threshold",
+  "subtype_all_true_hazards": [
+    {
+      "subtype_threshold": 0.3,
+      "balanced_accuracy": 0.5616359447004609,
+      "support": {
+        "Obstacle": 14,
+        "SurfaceProblem": 124
+      },
+      "correct": {
+        "Obstacle": 12,
+        "SurfaceProblem": 33
+      },
+      "recalls": {
+        "Obstacle": 0.8571428571428571,
+        "SurfaceProblem": 0.2661290322580645
+      }
+    },
+    {
+      "subtype_threshold": 0.5,
+      "balanced_accuracy": 0.6463133640552995,
+      "support": {
+        "Obstacle": 14,
+        "SurfaceProblem": 124
+      },
+      "correct": {
+        "Obstacle": 12,
+        "SurfaceProblem": 54
+      },
+      "recalls": {
+        "Obstacle": 0.8571428571428571,
+        "SurfaceProblem": 0.43548387096774194
+      }
+    },
+    {
+      "subtype_threshold": 0.7,
+      "balanced_accuracy": 0.5011520737327189,
+      "support": {
+        "Obstacle": 14,
+        "SurfaceProblem": 124
+      },
+      "correct": {
+        "Obstacle": 5,
+        "SurfaceProblem": 80
+      },
+      "recalls": {
+        "Obstacle": 0.35714285714285715,
+        "SurfaceProblem": 0.6451612903225806
+      }
+    }
+  ],
+  "hazard_threshold_metrics": [
+    {
+      "hazard_threshold": 0.3,
+      "predicted_hazards": 251,
+      "true_positives": 124,
+      "false_positives": 127,
+      "precision": 0.4940239043824701,
+      "recall": 0.8985507246376812,
+      "balanced_accuracy": 0.6890294606794963
+    },
+    {
+      "hazard_threshold": 0.5,
+      "predicted_hazards": 218,
+      "true_positives": 119,
+      "false_positives": 99,
+      "precision": 0.5458715596330275,
+      "recall": 0.8623188405797102,
+      "balanced_accuracy": 0.7282905678308387
+    },
+    {
+      "hazard_threshold": 0.7,
+      "predicted_hazards": 191,
+      "true_positives": 110,
+      "false_positives": 81,
+      "precision": 0.5759162303664922,
+      "recall": 0.7971014492753623,
+      "balanced_accuracy": 0.7325671180803042
+    }
+  ],
+  "subtype_predicted_and_true_hazards": [
+    {
+      "hazard_threshold": 0.3,
+      "subtype_threshold": 0.3,
+      "balanced_accuracy": 0.5461309523809524,
+      "support": {
+        "Obstacle": 12,
+        "SurfaceProblem": 112
+      },
+      "correct": {
+        "Obstacle": 10,
+        "SurfaceProblem": 29
+      },
+      "recalls": {
+        "Obstacle": 0.8333333333333334,
+        "SurfaceProblem": 0.25892857142857145
+      }
+    },
+    {
+      "hazard_threshold": 0.3,
+      "subtype_threshold": 0.5,
+      "balanced_accuracy": 0.6354166666666667,
+      "support": {
+        "Obstacle": 12,
+        "SurfaceProblem": 112
+      },
+      "correct": {
+        "Obstacle": 10,
+        "SurfaceProblem": 49
+      },
+      "recalls": {
+        "Obstacle": 0.8333333333333334,
+        "SurfaceProblem": 0.4375
+      }
+    },
+    {
+      "hazard_threshold": 0.3,
+      "subtype_threshold": 0.7,
+      "balanced_accuracy": 0.4419642857142857,
+      "support": {
+        "Obstacle": 12,
+        "SurfaceProblem": 112
+      },
+      "correct": {
+        "Obstacle": 3,
+        "SurfaceProblem": 71
+      },
+      "recalls": {
+        "Obstacle": 0.25,
+        "SurfaceProblem": 0.6339285714285714
+      }
+    },
+    {
+      "hazard_threshold": 0.5,
+      "subtype_threshold": 0.3,
+      "balanced_accuracy": 0.5334890965732088,
+      "support": {
+        "Obstacle": 12,
+        "SurfaceProblem": 107
+      },
+      "correct": {
+        "Obstacle": 10,
+        "SurfaceProblem": 25
+      },
+      "recalls": {
+        "Obstacle": 0.8333333333333334,
+        "SurfaceProblem": 0.2336448598130841
+      }
+    },
+    {
+      "hazard_threshold": 0.5,
+      "subtype_threshold": 0.5,
+      "balanced_accuracy": 0.6222741433021807,
+      "support": {
+        "Obstacle": 12,
+        "SurfaceProblem": 107
+      },
+      "correct": {
+        "Obstacle": 10,
+        "SurfaceProblem": 44
+      },
+      "recalls": {
+        "Obstacle": 0.8333333333333334,
+        "SurfaceProblem": 0.411214953271028
+      }
+    },
+    {
+      "hazard_threshold": 0.5,
+      "subtype_threshold": 0.7,
+      "balanced_accuracy": 0.433411214953271,
+      "support": {
+        "Obstacle": 12,
+        "SurfaceProblem": 107
+      },
+      "correct": {
+        "Obstacle": 3,
+        "SurfaceProblem": 66
+      },
+      "recalls": {
+        "Obstacle": 0.25,
+        "SurfaceProblem": 0.616822429906542
+      }
+    },
+    {
+      "hazard_threshold": 0.7,
+      "subtype_threshold": 0.3,
+      "balanced_accuracy": 0.5202020202020202,
+      "support": {
+        "Obstacle": 11,
+        "SurfaceProblem": 99
+      },
+      "correct": {
+        "Obstacle": 9,
+        "SurfaceProblem": 22
+      },
+      "recalls": {
+        "Obstacle": 0.8181818181818182,
+        "SurfaceProblem": 0.2222222222222222
+      }
+    },
+    {
+      "hazard_threshold": 0.7,
+      "subtype_threshold": 0.5,
+      "balanced_accuracy": 0.6111111111111112,
+      "support": {
+        "Obstacle": 11,
+        "SurfaceProblem": 99
+      },
+      "correct": {
+        "Obstacle": 9,
+        "SurfaceProblem": 40
+      },
+      "recalls": {
+        "Obstacle": 0.8181818181818182,
+        "SurfaceProblem": 0.40404040404040403
+      }
+    },
+    {
+      "hazard_threshold": 0.7,
+      "subtype_threshold": 0.7,
+      "balanced_accuracy": 0.4343434343434343,
+      "support": {
+        "Obstacle": 11,
+        "SurfaceProblem": 99
+      },
+      "correct": {
+        "Obstacle": 3,
+        "SurfaceProblem": 59
+      },
+      "recalls": {
+        "Obstacle": 0.2727272727272727,
+        "SurfaceProblem": 0.5959595959595959
+      }
+    }
+  ],
+  "subtype_top46_true_hazards": [
+    {
+      "subtype_threshold": 0.3,
+      "balanced_accuracy": 0.6571428571428571,
+      "support": {
+        "Obstacle": 3,
+        "SurfaceProblem": 35
+      },
+      "correct": {
+        "Obstacle": 3,
+        "SurfaceProblem": 11
+      },
+      "recalls": {
+        "Obstacle": 1,
+        "SurfaceProblem": 0.3142857142857143
+      }
+    },
+    {
+      "subtype_threshold": 0.5,
+      "balanced_accuracy": 0.7142857142857143,
+      "support": {
+        "Obstacle": 3,
+        "SurfaceProblem": 35
+      },
+      "correct": {
+        "Obstacle": 3,
+        "SurfaceProblem": 15
+      },
+      "recalls": {
+        "Obstacle": 1,
+        "SurfaceProblem": 0.42857142857142855
+      }
+    },
+    {
+      "subtype_threshold": 0.7,
+      "balanced_accuracy": 0.35714285714285715,
+      "support": {
+        "Obstacle": 3,
+        "SurfaceProblem": 35
+      },
+      "correct": {
+        "Obstacle": 0,
+        "SurfaceProblem": 25
+      },
+      "recalls": {
+        "Obstacle": 0,
+        "SurfaceProblem": 0.7142857142857143
+      }
+    }
+  ],
+  "definitions": {
+    "hazard_precision_at_46": "Fraction of the 46 highest p_problem scores whose true class is Obstacle or SurfaceProblem; no probability threshold is applied.",
+    "subtype_all_true_hazards": "Mean of Obstacle recall and SurfaceProblem recall over all 138 true hazards; predict Obstacle when p_obstacle_given_problem >= subtype_threshold, otherwise SurfaceProblem.",
+    "subtype_predicted_and_true_hazards": "Same subtype balanced accuracy restricted to true hazards that also have p_problem >= hazard_threshold.",
+    "subtype_top46_true_hazards": "Same subtype balanced accuracy restricted to the 38 true hazards in the top 46 hazard scores.",
+    "hazard_threshold_metrics": "Binary hazard detection metrics over all 382 validation images, predicting hazard when p_problem >= hazard_threshold."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source_bytes": {
+    "groups": 1425,
+    "images": 3034
+  },
+  "source_rgb_pixels": {
+    "groups": 1425,
+    "images": 3034
+  },
+  "processed_rgb_pixels": {
+    "groups": 1426,
+    "images": 3036
+  }
+}

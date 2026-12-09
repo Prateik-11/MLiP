@@ -1,0 +1,7 @@
+{
+  "processed_duplicate_groups": 1426,
+  "cross_split_duplicate_groups": 0,
+  "binary_label_conflict_groups": 403,
+  "group_label_conflict_groups": 517,
+  "policy": "Preserve source records and their individual annotations; flag conflicts for review."
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "images_checked": 24950,
+  "splits": {
+    "other-cities-train": 22912,
+    "pitt-train": 1276,
+    "pitt-val": 382,
+    "pitt-test": 380
+  },
+  "source_metadata_snapshots_verified": true,
+  "tags_match_source_manifests": true,
+  "group_and_binary_targets_recomputed": true,
+  "current_statistics_verified": true,
+  "manifest_sha256": "e0aeb49f519e5c9062900363d2b79cea1e3a10a075e02b5d0bef1e2d99457a63"
+}

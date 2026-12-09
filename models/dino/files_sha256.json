@@ -1,0 +1,21 @@
+{
+  "backbone_files.json": "76f3f86b76f3791473ee44ed123c718b50e564dfc22c8f054e137597aa2cbe6a",
+  "selection.json": "f157068164a0fa73ba265da500a51f7f66757a59fd4751fb1ee8f0968859f258",
+  "label_schema.json": "b429abdd786bc6c6f191b5fec0d0104171f2722f03ce819ea71f53bdeab911db",
+  "best_hazard.pt": "6f2b5f739b51b915d0cddcfefb632a16ebc117cff4b1971439b6a74efd7eb8bc",
+  "best_tag_groups.pt": "05cba738eec029556eb876a543684273de8e26c6935779ed03db04e748be8c36",
+  "checkpoint_reload_verification.json": "81e3f059c573379d5e4d6636367ab3b3b3058fc92e444eefa885f462c3cf2165",
+  "sidewalk_inference.py": "69f53bb9c02c09c6f1486fa722890f333c72e730b98b108276466e4a2af4bb79",
+  "preprocessing.json": "4eb206d1271da42a6a7c9beebaa142a7b2775f13bbe2ff343f8c26f1290ff66f",
+  "requirements.txt": "42cdca92e87237fcdc141c3fd02b7886532aea3c72b5c5acb4d9095dd436f3ca",
+  "README.md": "af9354786e4897ef53f106de59a644262080258289e18814c31d988532ff2740",
+  "backbone/config.json": "615df9d1f6a143aed0c3f59a34c6cb2032bd9ff358f2e86f58b69d6cd27f2565",
+  "backbone/model.safetensors": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "__pycache__/sidewalk_inference.cpython-313.pyc": "0097cc63a2e76e09b6b13444559b7f5ab76d36230948e1c02775b26c86525cab",
+  "replicas/hazard/seed-0.pt": "2bd6405bad6295f6fab1924225fd990d13b70cef697c688fd1152dd6d28e33e8",
+  "replicas/hazard/seed-1.pt": "6f2b5f739b51b915d0cddcfefb632a16ebc117cff4b1971439b6a74efd7eb8bc",
+  "replicas/hazard/seed-2.pt": "2907708694e5917ca5701b6e2ffe7e7fc79437e2e2a5fa9c9f32c2b8ba7eadc6",
+  "replicas/tag_groups/seed-0.pt": "c909e95a911919b905467067687e9de40a0600dff318946ea785394137b8f2e4",
+  "replicas/tag_groups/seed-1.pt": "beed03b6e655901406f74ebb470aabad9364e3c0fddc09699494395a801b2c7b",
+  "replicas/tag_groups/seed-2.pt": "05cba738eec029556eb876a543684273de8e26c6935779ed03db04e748be8c36"
+}

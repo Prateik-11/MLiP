@@ -1,0 +1,132 @@
+{
+  "created_at_utc": "2026-11-20T04:34:31.007284+00:00",
+  "binding": {
+    "task_version": "sidewalk-data-3-sift-v1",
+    "data_root": "/data/datasets/sidewalk-data-3",
+    "input_hashes": {
+      "other-cities-train.csv": "dc88d9a1fd7683af2f6d551922904035b871577a0b9da79dcc797b79fd5719d5",
+      "pitt-train.csv": "6fdc86fffcf59152187011a2dd55d5594e63f17ac7abb01529fdf4b79dc63082",
+      "pitt-val.csv": "32bbce7479f2f366aed2f008be127d7ba4c30fd35aa91feb5e5f704f090319bc",
+      "pitt-test.csv": "bff64ae48ef512c0e722cf96cd77f06090411386ef0217242d39740d7600388a",
+      "label_schema.json": "b429abdd786bc6c6f191b5fec0d0104171f2722f03ce819ea71f53bdeab911db",
+      "build_config.json": "8449ec9cca6f200d10d0a3e35754646a914e105bbf05ee11da5af1d3464f7326",
+      "LABELING_RULES.md": "a78e34644d17442e392f96c3c26f15c3c55fe45687e39935ae67632e7df5906e",
+      "PREPROCESSING.md": "8964c029634fbc0b0ea59418ab5adfb66a22962e66fe9825c15b296b216b47de"
+    },
+    "inventory_sha256": "102e92eeb611292d3c1dc32f36e067e9c9fd1ccdda8fb499b19b3cfa636aab8d",
+    "plans": {
+      "pitt_only": [
+        "pitt-train"
+      ],
+      "pooled_other_and_pitt": [
+        "other-cities-train",
+        "pitt-train"
+      ]
+    },
+    "fit_counts": {
+      "pitt_only": {
+        "training_images_available": 1276,
+        "unique_selected_training_images": 1027,
+        "unique_codebook_images": 721,
+        "prototype_sizes": {
+          "hazard": {
+            "0": 500,
+            "1": 500
+          },
+          "surface_and_level_problems": {
+            "0": 282,
+            "1": 245
+          },
+          "restricted_passage": {
+            "0": 421,
+            "1": 106
+          },
+          "missing_tactile_warning": {
+            "0": 333,
+            "1": 194
+          },
+          "ramp_points_into_traffic": {
+            "0": 442,
+            "1": 85
+          }
+        }
+      },
+      "pooled_other_and_pitt": {
+        "training_images_available": 24188,
+        "unique_selected_training_images": 4375,
+        "unique_codebook_images": 1905,
+        "prototype_sizes": {
+          "hazard": {
+            "0": 500,
+            "1": 500
+          },
+          "surface_and_level_problems": {
+            "0": 500,
+            "1": 500
+          },
+          "restricted_passage": {
+            "0": 500,
+            "1": 500
+          },
+          "missing_tactile_warning": {
+            "0": 500,
+            "1": 500
+          },
+          "ramp_points_into_traffic": {
+            "0": 500,
+            "1": 500
+          }
+        }
+      }
+    },
+    "source_hashes": {
+      "sift_baseline_data3.py": "4ecd4603ebc50836cd362be289b670cdfdc3ebc6cfc2e55f7e68ec2e1d18794f",
+      "sift_tagger_baseline.py": "925a5aba0c100969754e65cd36eee7d7938528b9f355f3a38286fa055c9a1bd1",
+      "openai_baseline_data3.py": "89e72cb2402347d690cc0b2a47f10fb7f87fe399c716cb4ce2ccf0d2f23e14aa"
+    },
+    "reference": {
+      "checked": true,
+      "run": "/data/eda/openai_baseline/gpt61_sol_low_sidewalk_data_3_20261120T041605Z",
+      "exact_evaluation_images_and_targets": true
+    },
+    "training_cap_per_task_polarity": 500,
+    "codebook_cap_per_task_polarity": 200,
+    "visual_words": 200,
+    "grid_step": 32,
+    "sparse_requested": 40,
+    "dense_cap": 40,
+    "descriptor_cap": 80,
+    "minimum_descriptors": 5,
+    "workers": 16,
+    "opencv": "4.12.0",
+    "numpy": "2.4.6",
+    "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "kmeans": "OpenCV BOWKMeansTrainer, kmeans++, seed 0, 1 attempt, max20 iterations, epsilon0.1; training descriptors only",
+    "prototypes": "Per task/polarity mean of selected training L1 histograms, then L1 normalize; group models fit only true hazards",
+    "ranking": "p_hazard (affine distance margin) descending, sample_id ascending",
+    "selection": "Independent validation selection for hazard and groups; raw-distance cutoffs use all validation boundaries; no test selection",
+    "split_counts": {
+      "other-cities-train": {
+        "images": 22912,
+        "hazard": 11554
+      },
+      "pitt-train": {
+        "images": 1276,
+        "hazard": 527
+      },
+      "pitt-val": {
+        "images": 382,
+        "hazard": 157
+      },
+      "pitt-test": {
+        "images": 380,
+        "hazard": 174
+      }
+    }
+  }
+}

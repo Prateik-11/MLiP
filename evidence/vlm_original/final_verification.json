@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "images": 762,
+  "all_successes_saved_once": true,
+  "counts": {
+    "pitt-val": {
+      "images": 382,
+      "hazard": 157,
+      "non_hazard": 225,
+      "groups": {
+        "surface_and_level_problems": 85,
+        "restricted_passage": 23,
+        "missing_tactile_warning": 58,
+        "ramp_points_into_traffic": 25
+      }
+    },
+    "pitt-test": {
+      "images": 380,
+      "hazard": 174,
+      "non_hazard": 206,
+      "groups": {
+        "surface_and_level_problems": 81,
+        "restricted_passage": 33,
+        "missing_tactile_warning": 66,
+        "ramp_points_into_traffic": 24
+      }
+    }
+  },
+  "input_hashes": {
+    "pitt-val.csv": "32bbce7479f2f366aed2f008be127d7ba4c30fd35aa91feb5e5f704f090319bc",
+    "pitt-test.csv": "bff64ae48ef512c0e722cf96cd77f06090411386ef0217242d39740d7600388a",
+    "label_schema.json": "b429abdd786bc6c6f191b5fec0d0104171f2722f03ce819ea71f53bdeab911db",
+    "build_config.json": "8449ec9cca6f200d10d0a3e35754646a914e105bbf05ee11da5af1d3464f7326",
+    "LABELING_RULES.md": "a78e34644d17442e392f96c3c26f15c3c55fe45687e39935ae67632e7df5906e",
+    "PREPROCESSING.md": "8964c029634fbc0b0ea59418ab5adfb66a22962e66fe9825c15b296b216b47de"
+  },
+  "test_used_for_selection": false,
+  "prediction_journal_sha256": "de15a87cf663e5003cb6106950d2f0ee0f1c891ff81731ecd528108102540eed",
+  "completed_at_utc": "2026-11-20T05:24:00.004979+00:00"
+}

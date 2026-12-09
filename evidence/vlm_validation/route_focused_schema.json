@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "decisive_evidence": {
+      "type": "string",
+      "maxLength": 240
+    },
+    "p_hazard": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": [
+    "decisive_evidence",
+    "p_hazard"
+  ],
+  "additionalProperties": false
+}

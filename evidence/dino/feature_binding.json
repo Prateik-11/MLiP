@@ -1,0 +1,10 @@
+{
+  "run_config_sha256": "30f2bafe11587bfbce80df758e34bee4d85204c10960263f51fa850276e1b098",
+  "backbone_revision": "5931719e67bbdb9737e363e781fb0c67687896bc",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "precision": "float16",
+  "torch_tf32": false,
+  "cache_batch_size": 64
+}

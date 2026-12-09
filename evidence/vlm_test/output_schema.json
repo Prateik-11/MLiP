@@ -1,0 +1,110 @@
+{
+  "type": "object",
+  "properties": {
+    "surface_and_level_problems": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "absent",
+            "uncertain",
+            "not_assessable"
+          ]
+        },
+        "evidence": {
+          "type": "string",
+          "maxLength": 160
+        }
+      },
+      "required": [
+        "status",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "restricted_passage": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "absent",
+            "uncertain",
+            "not_assessable"
+          ]
+        },
+        "evidence": {
+          "type": "string",
+          "maxLength": 160
+        }
+      },
+      "required": [
+        "status",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "missing_tactile_warning": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "absent",
+            "uncertain",
+            "not_assessable"
+          ]
+        },
+        "evidence": {
+          "type": "string",
+          "maxLength": 160
+        }
+      },
+      "required": [
+        "status",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "ramp_points_into_traffic": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "absent",
+            "uncertain",
+            "not_assessable"
+          ]
+        },
+        "evidence": {
+          "type": "string",
+          "maxLength": 160
+        }
+      },
+      "required": [
+        "status",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "p_hazard": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": [
+    "surface_and_level_problems",
+    "restricted_passage",
+    "missing_tactile_warning",
+    "ramp_points_into_traffic",
+    "p_hazard"
+  ],
+  "additionalProperties": false
+}

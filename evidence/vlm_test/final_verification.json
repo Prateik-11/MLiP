@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "successful_calls": 380,
+  "test_images": 380,
+  "duplicate_saved_calls": 0,
+  "selected_config_sha256": "963bd410b0cb2f389a07df9463782d68b731d22d9055a18a61ffd29f87814381",
+  "prediction_journal_sha256": "f8e141e77a138bcdade474ab4acd50e8277ebcdd80d4f0c4fb23adde9ca35c7b",
+  "subtype_probabilities_and_primary_decisions_unchanged": true,
+  "test_used_for_selection": false,
+  "usage": {
+    "input_tokens": 536180,
+    "output_tokens": 113442,
+    "total_tokens": 649622
+  },
+  "completed_at_utc": "2026-11-20T21:44:41.836970+00:00"
+}

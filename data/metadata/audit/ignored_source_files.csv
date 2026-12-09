@@ -1,0 +1,16 @@
+source_image_path,bytes,reason
+other-cities-train/Obstacle/manual_class_labels.csv,259,not_an_image_extension
+other-cities-train/SurfaceProblem/manual_class_labels.csv,3318,not_an_image_extension
+other-cities-train/no_obstacles/manual_class_labels.csv,28993,not_an_image_extension
+pitt-train/Crosswalk/manual_class_labels.csv,577,not_an_image_extension
+pitt-train/CurbRamp/manual_class_labels.csv,705,not_an_image_extension
+pitt-train/Obstacle/manual_class_labels.csv,1037,not_an_image_extension
+pitt-train/SurfaceProblem/manual_class_labels.csv,2180,not_an_image_extension
+pitt-train/no_obstacles/manual_class_labels.csv,6886,not_an_image_extension
+pitt-train/no_obstacles_manual_collection/17Nov/.DS_Store,26628,not_an_image_extension
+pitt-val/Obstacle/manual_class_labels.csv,181,not_an_image_extension
+pitt-val/SurfaceProblem/manual_class_labels.csv,207,not_an_image_extension
+pitt-val/no_obstacles/manual_class_labels.csv,2683,not_an_image_extension
+pitt-test/Obstacle/manual_class_labels.csv,336,not_an_image_extension
+pitt-test/SurfaceProblem/manual_class_labels.csv,746,not_an_image_extension
+pitt-test/no_obstacles/manual_class_labels.csv,1743,not_an_image_extension

@@ -1,0 +1,5 @@
+split,total_images,hazard_images,non_hazard_images,images_with_multiple_tag_groups,total_group_memberships,manual_collection_images,images_without_source_manifest,images_without_tag_annotations_not_manual_collection
+other-cities-train,22912,11554,11358,2308,14260,0,0,390
+pitt-train,1276,527,749,97,630,277,277,108
+pitt-val,382,157,225,32,191,50,0,35
+pitt-test,380,174,206,30,204,50,0,32

@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "trials_completed": 84,
+  "inference_bundle": "/content/drive/MyDrive/MLiP/dino_sidewalk_data_3_runs/20261119T230431Z-1cd3eb/inference",
+  "offline_inference_checked": true,
+  "test_used_for_selection": false
+}

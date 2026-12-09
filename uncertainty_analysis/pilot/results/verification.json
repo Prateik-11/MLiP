@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "cohorts": {
+    "A": {
+      "total": 94,
+      "eligible": 94,
+      "hazards": 3
+    },
+    "B": {
+      "total": 96,
+      "eligible": 96,
+      "hazards": 4
+    },
+    "C": {
+      "total": 107,
+      "eligible": 107,
+      "hazards": 16
+    },
+    "D": {
+      "total": 102,
+      "eligible": 95,
+      "hazards": 33
+    }
+  },
+  "rankings_audited": 36,
+  "original_label_file_sha256": "8e617d03f42254443e0d88d201d161e506d2f4616403c07b6dd8759c5da8da0e",
+  "independent_label_counting": true,
+  "all_consensus_objectives_certified_optimal": true,
+  "metrics_sha256": "549cdc094a910d91a68002b1ee901ecac3a90f2e75cd53647c7f17c2522a326b",
+  "aggregate_sha256": "ff7c32c76e1b55c361de74c0bae8c12906abc85991bb1e7a114ec324254c9fc5"
+}

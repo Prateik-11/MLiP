@@ -1,0 +1,133 @@
+{
+  "created_utc": "2026-10-31T02:24:32.226818+00:00",
+  "experiment": {
+    "configs": [
+      {
+        "architecture": "regnet_y_400mf",
+        "train": "other_then_pitt",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 128,
+        "eval_batch_size": 128,
+        "num_workers": 2,
+        "budget_seconds": 1200,
+        "finalize_reserve_seconds": 30,
+        "eval_seconds": 90,
+        "warmup_steps": 20,
+        "pitt_lr_factor": 0.3,
+        "grad_clip": 1.0,
+        "seed": 0,
+        "max_steps": null
+      }
+    ],
+    "train_plans": {
+      "pitt": [
+        [
+          "pitt-train",
+          1.0
+        ]
+      ],
+      "other_then_pitt": [
+        [
+          "other-cities-train",
+          0.75
+        ],
+        [
+          "pitt-train",
+          0.25
+        ]
+      ]
+    },
+    "k": 44,
+    "thresholds": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "eval_split": "pitt-val",
+    "data_repo": "gvadhul/sidewalk-proc-A-naive-merged-nulls",
+    "data_tar": "proc-sidewalk-data-naive-merged-nulls.tar",
+    "data_fingerprint": "4a6ca93a5c1a7652985dd7e220d65b41921afd9116763caa41ffc443d94bea49",
+    "engine_sha256": "5e22a6d80b0fdff181a62eb747baf5bc33dc668d4ee195ad5923617d67e3ff3e",
+    "initialization": "random weights=None",
+    "tasks": [
+      "hazard",
+      "subtype"
+    ]
+  },
+  "base": {
+    "architecture": "regnet_y_400mf",
+    "train": "other_then_pitt",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "eval_batch_size": 128,
+    "num_workers": 2,
+    "budget_seconds": 1200,
+    "finalize_reserve_seconds": 30,
+    "eval_seconds": 90,
+    "warmup_steps": 20,
+    "pitt_lr_factor": 0.3,
+    "grad_clip": 1.0,
+    "seed": 0,
+    "max_steps": null
+  },
+  "sweeps": [
+    {
+      "architecture": [
+        "regnet_y_400mf"
+      ],
+      "train": [
+        "other_then_pitt"
+      ],
+      "lr": [
+        0.001
+      ],
+      "seed": [
+        0
+      ]
+    }
+  ],
+  "data_manifests": {
+    "other-cities-train": {
+      "sha256": "57e004a3b6d9e5f0482be285f8bea920b371428caf4fe9ab6c44c13ef9af19a2",
+      "images": 22912,
+      "class_counts": {
+        "CurbRamp": 10096,
+        "SurfaceProblem": 8521,
+        "Obstacle": 2376,
+        "Crosswalk": 1570,
+        "no_obstacles": 349
+      }
+    },
+    "pitt-train": {
+      "sha256": "081723b38ebf0b5448d56e67be6b0c99dafdf2e3cf239e7d7a239b5fcfaad0cf",
+      "images": 999,
+      "class_counts": {
+        "CurbRamp": 457,
+        "SurfaceProblem": 389,
+        "no_obstacles": 80,
+        "Obstacle": 39,
+        "Crosswalk": 34
+      }
+    },
+    "pitt-val": {
+      "sha256": "ae5cc3b382794050c8ad92dcb28ea1a4b82240ed266d329404a67e791a5e69de",
+      "images": 382,
+      "class_counts": {
+        "CurbRamp": 152,
+        "SurfaceProblem": 124,
+        "no_obstacles": 81,
+        "Obstacle": 14,
+        "Crosswalk": 11
+      }
+    }
+  },
+  "download": {
+    "repo": "gvadhul/sidewalk-proc-A-naive-merged-nulls",
+    "archive": "proc-sidewalk-data-naive-merged-nulls.tar",
+    "source": "Hugging Face download",
+    "revision": "c3739705ad62d85f651f94f4269bf115cf397546",
+    "archive_sha256": "9253d9e599ec52c79789ed05c6d414d19a9e6a5a81e411a4b16b1b0b824d91fe"
+  }
+}

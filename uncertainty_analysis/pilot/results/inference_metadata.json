@@ -1,0 +1,207 @@
+{
+  "started_at_utc": "2026-11-27T06:07:01.042061+00:00",
+  "finished_at_utc": "2026-11-27T06:07:40.970934+00:00",
+  "counts": {
+    "A": 94,
+    "B": 96,
+    "C": 107,
+    "D": 102
+  },
+  "images": 399,
+  "members": 128,
+  "data_root": "/data/datasets/sidewalk-pilot",
+  "manifest_sha256": "7c60aefbbf94f054df047824df820fa3566512ab4e0a0433b631ce807f7243d0",
+  "review_mapping_sha256": "0d09e9777646cb7b66e1e86ee31382d71925109b8500ba57faf382d5aff198a1",
+  "source_and_review_image_hashes_verified": true,
+  "ensemble_archive": "/data/repo/MLiP/notebooks/colab_results/ensemble/128_bootstrap.zip",
+  "ensemble_archive_sha256": "806c54b8e09749ef5d677ee0dcbf7394793d7f87a9b9818cfef41b845ab000e0",
+  "ensemble_run": "20261126T230142Z-92d44f",
+  "ensemble_configuration": {
+    "version": "hazard-bootstrap-raw-v2",
+    "settings": {
+      "n_members": 128,
+      "lr": 3e-05,
+      "weight_decay": 0.01,
+      "batch_size": 64,
+      "updates": 5000,
+      "log_every": 1000,
+      "bootstrap_seed_base": 1000,
+      "init_seed_base": 2000,
+      "batch_seed_base": 3000
+    },
+    "training_split": "pitt-train",
+    "task": "hazard_only",
+    "backbone": "facebook/dinov3-vitb16-pretrain-lvd1689m",
+    "backbone_revision": "5931719e67bbdb9737e363e781fb0c67687896bc",
+    "expected_dataset_hashes": {
+      "other-cities-train.csv": "dc88d9a1fd7683af2f6d551922904035b871577a0b9da79dcc797b79fd5719d5",
+      "pitt-train.csv": "6fdc86fffcf59152187011a2dd55d5594e63f17ac7abb01529fdf4b79dc63082",
+      "pitt-val.csv": "32bbce7479f2f366aed2f008be127d7ba4c30fd35aa91feb5e5f704f090319bc",
+      "pitt-test.csv": "bff64ae48ef512c0e722cf96cd77f06090411386ef0217242d39740d7600388a",
+      "label_schema.json": "b429abdd786bc6c6f191b5fec0d0104171f2722f03ce819ea71f53bdeab911db",
+      "COMPLETE.json": "40a4b52bf4b07084e5fcb04d0e8f3b712cc7cef282861603a0d0ee58c753b827"
+    },
+    "pooling": "cls",
+    "backbone_frozen": true,
+    "core_sha256": "c9532d9f3e23496f3e188a3f6832b18b2cd360a82d1cce8696ea936f9b690568",
+    "inference_sha256": "4a390d5c06ad01571025b41f4999d92108160e53753626768e0da5ab4351020d",
+    "configuration_source": {
+      "source_notebook": "/data/repo/MLiP/notebooks/dino_sidewalk_data_3.ipynb",
+      "source_results_directory": "/data/repo/MLiP/notebooks/colab_results/dino_sidewalk_data_3_runs_extracted/20261119T230431Z-1cd3eb",
+      "configuration_id": "68caf0783493ae93",
+      "selection_sha256": "f157068164a0fa73ba265da500a51f7f66757a59fd4751fb1ee8f0968859f258",
+      "config_sha256": "c7d49f9598b2ddd429469fb268e83b648ab89ade4caed3e4f22d7dd1535cfc64",
+      "selected_configuration": {
+        "plan": "pitt",
+        "lr": 3e-05,
+        "weight_decay": 0.01,
+        "batch_size": 64,
+        "hazard_threshold": 0.5,
+        "precision_at_k_mean": 0.717391304347826,
+        "hazard_ba_mean": 0.6292663364000943
+      },
+      "original_selection_rule": "Maximum mean validation precision@46 (integer summed top-k hits); tie-break maximum mean hazard BA at selected threshold.",
+      "original_checkpoint_rule": "Final update only; no early-stopping/checkpoint search."
+    },
+    "optimizer": "Adam",
+    "optimizer_betas": [
+      0.9,
+      0.999
+    ],
+    "optimizer_eps": 1e-08,
+    "loss": "unweighted hazard binary cross entropy with logits",
+    "checkpoint_rule": "final_update_only",
+    "bootstrap": "replacement sampling of exact-pixel clusters stratified by binary-label composition",
+    "export": "raw independent probabilities; no aggregation, thresholds, ranking or evaluation",
+    "prediction_splits": [
+      "pitt-train",
+      "pitt-val",
+      "pitt-test"
+    ],
+    "preprocessing": {
+      "size": [
+        224,
+        224
+      ],
+      "mode": "RGB",
+      "resize": "full_image_bicubic",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "feature_precision": "float16",
+    "head_precision": "float32"
+  },
+  "bundle_files": [
+    {
+      "relative": "inference/README.md",
+      "sha256": "650fcf8f505af9b5a82dfdc7004d57397b40f71209314530dea7c8d4b9ef0c87",
+      "bytes": 470
+    },
+    {
+      "relative": "inference/backbone/config.json",
+      "sha256": "615df9d1f6a143aed0c3f59a34c6cb2032bd9ff358f2e86f58b69d6cd27f2565",
+      "bytes": 1069
+    },
+    {
+      "relative": "inference/backbone/model.safetensors",
+      "sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+      "bytes": 342662192
+    },
+    {
+      "relative": "inference/backbone_files.json",
+      "sha256": "76f3f86b76f3791473ee44ed123c718b50e564dfc22c8f054e137597aa2cbe6a",
+      "bytes": 179
+    },
+    {
+      "relative": "inference/checkpoint_reload_verification.json",
+      "sha256": "ae17dd7d95a224cd9558a42842bc8601128f36f0e522f18d949d6f90d4af0cad",
+      "bytes": 97
+    },
+    {
+      "relative": "inference/configuration_source.json",
+      "sha256": "af82ebe46d797f37a3ad2922f888ef79b54f1b237d4c3cf0f980f3848e5a3468",
+      "bytes": 911
+    },
+    {
+      "relative": "inference/ensemble.pt",
+      "sha256": "a9ef6cb693c8539e905d98bde655ccad055bbe7a560c9c7e6e0689e521e6c45f",
+      "bytes": 402581
+    },
+    {
+      "relative": "inference/hazard_bootstrap_inference.py",
+      "sha256": "4a390d5c06ad01571025b41f4999d92108160e53753626768e0da5ab4351020d",
+      "bytes": 3653
+    },
+    {
+      "relative": "inference/preprocessing.json",
+      "sha256": "b658fb43990f1330237ac2b28466582ed1d5090c17673cdd307d4c2f8b0a8bc8",
+      "bytes": 390
+    },
+    {
+      "relative": "inference/requirements.txt",
+      "sha256": "42cdca92e87237fcdc141c3fd02b7886532aea3c72b5c5acb4d9095dd436f3ca",
+      "bytes": 63
+    }
+  ],
+  "original_bundle": "/data/repo/MLiP/notebooks/colab_results/dino_sidewalk_data_3_runs_extracted/20261119T230431Z-1cd3eb/inference",
+  "original_checkpoint_sha256": "6f2b5f739b51b915d0cddcfefb632a16ebc117cff4b1971439b6a74efd7eb8bc",
+  "original_trial": "c9485a8e42365754",
+  "shared_backbone_verified": true,
+  "preprocessing": {
+    "size": [
+      224,
+      224
+    ],
+    "mode": "RGB",
+    "exif_transpose": true,
+    "resize": "full_image_bicubic",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "pooling": "cls",
+    "feature_precision": "float16",
+    "backbone": "facebook/dinov3-vitb16-pretrain-lvd1689m",
+    "backbone_revision": "5931719e67bbdb9737e363e781fb0c67687896bc"
+  },
+  "inference_device": "cpu",
+  "inference_precision": "float32",
+  "threads": 8,
+  "batch_size": 16,
+  "torch": "2.14.1+cpu",
+  "transformers": "5.22.1",
+  "numpy": "2.4.6",
+  "python": "3.11.15",
+  "pilot_labels_read": false,
+  "retraining": false,
+  "selection_or_tuning_on_pilot": false,
+  "historical_original_max_absolute_difference": 5.960464477539063e-08,
+  "historical_original_rank_checks": {
+    "B": {
+      "identical_full_order": true,
+      "top12_overlap": 12
+    },
+    "D": {
+      "identical_full_order": true,
+      "top12_overlap": 12
+    }
+  },
+  "prediction_seconds": 22.207457495998824,
+  "script_sha256": "2523009a351e0043f6272f294582c3fe22a3a9e6ca1c7a812f351d5a5d877c8c",
+  "prediction_csv_sha256": "a59d0d61edb8de9bf6abd800f10112c148b13d5f18b8e0e2a6570f57a6cfe33a",
+  "prediction_npz_sha256": "4000e20d6fd7554c02943062c89c5636795267080efd911071c41d9cebd6331c"
+}

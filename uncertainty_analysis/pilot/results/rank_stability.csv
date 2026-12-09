@@ -1,0 +1,5 @@
+stretch,median_rank_interval_width,intervals_crossing_12,stable_top12_images,stable_top12_hazards,optimal_consensus,consensus_gap
+A,52.56250000000001,37,0,0,True,0.0
+B,40.475,40,0,0,True,0.0
+C,58.3,41,0,0,True,0.0
+D,52.650000000000006,38,1,1,True,0.0

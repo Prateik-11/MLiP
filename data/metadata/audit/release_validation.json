@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "approved_tag_mapping_matched": true,
+  "expected_original_tag_group_counts_preserved": true,
+  "all_277_new_training_images_present_as_non_hazard": true,
+  "all_377_manual_collection_images_non_hazard": true,
+  "source_metadata_unchanged": true,
+  "previous_preprocessing_comparison": {
+    "compared_images": 400,
+    "identical_rgb_pixels": 400
+  },
+  "images": 24950,
+  "manual_collection_by_split": {
+    "other-cities-train": 0,
+    "pitt-train": 277,
+    "pitt-val": 50,
+    "pitt-test": 50
+  },
+  "applied_old_hazard_class_without_tags_count": 85
+}

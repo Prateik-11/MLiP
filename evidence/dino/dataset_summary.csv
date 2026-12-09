@@ -1,0 +1,5 @@
+split,images,hazard,non_hazard,manual_nulls
+other-cities-train,22912,11554,11358,0
+pitt-train,1276,527,749,277
+pitt-val,382,157,225,50
+pitt-test,380,174,206,50

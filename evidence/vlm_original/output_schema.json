@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "properties": {
+    "p_hazard": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p_surface_and_level_problems": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p_restricted_passage": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p_missing_tactile_warning": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p_ramp_points_into_traffic": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": [
+    "p_hazard",
+    "p_surface_and_level_problems",
+    "p_restricted_passage",
+    "p_missing_tactile_warning",
+    "p_ramp_points_into_traffic"
+  ],
+  "additionalProperties": false
+}

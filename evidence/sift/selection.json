@@ -1,0 +1,33 @@
+{
+  "hazard_model_plan": "pitt_only",
+  "group_model_plan": "pitt_only",
+  "hazard_threshold": 0.5201764848146556,
+  "group_thresholds": [
+    0.5028786795102119,
+    0.5099662541157115,
+    0.502783121173463,
+    0.5040570358287312
+  ],
+  "hazard_margin_threshold": 0.04035296962931123,
+  "group_margin_thresholds": [
+    0.005757359020423847,
+    0.019932508231423007,
+    0.0055662423469260425,
+    0.008114071657462363
+  ],
+  "group_order": [
+    "surface_and_level_problems",
+    "restricted_passage",
+    "missing_tactile_warning",
+    "ramp_points_into_traffic"
+  ],
+  "k": 46,
+  "validation_split": "pitt-val",
+  "test_used_for_selection": false,
+  "hazard_rule": "Maximize validation top-46 hits; break ties with hazard balanced accuracy at its validation-selected cutoff, then prefer Pitt-only.",
+  "group_rule": "Maximize macro binary balanced accuracy on ALL true validation hazards; each group cutoff selected independently; final ties prefer Pitt-only.",
+  "threshold_search": "All distinct validation scores for the task, plus 0, 0.5 and nextafter(max,+inf); lower cutoff breaks exact BA ties.",
+  "score_transform": "p_* columns store (1 + chi2_distance_negative - chi2_distance_positive)/2; NOT calibrated probabilities.",
+  "threshold_grid_note": "Distance-derived scores require cutoffs on their native scale; unlike DINO/VLM/CLIP this uses all validation decision boundaries, not 0.3/0.5/0.7.",
+  "training_order_note": "Pooled Other+Pitt is a union training pool, not sequential neural fine-tuning."
+}

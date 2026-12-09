@@ -1,0 +1,228 @@
+{
+  "n_images": 382,
+  "hazard": {
+    "tp": 107,
+    "fn": 50,
+    "tn": 63,
+    "fp": 162,
+    "support": 157,
+    "negative_support": 225,
+    "precision": 0.39776951672862454,
+    "recall": 0.6815286624203821,
+    "specificity": 0.28,
+    "f1": 0.5023474178403756,
+    "accuracy": 0.44502617801047123,
+    "balanced_accuracy": 0.4807643312101911,
+    "threshold": 0.5,
+    "k": 46,
+    "topk_hits": 16,
+    "precision_at_k": 0.34782608695652173,
+    "recall_at_k": 0.10191082802547771,
+    "cutoff_ties": {
+      "probability": 0.7548613548278809,
+      "tied_images": 1,
+      "selected_tied_images": 1,
+      "tie_break": "sample_id ascending",
+      "possible_precision_min": 0.34782608695652173,
+      "possible_precision_max": 0.34782608695652173
+    }
+  },
+  "binary_per_class": {
+    "non_hazard": {
+      "tp": 63,
+      "fn": 162,
+      "tn": 107,
+      "fp": 50,
+      "support": 225,
+      "negative_support": 157,
+      "precision": 0.5575221238938053,
+      "recall": 0.28,
+      "specificity": 0.6815286624203821,
+      "f1": 0.3727810650887574,
+      "accuracy": 0.44502617801047123,
+      "balanced_accuracy": 0.4807643312101911
+    },
+    "hazard": {
+      "tp": 107,
+      "fn": 50,
+      "tn": 63,
+      "fp": 162,
+      "support": 157,
+      "negative_support": 225,
+      "precision": 0.39776951672862454,
+      "recall": 0.6815286624203821,
+      "specificity": 0.28,
+      "f1": 0.5023474178403756,
+      "accuracy": 0.44502617801047123,
+      "balanced_accuracy": 0.4807643312101911
+    }
+  },
+  "binary_macro_f1": 0.4375642414645665,
+  "binary_confusion": {
+    "labels": [
+      "non_hazard",
+      "hazard"
+    ],
+    "matrix": [
+      [
+        63,
+        162
+      ],
+      [
+        50,
+        107
+      ]
+    ]
+  },
+  "groups_on_all_true_hazards": {
+    "balanced_accuracy": 0.5549088071612557,
+    "precision": 0.3639388945233266,
+    "recall": 0.5911561866125761,
+    "f1": 0.3533959170517087,
+    "accuracy": 0.5238853503184713,
+    "exact_match_accuracy": 0.07006369426751592,
+    "n_images": 157
+  },
+  "group_metrics_on_all_true_hazards": [
+    {
+      "tag_group": "surface_and_level_problems",
+      "tp": 63,
+      "fn": 22,
+      "tn": 23,
+      "fp": 49,
+      "support": 85,
+      "negative_support": 72,
+      "precision": 0.5625,
+      "recall": 0.7411764705882353,
+      "specificity": 0.3194444444444444,
+      "f1": 0.6395939086294417,
+      "accuracy": 0.5477707006369427,
+      "balanced_accuracy": 0.5303104575163399
+    },
+    {
+      "tag_group": "restricted_passage",
+      "tp": 23,
+      "fn": 0,
+      "tn": 21,
+      "fp": 113,
+      "support": 23,
+      "negative_support": 134,
+      "precision": 0.16911764705882354,
+      "recall": 1.0,
+      "specificity": 0.15671641791044777,
+      "f1": 0.2893081761006289,
+      "accuracy": 0.2802547770700637,
+      "balanced_accuracy": 0.5783582089552239
+    },
+    {
+      "tag_group": "missing_tactile_warning",
+      "tp": 6,
+      "fn": 52,
+      "tn": 93,
+      "fp": 6,
+      "support": 58,
+      "negative_support": 99,
+      "precision": 0.5,
+      "recall": 0.10344827586206896,
+      "specificity": 0.9393939393939394,
+      "f1": 0.17142857142857143,
+      "accuracy": 0.6305732484076433,
+      "balanced_accuracy": 0.5214211076280042
+    },
+    {
+      "tag_group": "ramp_points_into_traffic",
+      "tp": 13,
+      "fn": 12,
+      "tn": 87,
+      "fp": 45,
+      "support": 25,
+      "negative_support": 132,
+      "precision": 0.22413793103448276,
+      "recall": 0.52,
+      "specificity": 0.6590909090909091,
+      "f1": 0.3132530120481928,
+      "accuracy": 0.6369426751592356,
+      "balanced_accuracy": 0.5895454545454546
+    }
+  ],
+  "gated_pipeline_groups_on_all_images": {
+    "balanced_accuracy": 0.5281928408156793,
+    "precision": 0.14788845905867185,
+    "recall": 0.4274221712673075,
+    "f1": 0.1764740949588607,
+    "accuracy": 0.5962041884816754,
+    "exact_match_accuracy": 0.193717277486911,
+    "n_images": 382
+  },
+  "pipeline_group_metrics": [
+    {
+      "tag_group": "surface_and_level_problems",
+      "tp": 40,
+      "fn": 45,
+      "tn": 149,
+      "fp": 148,
+      "support": 85,
+      "negative_support": 297,
+      "precision": 0.2127659574468085,
+      "recall": 0.47058823529411764,
+      "specificity": 0.5016835016835017,
+      "f1": 0.29304029304029305,
+      "accuracy": 0.49476439790575916,
+      "balanced_accuracy": 0.4861358684888097
+    },
+    {
+      "tag_group": "restricted_passage",
+      "tp": 16,
+      "fn": 7,
+      "tn": 144,
+      "fp": 215,
+      "support": 23,
+      "negative_support": 359,
+      "precision": 0.06926406926406926,
+      "recall": 0.6956521739130435,
+      "specificity": 0.4011142061281337,
+      "f1": 0.12598425196850394,
+      "accuracy": 0.418848167539267,
+      "balanced_accuracy": 0.5483831900205886
+    },
+    {
+      "tag_group": "missing_tactile_warning",
+      "tp": 6,
+      "fn": 52,
+      "tn": 303,
+      "fp": 21,
+      "support": 58,
+      "negative_support": 324,
+      "precision": 0.2222222222222222,
+      "recall": 0.10344827586206896,
+      "specificity": 0.9351851851851852,
+      "f1": 0.1411764705882353,
+      "accuracy": 0.8089005235602095,
+      "balanced_accuracy": 0.5193167305236271
+    },
+    {
+      "tag_group": "ramp_points_into_traffic",
+      "tp": 11,
+      "fn": 14,
+      "tn": 242,
+      "fp": 115,
+      "support": 25,
+      "negative_support": 357,
+      "precision": 0.0873015873015873,
+      "recall": 0.44,
+      "specificity": 0.6778711484593838,
+      "f1": 0.1456953642384106,
+      "accuracy": 0.662303664921466,
+      "balanced_accuracy": 0.5589355742296919
+    }
+  ],
+  "hazard_without_group_count": 2,
+  "hazard_threshold": 0.5,
+  "group_thresholds": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "test_used_for_selection": false
+}

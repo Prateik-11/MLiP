@@ -1,0 +1,200 @@
+{
+  "created_at_utc": "2026-10-29T05:50:14.839002+00:00",
+  "source_dataset": "/data/datasets/sidewalk-data-old",
+  "operation": "Apply manual_class_labels.csv only to original no_obstacles images; omit remove_data",
+  "split_membership_preserved": true,
+  "source_split_config": {
+    "created_at_utc": "2026-10-29T01:55:55.343137+00:00",
+    "seed": 42,
+    "pittsburgh_ratios": {
+      "pitt-train": 0.6,
+      "pitt-val": 0.2,
+      "pitt-test": 0.2
+    },
+    "algorithm": "Exact class quotas from two stratified train_test_split calls; assign identical-pixel groups first, then shuffle remaining singleton images within each class to fill quotas",
+    "sklearn_version": "1.9.1",
+    "duplicate_group_count": 69,
+    "images_in_duplicate_groups": 140,
+    "duplicate_pixels_disjoint_between_splits": true,
+    "counts": {
+      "other-cities-train": 23022,
+      "pitt-train": 1014,
+      "pitt-val": 338,
+      "pitt-test": 338
+    },
+    "class_counts": {
+      "other-cities-train": {
+        "Crosswalk": 1570,
+        "CurbRamp": 10096,
+        "Obstacle": 2373,
+        "SurfaceProblem": 8483,
+        "no_obstacles": 500
+      },
+      "pitt-train": {
+        "Crosswalk": 34,
+        "CurbRamp": 457,
+        "Obstacle": 35,
+        "SurfaceProblem": 365,
+        "no_obstacles": 123
+      },
+      "pitt-val": {
+        "Crosswalk": 11,
+        "CurbRamp": 152,
+        "Obstacle": 12,
+        "SurfaceProblem": 122,
+        "no_obstacles": 41
+      },
+      "pitt-test": {
+        "Crosswalk": 12,
+        "CurbRamp": 152,
+        "Obstacle": 12,
+        "SurfaceProblem": 122,
+        "no_obstacles": 40
+      }
+    },
+    "audit_directory": "/data/logs/sidewalk-data-pitt-split-20261029T015555Z",
+    "city_counts": {
+      "other-cities-train": {
+        "amsterdam": 630,
+        "chicago": 4678,
+        "columbus": 3115,
+        "oradell": 3994,
+        "seattle": 5661,
+        "walla_walla": 192,
+        "cdmx": 1053,
+        "newberg": 1910,
+        "spgg": 1621,
+        "keelung": 13,
+        "knox": 1,
+        "mendota": 47,
+        "new_taipei": 14,
+        "st_louis": 3,
+        "taipei": 79,
+        "teaneck": 11
+      },
+      "pitt-train": {
+        "pittsburgh": 1014
+      },
+      "pitt-val": {
+        "pittsburgh": 338
+      },
+      "pitt-test": {
+        "pittsburgh": 338
+      }
+    }
+  },
+  "counts": {
+    "other-cities-train": 22912,
+    "pitt-train": 999,
+    "pitt-val": 382,
+    "pitt-test": 380
+  },
+  "class_counts": {
+    "other-cities-train": {
+      "Crosswalk": 1570,
+      "CurbRamp": 10096,
+      "Obstacle": 2376,
+      "SurfaceProblem": 8521,
+      "no_obstacles": 349
+    },
+    "pitt-train": {
+      "Crosswalk": 34,
+      "CurbRamp": 457,
+      "Obstacle": 39,
+      "SurfaceProblem": 389,
+      "no_obstacles": 80
+    },
+    "pitt-val": {
+      "Crosswalk": 11,
+      "CurbRamp": 152,
+      "Obstacle": 14,
+      "SurfaceProblem": 124,
+      "no_obstacles": 31,
+      "no_obstacles_manual_collection": 50
+    },
+    "pitt-test": {
+      "Crosswalk": 12,
+      "CurbRamp": 152,
+      "Obstacle": 16,
+      "SurfaceProblem": 130,
+      "no_obstacles": 20,
+      "no_obstacles_manual_collection": 50
+    }
+  },
+  "city_counts": {
+    "other-cities-train": {
+      "amsterdam": 626,
+      "chicago": 4664,
+      "columbus": 3112,
+      "oradell": 3994,
+      "seattle": 5627,
+      "walla_walla": 192,
+      "cdmx": 1052,
+      "newberg": 1904,
+      "spgg": 1621,
+      "new_taipei": 8,
+      "knox": 1,
+      "taipei": 62,
+      "teaneck": 6,
+      "keelung": 10,
+      "mendota": 30,
+      "st_louis": 3
+    },
+    "pitt-train": {
+      "pittsburgh": 999
+    },
+    "pitt-val": {
+      "pittsburgh": 382
+    },
+    "pitt-test": {
+      "pittsburgh": 380
+    }
+  },
+  "review_outcomes": {
+    "other-cities-train": {
+      "no_obstacles": 349,
+      "SurfaceProblem": 38,
+      "remove_data": 110,
+      "Obstacle": 3
+    },
+    "pitt-train": {
+      "SurfaceProblem": 24,
+      "no_obstacles": 80,
+      "remove_data": 15,
+      "Obstacle": 4
+    },
+    "pitt-val": {
+      "no_obstacles": 31,
+      "remove_data": 6,
+      "SurfaceProblem": 2,
+      "Obstacle": 2
+    },
+    "pitt-test": {
+      "remove_data": 8,
+      "no_obstacles": 20,
+      "SurfaceProblem": 8,
+      "Obstacle": 4
+    }
+  },
+  "audit_directory": "/data/logs/sidewalk-data-2-20261029T053608Z",
+  "updated_at_utc": "2026-10-29T21:37:37.920328+00:00",
+  "manual_collection": {
+    "class": "no_obstacles_manual_collection",
+    "source_directory": "/home/prateik/screenshots",
+    "source_location": "User local machine; copied to sidewalk-cpu",
+    "source_city": "pittsburgh",
+    "label_basis": "User-supplied manual collection",
+    "added_at_utc": "2026-10-29T21:37:37.920328+00:00",
+    "count": 100,
+    "split_counts": {
+      "pitt-val": 50,
+      "pitt-test": 50
+    },
+    "seed": 42,
+    "assignment": "Sort source filenames, shuffle with Python random.Random(42); first 50 to pitt-val, last 50 to pitt-test.",
+    "provenance_csv": "no_obstacles_manual_collection_sources.csv",
+    "audit_directory": "/data/logs/sidewalk-manual-collection-20261029T210139Z",
+    "annotations": "Coordinates and accessibility tags unknown; blank CSV values.",
+    "existing_split_membership_preserved": true
+  }
+}

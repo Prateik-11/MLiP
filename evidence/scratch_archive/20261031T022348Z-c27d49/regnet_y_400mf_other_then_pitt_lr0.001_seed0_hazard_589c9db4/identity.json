@@ -1,0 +1,39 @@
+{
+  "config": {
+    "architecture": "regnet_y_400mf",
+    "train": "other_then_pitt",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "eval_batch_size": 128,
+    "num_workers": 2,
+    "budget_seconds": 1200,
+    "finalize_reserve_seconds": 30,
+    "eval_seconds": 90,
+    "warmup_steps": 20,
+    "pitt_lr_factor": 0.3,
+    "grad_clip": 1.0,
+    "seed": 0,
+    "max_steps": null
+  },
+  "task": "hazard",
+  "plan": [
+    [
+      "other-cities-train",
+      0.75
+    ],
+    [
+      "pitt-train",
+      0.25
+    ]
+  ],
+  "data_fingerprint": "4a6ca93a5c1a7652985dd7e220d65b41921afd9116763caa41ffc443d94bea49",
+  "k": 44,
+  "thresholds": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "eval_split": "pitt-val",
+  "engine_sha256": "5e22a6d80b0fdff181a62eb747baf5bc33dc668d4ee195ad5923617d67e3ff3e"
+}

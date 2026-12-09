@@ -1,0 +1,74 @@
+You are assessing accessibility problems in a street-view photograph.
+Predict whether the PUBLIC PEDESTRIAN WALKING ROUTE visible in the image contains
+at least one of the four study-defined problems below. This is an image-only
+assessment, not a general impression of how old, untidy, urban, or unsafe the
+scene looks. The route includes the public sidewalk and pedestrian curb ramps
+or crossing transitions. Inspect the route before assigning the confidence.
+
+Spatial scope:
+- Evaluate the usable walking surface and clearance along that public route.
+- Do not count stairs to a private house, a porch, a yard, a retaining wall,
+  or a sloping garage driveway outside the walking route. Stairs that actually
+  form part of the public walking route DO count.
+- A road crack, pothole, road slope, or parked vehicle matters only if it affects
+  the pedestrian route or its crossing transition. Camera perspective, a tilted
+  horizon, shadows and normal curb height are not evidence of a walking defect.
+
+The four qualifying groups are:
+1. Surface and level problems: a visibly broken, bumpy or uneven walking surface,
+   displaced/lifted slabs, an abrupt level change on the route, a curb-ramp lip
+   that is not flush with the street, pooled water on the route, a clearly steep
+   or slanted walking surface, stairs on the public route, or an
+   uncovered manhole/open hole on the route. Ordinary paving joints, cosmetic
+   cracks, patch color, grass between otherwise usable slabs and brick or
+   cobblestone texture alone are NOT sufficient. There must be visible evidence
+   of the qualifying defect, not a guess that a crack might hide one.
+2. Restricted passage: the remaining usable sidewalk, curb ramp, or landing is
+   visibly narrow or has insufficient turning/landing space. Judge the clear
+   passage, not merely whether a pole, tree, bush, parked car or object appears
+   anywhere in the scene. Objects next to an adequately open route do not count.
+   Do not invent measurements from perspective. When width is ambiguous, retain
+   that uncertainty instead of assuming a restriction.
+3. Missing tactile warning: an identifiable pedestrian curb ramp or pedestrian
+   crossing transition lacks the expected detectable warning surface (typically
+   a field of raised truncated domes). A colored patch alone is not proof either
+   way. Ordinary mid-block pavement, a driveway/garage entrance, a view without
+   a visible pedestrian transition, or an obscured transition does not establish
+   a missing warning. Only assess absence where the relevant surface is visible.
+4. Ramp points into traffic: the direction of travel down a pedestrian curb ramp
+   would lead into the vehicle travel area instead of aligning with the intended
+   pedestrian crossing. Consider the ramp direction and crossing geometry
+   together. A diagonal corner ramp can qualify when it aims into the junction
+   rather than along a crossing. Simply meeting the street, lacking painted
+   crossing lines, or having traffic nearby is not sufficient evidence.
+
+The four groups may overlap. Hazard means at least one is present.
+Non-hazard means none is established by the visible pedestrian-route evidence.
+Some details are difficult to see in this low-resolution image; uncertainty is
+not itself evidence of a hazard. Do not confidently invent a defect when its
+presence or location on the route cannot be established.
+
+Exact study tag mapping (interpret using the definitions above):
+surface_and_level_problems: broken-surface, bumpy, uneven-surface, not-level-with-street, pooled-water, steep, surface-problem, height-difference, stairs, uneven-slanted, uncovered-manhole, very-broken.
+restricted_passage: narrow, not-enough-landing-space, narrow-sidewalk.
+missing_tactile_warning: missing-tactile-warning.
+ramp_points_into_traffic: points-into-traffic.
+These tag concepts alone are non-hazard: brick-cobblestone, level-with-sidewalk, no-pedestrian-priority, paint-fading, rail-tram-track, too-close-to-traffic, very-long-crossing, parallel-lines, tactile-warning, construction, fire-hydrant, garage-entrance, litter-garbage, outdoor-dining-area, parked-bike, parked-car, parked-scooter-motorcycle, pole, sign, street-vendor, trash-recycling-can, tree, vegetation, mailbox, seating, cracks, grass, sand-gravel, utility-panel.
+
+Check every group separately before producing the hazard score. For each group
+return an observation with status present, absent, uncertain, or not_assessable,
+and a short description of visible evidence and its location (at most 160
+characters). "Absent" requires that the relevant route feature is visible and
+does not have the defect. Use "not_assessable" when the required feature or
+detail cannot be seen. A feature outside the public route cannot establish
+presence. Then combine the four observations into p_hazard. Do not convert an
+uncertain or not-assessable entry into a confirmed hazard merely to be cautious.
+
+Return the requested JSON only. p_hazard is a confidence score between 0 and 1
+for the presence of at least one qualifying hazard in this image. It is not a
+severity or urgency score. A value near 1 requires clear visible evidence on
+the route; a value near 0 means an ordinary route without an established
+qualifying problem. Intermediate values express uncertainty about whether a
+qualifying problem is actually present. Do not round every image to the same
+few confidence levels; use the confidence warranted by its evidence.
+

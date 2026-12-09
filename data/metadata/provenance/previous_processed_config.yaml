@@ -1,0 +1,39 @@
+name: naive-merged-nulls
+output: /data/datasets/proc-sidewalk-data-naive-merged-nulls
+size: 224
+aspect: null
+resample: bicubic
+drop: {}
+merge:
+  no_obstacles_manual_collection: no_obstacles
+build:
+  built_at_utc: '2026-10-31T00:17:25.296510+00:00'
+  source_dataset: /data/datasets/sidewalk-data-2
+  config_file: configs/preprocess/naive-merged-nulls.yaml
+  git_sha: ecdf73c2727fe7eaa28928e3805679853cdeee6c
+  n_images: 24673
+  class_counts:
+    other-cities-train:
+      Crosswalk: 1570
+      CurbRamp: 10096
+      Obstacle: 2376
+      SurfaceProblem: 8521
+      no_obstacles: 349
+    pitt-test:
+      Crosswalk: 12
+      CurbRamp: 152
+      Obstacle: 16
+      SurfaceProblem: 130
+      no_obstacles: 70
+    pitt-train:
+      Crosswalk: 34
+      CurbRamp: 457
+      Obstacle: 39
+      SurfaceProblem: 389
+      no_obstacles: 80
+    pitt-val:
+      Crosswalk: 11
+      CurbRamp: 152
+      Obstacle: 14
+      SurfaceProblem: 124
+      no_obstacles: 81

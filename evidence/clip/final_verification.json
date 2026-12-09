@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "images": 762,
+  "split_counts": {
+    "pitt-val": {
+      "images": 382,
+      "hazard": 157,
+      "non_hazard": 225,
+      "groups": {
+        "surface_and_level_problems": 85,
+        "restricted_passage": 23,
+        "missing_tactile_warning": 58,
+        "ramp_points_into_traffic": 25
+      }
+    },
+    "pitt-test": {
+      "images": 380,
+      "hazard": 174,
+      "non_hazard": 206,
+      "groups": {
+        "surface_and_level_problems": 81,
+        "restricted_passage": 33,
+        "missing_tactile_warning": 66,
+        "ramp_points_into_traffic": 24
+      }
+    }
+  },
+  "scores_reproduced_from_saved_embeddings": true,
+  "maximum_score_error": 0.0,
+  "metrics_reproduced_from_saved_predictions": true,
+  "all_inputs_match_vlm": true,
+  "no_test_selection": true,
+  "prompts_not_truncated": true,
+  "journal_rows": 762,
+  "finished_at_utc": "2026-11-20T04:24:37.180690+00:00",
+  "prediction_journal_sha256": "747408d58bbf3a5f5bb8a029d55ce70fb1ddd32099d68a6f7db4cd6130f75fd5"
+}

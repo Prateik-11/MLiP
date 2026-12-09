@@ -1,0 +1,39 @@
+{
+  "n": 382,
+  "positive_count": 157,
+  "ranking": {
+    "39": {
+      "k": 39,
+      "hits": 14,
+      "precision": 0.358974358974359,
+      "cutoff": 0.96,
+      "tied_images": 18,
+      "selected_tied_images": 2,
+      "precision_min_over_ties": 0.3333333333333333,
+      "precision_max_over_ties": 0.38461538461538464
+    },
+    "46": {
+      "k": 46,
+      "hits": 18,
+      "precision": 0.391304347826087,
+      "cutoff": 0.96,
+      "tied_images": 18,
+      "selected_tied_images": 9,
+      "precision_min_over_ties": 0.34782608695652173,
+      "precision_max_over_ties": 0.4782608695652174
+    }
+  },
+  "selected_binary": {
+    "threshold": 0.88,
+    "tp": 104,
+    "fn": 53,
+    "tn": 124,
+    "fp": 101,
+    "recall": 0.6624203821656051,
+    "specificity": 0.5511111111111111,
+    "precision": 0.5073170731707317,
+    "balanced_accuracy": 0.606765746638358,
+    "accuracy": 0.5968586387434555
+  },
+  "roc_auc": 0.5860297239915074
+}

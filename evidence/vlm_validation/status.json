@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "updated_at_utc": "2026-11-20T21:27:37.012879+00:00",
+  "completed": 764,
+  "total": 764,
+  "by_variant": {
+    "route_focused": 382,
+    "evidence_checklist": 382
+  },
+  "errors": 0,
+  "elapsed_seconds": 1001.7,
+  "eta_seconds": 0.0,
+  "test_images": 0
+}

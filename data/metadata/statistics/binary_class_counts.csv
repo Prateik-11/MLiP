@@ -1,0 +1,9 @@
+split,class,images,percent,split_total
+other-cities-train,hazard,11554,50.427723,22912
+other-cities-train,non_hazard,11358,49.572277,22912
+pitt-train,hazard,527,41.30094,1276
+pitt-train,non_hazard,749,58.69906,1276
+pitt-val,hazard,157,41.099476,382
+pitt-val,non_hazard,225,58.900524,382
+pitt-test,hazard,174,45.789474,380
+pitt-test,non_hazard,206,54.210526,380

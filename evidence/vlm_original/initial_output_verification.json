@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-11-20T04:16:34.747559+00:00",
+  "csv_rows_verified": 4,
+  "jsonl_successes": 4,
+  "errors": 0,
+  "passed": true,
+  "response_models": [
+    "gpt-6.1-sol"
+  ],
+  "saved_scores_targets_and_hashes_match": true,
+  "reasoning_low_and_store_false_verified": true,
+  "output": "/data/eda/openai_baseline/gpt61_sol_low_sidewalk_data_3_20261120T041605Z"
+}

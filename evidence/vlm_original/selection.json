@@ -1,0 +1,25 @@
+{
+  "validation_split": "pitt-val",
+  "test_used_for_selection": false,
+  "threshold_grid": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "hazard_threshold": 0.7,
+  "group_thresholds": [
+    0.5,
+    0.5,
+    0.5,
+    0.3
+  ],
+  "group_order": [
+    "surface_and_level_problems",
+    "restricted_passage",
+    "missing_tactile_warning",
+    "ramp_points_into_traffic"
+  ],
+  "k": 46,
+  "hazard_rule": "One fixed zero-shot model/prompt. Precision@46 is threshold-independent; choose threshold by validation balanced accuracy. Lower threshold breaks exact BA ties.",
+  "group_rule": "Independently maximize each group binary BA on all true validation hazards; lower threshold breaks exact BA ties."
+}

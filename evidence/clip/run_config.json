@@ -1,0 +1,149 @@
+{
+  "created_at_utc": "2026-11-20T04:23:55.848736+00:00",
+  "binding": {
+    "task_version": "sidewalk-data-3-clip-zero-shot-v1",
+    "model": "openai/clip-vit-base-patch16",
+    "revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+    "model_path": "/data/hf_cache/hub/models--openai--clip-vit-base-patch16/snapshots/57c216476eefef5ab752ec549e440a49ae4ae5f3",
+    "model_file_hashes": {
+      "pytorch_model.bin": "ec89c7b09c749a60aae3c9cd910516f24b58214a7df060b48962d14c469cfbf0",
+      "config.json": "eaf1c9089a8553c913d27ea66407f8bfc2be9989c80c9f331ddb3d63d4c5e8ad",
+      "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+      "tokenizer_config.json": "3f74b6a4d97fee70b3b96921a687fc5e3f2fb583f5f81e7c178c0c22281beade",
+      "special_tokens_map.json": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+      "vocab.json": "3f0c4f7d2086b61b38487075278ea9ed04edb53a03cbb045b86c27190fa8fb69",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "tokenizer.json": "a83e0809aa4c3af7208b2df632a7a69668c6d48775b3c3fe4e1b1199d1f8b8f4"
+    },
+    "data_root": "/data/datasets/sidewalk-data-3",
+    "input_hashes": {
+      "pitt-val.csv": "32bbce7479f2f366aed2f008be127d7ba4c30fd35aa91feb5e5f704f090319bc",
+      "pitt-test.csv": "bff64ae48ef512c0e722cf96cd77f06090411386ef0217242d39740d7600388a",
+      "label_schema.json": "b429abdd786bc6c6f191b5fec0d0104171f2722f03ce819ea71f53bdeab911db",
+      "build_config.json": "8449ec9cca6f200d10d0a3e35754646a914e105bbf05ee11da5af1d3464f7326",
+      "LABELING_RULES.md": "a78e34644d17442e392f96c3c26f15c3c55fe45687e39935ae67632e7df5906e",
+      "PREPROCESSING.md": "8964c029634fbc0b0ea59418ab5adfb66a22962e66fe9825c15b296b216b47de"
+    },
+    "image_inventory_sha256": "999d76e01fc4c284d51a26511ec108a648a34a8b0f2c8ad6e36cd99a8fe73554",
+    "runner_sha256": "63af4504fedb758354924639e4dc78860fdff65345ea219db5790822a9e0284f",
+    "evaluation_helper_sha256": "89e72cb2402347d690cc0b2a47f10fb7f87fe399c716cb4ce2ccf0d2f23e14aa",
+    "split_counts": {
+      "pitt-val": {
+        "images": 382,
+        "hazard": 157,
+        "non_hazard": 225,
+        "groups": {
+          "surface_and_level_problems": 85,
+          "restricted_passage": 23,
+          "missing_tactile_warning": 58,
+          "ramp_points_into_traffic": 25
+        }
+      },
+      "pitt-test": {
+        "images": 380,
+        "hazard": 174,
+        "non_hazard": 206,
+        "groups": {
+          "surface_and_level_problems": 81,
+          "restricted_passage": 33,
+          "missing_tactile_warning": 66,
+          "ramp_points_into_traffic": 24
+        }
+      }
+    },
+    "reference": {
+      "checked": true,
+      "reference_vlm_run": "/data/eda/openai_baseline/gpt61_sol_low_sidewalk_data_3_20261120T041605Z",
+      "exact_images_targets_and_preprocessing": true
+    },
+    "prompts": {
+      "hazard": {
+        "negative": [
+          "a street photo of an even sidewalk with ample walking space and a curb ramp with tactile paving aligned with the pedestrian crossing",
+          "a street photo of an ordinary level sidewalk and accessible street corner with sufficient passage and turning space"
+        ],
+        "positive": [
+          "a street photo of a sidewalk with uneven pavement, a narrow passage, missing tactile paving at a curb ramp, or a curb ramp pointing into traffic",
+          "a street photo showing a sidewalk surface or level defect, restricted walking space, a ramp without a tactile warning, or a ramp misaligned with a pedestrian crossing"
+        ]
+      },
+      "surface_and_level_problems": {
+        "negative": [
+          "a street photo of an even, level sidewalk surface and a curb ramp flush with the street",
+          "a street photo of intact flat pavement with a smooth pedestrian walking surface"
+        ],
+        "positive": [
+          "a street photo of broken, bumpy or uneven sidewalk pavement, an abrupt height difference, or an uncovered manhole",
+          "a street photo of a steep or slanted sidewalk, stairs, pooled water, or a curb ramp with a raised edge at the street"
+        ]
+      },
+      "restricted_passage": {
+        "negative": [
+          "a street photo of a wide sidewalk with ample space for pedestrians to pass by street furniture",
+          "a street photo of a spacious curb ramp landing with enough room to turn and pass"
+        ],
+        "positive": [
+          "a street photo of a narrow sidewalk or pedestrian passage with very little space to pass",
+          "a street photo of a cramped curb ramp landing with insufficient space to turn or maneuver"
+        ]
+      },
+      "missing_tactile_warning": {
+        "negative": [
+          "a street photo of a curb ramp at a crossing with a visible textured tactile warning surface",
+          "a street photo of an ordinary mid-block sidewalk away from a crossing or curb ramp"
+        ],
+        "positive": [
+          "a street photo of a bare concrete curb ramp at a pedestrian crossing without tactile warning paving",
+          "a street photo of a curb ramp entering a roadway with the detectable tactile warning surface missing"
+        ]
+      },
+      "ramp_points_into_traffic": {
+        "negative": [
+          "a street photo of a curb ramp aligned directly with the intended pedestrian crosswalk",
+          "a street photo of an ordinary sidewalk continuing along the street away from a curb ramp"
+        ],
+        "positive": [
+          "a street photo of a curb ramp pointing into a vehicle traffic lane instead of the pedestrian crossing",
+          "a street photo of a misaligned curb ramp directing pedestrians into the road outside the intended crosswalk"
+        ]
+      }
+    },
+    "tasks": [
+      "hazard",
+      "surface_and_level_problems",
+      "restricted_passage",
+      "missing_tactile_warning",
+      "ramp_points_into_traffic"
+    ],
+    "polarities": [
+      "negative",
+      "positive"
+    ],
+    "batch_size": 32,
+    "threads": 8,
+    "device": "cpu",
+    "precision": "float32",
+    "seed": 42,
+    "threshold_grid": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "k": 46,
+    "mode": "zero_shot",
+    "training": "none",
+    "packages": {
+      "torch": "2.14.1+cpu",
+      "transformers": "5.22.1",
+      "numpy": "2.4.6",
+      "Pillow": "11.3.0"
+    },
+    "python_version": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "local_files_only": true,
+    "preprocessing": "Existing RGB 224x224 images; CLIP rescaling and normalization only; do_resize=False, do_center_crop=False.",
+    "score_definition": "For each task, softmax over negative/positive text cosine similarities times exp(CLIP logit_scale); return positive score. Five independent comparisons, not a five-class softmax.",
+    "group_score_interpretation": "Independent group-presence scores used for the conditional group task on true hazards; not calibrated conditional probability estimates.",
+    "text_ensemble": "L2 normalize each prompt; average two prompts per polarity; L2 normalize the mean.",
+    "selection": "Fixed prompts before inference. Independent thresholds selected on pitt-val; no test tuning."
+  }
+}

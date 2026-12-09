@@ -1,0 +1,35 @@
+{
+  "dataset3": {
+    "url": "https://drive.google.com/file/d/1w0fxV5KfTeYWMiPPOnKcnN9NYE56SMzD/view",
+    "file": "sidewalk-data-3.tar",
+    "bytes": 2466887680,
+    "sha256": "d6c88a2b770baefd9ee34b7c846fe8be573258ba6d6ec7cac27e90e2d9eabbbd",
+    "authentication": "none",
+    "google_drive_id": "1w0fxV5KfTeYWMiPPOnKcnN9NYE56SMzD"
+  },
+  "dino": {
+    "repo_id": "facebook/dinov3-vitb16-pretrain-lvd1689m",
+    "revision": "5931719e67bbdb9737e363e781fb0c67687896bc",
+    "url": "https://huggingface.co/facebook/dinov3-vitb16-pretrain-lvd1689m",
+    "authentication": "Hugging Face account with accepted DINOv3 terms"
+  },
+  "clip": {
+    "repo_id": "openai/clip-vit-base-patch16",
+    "revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+    "url": "https://huggingface.co/openai/clip-vit-base-patch16",
+    "authentication": "none"
+  },
+  "legacy_dataset": {
+    "repo_id": "gvadhul/sidewalk-proc-A-naive-merged-nulls",
+    "revision": "c3739705ad62d85f651f94f4269bf115cf397546",
+    "file": "proc-sidewalk-data-naive-merged-nulls.tar",
+    "url": "https://huggingface.co/datasets/gvadhul/sidewalk-proc-A-naive-merged-nulls",
+    "authentication": "none"
+  },
+  "upstream_dataset": {
+    "repo_id": "projectsidewalk/sidewalk-tagger-ai-validated",
+    "revision": "6e3a116a3c228dd35bcd72f6e5fb921f6ebb6a50",
+    "url": "https://huggingface.co/datasets/projectsidewalk/sidewalk-tagger-ai-validated",
+    "authentication": "none"
+  }
+}

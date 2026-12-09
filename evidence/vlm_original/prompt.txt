@@ -1,0 +1,31 @@
+Inspect the pedestrian sidewalk, curb transition, or crossing in this image.
+Use the following study-specific definition of hazard, not a general safety judgment.
+A hazard is the visible presence of at least one problem in these four groups.
+The groups can overlap: an image may have several groups simultaneously.
+
+surface_and_level_problems: A walking-surface or level defect: broken or very broken pavement, bumps, uneven surface, a curb ramp not level with the street, pooled water, a steep slope, a surface problem, an abrupt height difference, stairs, an uneven or slanted walking surface, or an uncovered manhole.
+Included tag concepts: broken-surface, bumpy, uneven-surface, not-level-with-street, pooled-water, steep, surface-problem, height-difference, stairs, uneven-slanted, uncovered-manhole, very-broken.
+
+restricted_passage: A narrow pedestrian passage or sidewalk, or insufficient landing/turning space at a ramp. The mere presence of an object does not establish this group: the usable pedestrian passage or maneuvering space must be restricted.
+Included tag concepts: narrow, not-enough-landing-space, narrow-sidewalk.
+
+missing_tactile_warning: A curb ramp or pedestrian crossing transition lacks its tactile warning surface. Do not infer this from an ordinary mid-block sidewalk or a ramp/crossing that is not visible.
+Included tag concepts: missing-tactile-warning.
+
+ramp_points_into_traffic: A curb ramp points into vehicular traffic instead of aligning with its intended pedestrian crossing. Do not infer direction when the ramp or crossing geometry cannot be seen.
+Included tag concepts: points-into-traffic.
+
+The following feature/tag concepts alone are NON-HAZARD under this study policy:
+brick-cobblestone, level-with-sidewalk, no-pedestrian-priority, paint-fading, rail-tram-track, too-close-to-traffic, very-long-crossing, parallel-lines, tactile-warning, construction, fire-hydrant, garage-entrance, litter-garbage, outdoor-dining-area, parked-bike, parked-car, parked-scooter-motorcycle, pole, sign, street-vendor, trash-recycling-can, tree, vegetation, mailbox, seating, cracks, grass, sand-gravel, utility-panel.
+For example, a pole, parked car, vegetation, cracks, grass, or brick paving alone is not sufficient. If it also visibly causes a qualifying narrow passage or surface/level problem, that qualifying problem makes the image a hazard.
+A crosswalk or curb ramp is not itself a hazard; assess the four groups above. An ordinary sidewalk with none of those problems is non-hazard.
+
+Return only a JSON object with exactly these five numeric fields:
+p_hazard: P(at least one of the four hazard groups is present | image).
+For each of the four other fields, estimate the probability that its group is present CONDITIONAL ON the image being a hazard:
+p_surface_and_level_problems: P(surface_and_level_problems is present | hazard, image).
+p_restricted_passage: P(restricted_passage is present | hazard, image).
+p_missing_tactile_warning: P(missing_tactile_warning is present | hazard, image).
+p_ramp_points_into_traffic: P(ramp_points_into_traffic is present | hazard, image).
+Return all four conditional group estimates even when p_hazard is low. Do not multiply the group estimates by p_hazard. They are overlapping binary attributes, NOT mutually exclusive classes, and must NOT be normalized to sum to one.
+Every value must be finite and between 0 and 1 inclusive. Use up to six decimal places. Judge only visible evidence and express ambiguity through the probabilities. Do not return explanations, tag lists, class names, or any extra keys.

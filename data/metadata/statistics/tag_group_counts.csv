@@ -1,0 +1,17 @@
+split,tag_group,display_name,images,split_total
+other-cities-train,surface_and_level_problems,Surface and level problems,5989,22912
+other-cities-train,restricted_passage,Restricted passage / maneuvering space,3114,22912
+other-cities-train,missing_tactile_warning,Missing tactile warning,3907,22912
+other-cities-train,ramp_points_into_traffic,Ramp points into traffic,1250,22912
+pitt-train,surface_and_level_problems,Surface and level problems,245,1276
+pitt-train,restricted_passage,Restricted passage / maneuvering space,106,1276
+pitt-train,missing_tactile_warning,Missing tactile warning,194,1276
+pitt-train,ramp_points_into_traffic,Ramp points into traffic,85,1276
+pitt-val,surface_and_level_problems,Surface and level problems,85,382
+pitt-val,restricted_passage,Restricted passage / maneuvering space,23,382
+pitt-val,missing_tactile_warning,Missing tactile warning,58,382
+pitt-val,ramp_points_into_traffic,Ramp points into traffic,25,382
+pitt-test,surface_and_level_problems,Surface and level problems,81,380
+pitt-test,restricted_passage,Restricted passage / maneuvering space,33,380
+pitt-test,missing_tactile_warning,Missing tactile warning,66,380
+pitt-test,ramp_points_into_traffic,Ramp points into traffic,24,380

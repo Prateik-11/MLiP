@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "validation_images": 382,
+  "test_images": 380,
+  "selected_training_images": 5207,
+  "all_evaluation_records_retained": true,
+  "no_cross_split_pixel_duplicates": true,
+  "no_validation_or_test_images_fit_codebooks_or_prototypes": true,
+  "prototypes_reproduced_from_training_means": true,
+  "scores_reproduced_from_saved_models_and_histograms": true,
+  "metrics_reproduced_from_saved_csvs": true,
+  "image_hashes_rechecked": true,
+  "test_used_for_selection": false,
+  "finished_at_utc": "2026-11-20T04:35:03.272292+00:00"
+}

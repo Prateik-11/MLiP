@@ -1,0 +1,103 @@
+{
+  "created_at_utc": "2026-11-20T04:16:08.353622+00:00",
+  "binding": {
+    "task_version": "sidewalk-data-3-vlm-v1",
+    "data_root": "/data/datasets/sidewalk-data-3",
+    "input_hashes": {
+      "pitt-val.csv": "32bbce7479f2f366aed2f008be127d7ba4c30fd35aa91feb5e5f704f090319bc",
+      "pitt-test.csv": "bff64ae48ef512c0e722cf96cd77f06090411386ef0217242d39740d7600388a",
+      "label_schema.json": "b429abdd786bc6c6f191b5fec0d0104171f2722f03ce819ea71f53bdeab911db",
+      "build_config.json": "8449ec9cca6f200d10d0a3e35754646a914e105bbf05ee11da5af1d3464f7326",
+      "LABELING_RULES.md": "a78e34644d17442e392f96c3c26f15c3c55fe45687e39935ae67632e7df5906e",
+      "PREPROCESSING.md": "8964c029634fbc0b0ea59418ab5adfb66a22962e66fe9825c15b296b216b47de"
+    },
+    "image_inventory_sha256": "999d76e01fc4c284d51a26511ec108a648a34a8b0f2c8ad6e36cd99a8fe73554",
+    "runner_sha256": "89e72cb2402347d690cc0b2a47f10fb7f87fe399c716cb4ce2ccf0d2f23e14aa",
+    "model_requested": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "image_detail": "high",
+    "prompt": "Inspect the pedestrian sidewalk, curb transition, or crossing in this image.\nUse the following study-specific definition of hazard, not a general safety judgment.\nA hazard is the visible presence of at least one problem in these four groups.\nThe groups can overlap: an image may have several groups simultaneously.\n\nsurface_and_level_problems: A walking-surface or level defect: broken or very broken pavement, bumps, uneven surface, a curb ramp not level with the street, pooled water, a steep slope, a surface problem, an abrupt height difference, stairs, an uneven or slanted walking surface, or an uncovered manhole.\nIncluded tag concepts: broken-surface, bumpy, uneven-surface, not-level-with-street, pooled-water, steep, surface-problem, height-difference, stairs, uneven-slanted, uncovered-manhole, very-broken.\n\nrestricted_passage: A narrow pedestrian passage or sidewalk, or insufficient landing/turning space at a ramp. The mere presence of an object does not establish this group: the usable pedestrian passage or maneuvering space must be restricted.\nIncluded tag concepts: narrow, not-enough-landing-space, narrow-sidewalk.\n\nmissing_tactile_warning: A curb ramp or pedestrian crossing transition lacks its tactile warning surface. Do not infer this from an ordinary mid-block sidewalk or a ramp/crossing that is not visible.\nIncluded tag concepts: missing-tactile-warning.\n\nramp_points_into_traffic: A curb ramp points into vehicular traffic instead of aligning with its intended pedestrian crossing. Do not infer direction when the ramp or crossing geometry cannot be seen.\nIncluded tag concepts: points-into-traffic.\n\nThe following feature/tag concepts alone are NON-HAZARD under this study policy:\nbrick-cobblestone, level-with-sidewalk, no-pedestrian-priority, paint-fading, rail-tram-track, too-close-to-traffic, very-long-crossing, parallel-lines, tactile-warning, construction, fire-hydrant, garage-entrance, litter-garbage, outdoor-dining-area, parked-bike, parked-car, parked-scooter-motorcycle, pole, sign, street-vendor, trash-recycling-can, tree, vegetation, mailbox, seating, cracks, grass, sand-gravel, utility-panel.\nFor example, a pole, parked car, vegetation, cracks, grass, or brick paving alone is not sufficient. If it also visibly causes a qualifying narrow passage or surface/level problem, that qualifying problem makes the image a hazard.\nA crosswalk or curb ramp is not itself a hazard; assess the four groups above. An ordinary sidewalk with none of those problems is non-hazard.\n\nReturn only a JSON object with exactly these five numeric fields:\np_hazard: P(at least one of the four hazard groups is present | image).\nFor each of the four other fields, estimate the probability that its group is present CONDITIONAL ON the image being a hazard:\np_surface_and_level_problems: P(surface_and_level_problems is present | hazard, image).\np_restricted_passage: P(restricted_passage is present | hazard, image).\np_missing_tactile_warning: P(missing_tactile_warning is present | hazard, image).\np_ramp_points_into_traffic: P(ramp_points_into_traffic is present | hazard, image).\nReturn all four conditional group estimates even when p_hazard is low. Do not multiply the group estimates by p_hazard. They are overlapping binary attributes, NOT mutually exclusive classes, and must NOT be normalized to sum to one.\nEvery value must be finite and between 0 and 1 inclusive. Use up to six decimal places. Judge only visible evidence and express ambiguity through the probabilities. Do not return explanations, tag lists, class names, or any extra keys.",
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "p_hazard": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "p_surface_and_level_problems": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "p_restricted_passage": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "p_missing_tactile_warning": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "p_ramp_points_into_traffic": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "p_hazard",
+        "p_surface_and_level_problems",
+        "p_restricted_passage",
+        "p_missing_tactile_warning",
+        "p_ramp_points_into_traffic"
+      ],
+      "additionalProperties": false
+    },
+    "groups": [
+      "surface_and_level_problems",
+      "restricted_passage",
+      "missing_tactile_warning",
+      "ramp_points_into_traffic"
+    ],
+    "threshold_grid": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "k": 46,
+    "split_counts": {
+      "pitt-val": {
+        "images": 382,
+        "hazard": 157,
+        "non_hazard": 225,
+        "groups": {
+          "surface_and_level_problems": 85,
+          "restricted_passage": 23,
+          "missing_tactile_warning": 58,
+          "ramp_points_into_traffic": 25
+        }
+      },
+      "pitt-test": {
+        "images": 380,
+        "hazard": 174,
+        "non_hazard": 206,
+        "groups": {
+          "surface_and_level_problems": 81,
+          "restricted_passage": 33,
+          "missing_tactile_warning": 66,
+          "ramp_points_into_traffic": 24
+        }
+      }
+    },
+    "openai_version": "3.22.1",
+    "pillow_version": "12.0.0",
+    "python_version": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "store": false,
+    "probability_semantics": "p_hazard = P(hazard|image); p_group = P(group|hazard,image), independent multi-label outputs",
+    "ranking": "p_hazard descending, sample_id ascending",
+    "training": "none; fixed zero-shot prompt",
+    "threshold_selection": "pitt-val only; test labels never used for thresholds or prompt changes"
+  }
+}

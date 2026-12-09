@@ -1,0 +1,228 @@
+{
+  "n_images": 382,
+  "hazard": {
+    "tp": 69,
+    "fn": 88,
+    "tn": 173,
+    "fp": 52,
+    "support": 157,
+    "negative_support": 225,
+    "precision": 0.5702479338842975,
+    "recall": 0.4394904458598726,
+    "specificity": 0.7688888888888888,
+    "f1": 0.49640287769784175,
+    "accuracy": 0.6335078534031413,
+    "balanced_accuracy": 0.6041896673743807,
+    "threshold": 0.5201764848146556,
+    "k": 46,
+    "topk_hits": 25,
+    "precision_at_k": 0.5434782608695652,
+    "recall_at_k": 0.1592356687898089,
+    "cutoff_ties": {
+      "probability": 0.5333920232218551,
+      "tied_images": 1,
+      "selected_tied_images": 1,
+      "tie_break": "sample_id ascending",
+      "possible_precision_min": 0.5434782608695652,
+      "possible_precision_max": 0.5434782608695652
+    }
+  },
+  "binary_per_class": {
+    "non_hazard": {
+      "tp": 173,
+      "fn": 52,
+      "tn": 69,
+      "fp": 88,
+      "support": 225,
+      "negative_support": 157,
+      "precision": 0.6628352490421456,
+      "recall": 0.7688888888888888,
+      "specificity": 0.4394904458598726,
+      "f1": 0.7119341563786008,
+      "accuracy": 0.6335078534031413,
+      "balanced_accuracy": 0.6041896673743807
+    },
+    "hazard": {
+      "tp": 69,
+      "fn": 88,
+      "tn": 173,
+      "fp": 52,
+      "support": 157,
+      "negative_support": 225,
+      "precision": 0.5702479338842975,
+      "recall": 0.4394904458598726,
+      "specificity": 0.7688888888888888,
+      "f1": 0.49640287769784175,
+      "accuracy": 0.6335078534031413,
+      "balanced_accuracy": 0.6041896673743807
+    }
+  },
+  "binary_macro_f1": 0.6041685170382213,
+  "binary_confusion": {
+    "labels": [
+      "non_hazard",
+      "hazard"
+    ],
+    "matrix": [
+      [
+        173,
+        52
+      ],
+      [
+        88,
+        69
+      ]
+    ]
+  },
+  "groups_on_all_true_hazards": {
+    "balanced_accuracy": 0.6408734066301514,
+    "precision": 0.450190427908978,
+    "recall": 0.540198871152659,
+    "f1": 0.4471487455197133,
+    "accuracy": 0.6576433121019108,
+    "exact_match_accuracy": 0.2484076433121019,
+    "n_images": 157
+  },
+  "group_metrics_on_all_true_hazards": [
+    {
+      "tag_group": "surface_and_level_problems",
+      "tp": 27,
+      "fn": 58,
+      "tn": 60,
+      "fp": 12,
+      "support": 85,
+      "negative_support": 72,
+      "precision": 0.6923076923076923,
+      "recall": 0.3176470588235294,
+      "specificity": 0.8333333333333334,
+      "f1": 0.43548387096774194,
+      "accuracy": 0.554140127388535,
+      "balanced_accuracy": 0.5754901960784313
+    },
+    {
+      "tag_group": "restricted_passage",
+      "tp": 13,
+      "fn": 10,
+      "tn": 98,
+      "fp": 36,
+      "support": 23,
+      "negative_support": 134,
+      "precision": 0.2653061224489796,
+      "recall": 0.5652173913043478,
+      "specificity": 0.7313432835820896,
+      "f1": 0.3611111111111111,
+      "accuracy": 0.7070063694267515,
+      "balanced_accuracy": 0.6482803374432187
+    },
+    {
+      "tag_group": "missing_tactile_warning",
+      "tp": 37,
+      "fn": 21,
+      "tn": 69,
+      "fp": 30,
+      "support": 58,
+      "negative_support": 99,
+      "precision": 0.5522388059701493,
+      "recall": 0.6379310344827587,
+      "specificity": 0.696969696969697,
+      "f1": 0.592,
+      "accuracy": 0.6751592356687898,
+      "balanced_accuracy": 0.6674503657262278
+    },
+    {
+      "tag_group": "ramp_points_into_traffic",
+      "tp": 16,
+      "fn": 9,
+      "tn": 93,
+      "fp": 39,
+      "support": 25,
+      "negative_support": 132,
+      "precision": 0.2909090909090909,
+      "recall": 0.64,
+      "specificity": 0.7045454545454546,
+      "f1": 0.4,
+      "accuracy": 0.6942675159235668,
+      "balanced_accuracy": 0.6722727272727274
+    }
+  ],
+  "gated_pipeline_groups_on_all_images": {
+    "balanced_accuracy": 0.570280594188394,
+    "precision": 0.259272566616631,
+    "recall": 0.23517153188111825,
+    "f1": 0.19194482936784169,
+    "accuracy": 0.8115183246073299,
+    "exact_match_accuracy": 0.4895287958115183,
+    "n_images": 382
+  },
+  "pipeline_group_metrics": [
+    {
+      "tag_group": "surface_and_level_problems",
+      "tp": 11,
+      "fn": 74,
+      "tn": 281,
+      "fp": 16,
+      "support": 85,
+      "negative_support": 297,
+      "precision": 0.4074074074074074,
+      "recall": 0.12941176470588237,
+      "specificity": 0.9461279461279462,
+      "f1": 0.19642857142857142,
+      "accuracy": 0.7643979057591623,
+      "balanced_accuracy": 0.5377698554169142
+    },
+    {
+      "tag_group": "restricted_passage",
+      "tp": 8,
+      "fn": 15,
+      "tn": 296,
+      "fp": 63,
+      "support": 23,
+      "negative_support": 359,
+      "precision": 0.11267605633802817,
+      "recall": 0.34782608695652173,
+      "specificity": 0.8245125348189415,
+      "f1": 0.1702127659574468,
+      "accuracy": 0.7958115183246073,
+      "balanced_accuracy": 0.5861693108877316
+    },
+    {
+      "tag_group": "missing_tactile_warning",
+      "tp": 6,
+      "fn": 52,
+      "tn": 312,
+      "fp": 12,
+      "support": 58,
+      "negative_support": 324,
+      "precision": 0.3333333333333333,
+      "recall": 0.10344827586206896,
+      "specificity": 0.9629629629629629,
+      "f1": 0.15789473684210525,
+      "accuracy": 0.8324607329842932,
+      "balanced_accuracy": 0.533205619412516
+    },
+    {
+      "tag_group": "ramp_points_into_traffic",
+      "tp": 9,
+      "fn": 16,
+      "tn": 317,
+      "fp": 40,
+      "support": 25,
+      "negative_support": 357,
+      "precision": 0.1836734693877551,
+      "recall": 0.36,
+      "specificity": 0.8879551820728291,
+      "f1": 0.24324324324324326,
+      "accuracy": 0.8534031413612565,
+      "balanced_accuracy": 0.6239775910364145
+    }
+  ],
+  "hazard_without_group_count": 7,
+  "hazard_threshold": 0.5201764848146556,
+  "group_thresholds": [
+    0.5028786795102119,
+    0.5099662541157115,
+    0.502783121173463,
+    0.5040570358287312
+  ],
+  "test_used_for_selection": false
+}

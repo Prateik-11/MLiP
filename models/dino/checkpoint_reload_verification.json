@@ -1,0 +1,12 @@
+{
+  "hazard": {
+    "passed": true,
+    "max_probability_difference": 8.940696716308594e-08,
+    "trial_id": "c9485a8e42365754"
+  },
+  "tag_groups": {
+    "passed": true,
+    "max_probability_difference": 0.0,
+    "trial_id": "175b6f87d7439c45"
+  }
+}

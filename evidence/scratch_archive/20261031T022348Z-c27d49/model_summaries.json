@@ -1,0 +1,114 @@
+[
+  {
+    "status": "complete",
+    "task": "hazard",
+    "directory": "/content/drive/MyDrive/MLiP/scratch_classifiers/20261031T022348Z-c27d49/regnet_y_400mf_other_then_pitt_lr0.001_seed0_hazard_589c9db4",
+    "architecture": "regnet_y_400mf",
+    "train": "other_then_pitt",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "eval_batch_size": 128,
+    "num_workers": 2,
+    "budget_seconds": 1200,
+    "finalize_reserve_seconds": 30,
+    "eval_seconds": 90,
+    "warmup_steps": 20,
+    "pitt_lr_factor": 0.3,
+    "grad_clip": 1.0,
+    "seed": 0,
+    "max_steps": null,
+    "identity_hash": "589c9db468e1eaabe6c984ea38327194b7027aaa6a785a0599a490b8d2be0078",
+    "initialization": "random (weights=None)",
+    "all_parameters_trained": true,
+    "parameters": 3904026,
+    "steps": 3397,
+    "best_step": 1885,
+    "examples_seen": 432266,
+    "wall_seconds_including_final_saves": 1173.640032833,
+    "validation_metrics": {
+      "recall@44": 0.2608695652173913,
+      "precision@44": 0.8181818181818182,
+      "recall@44_cap": 0.3188405797101449,
+      "hazards_in_top_k": 36,
+      "accuracy": 0.6910994764397905,
+      "balanced_accuracy": 0.7282905678308387,
+      "average_precision": 0.711088522112796,
+      "macro_f1": 0.6896618197840934,
+      "threshold": 0.5,
+      "n_evaluated": 382,
+      "negative_recall": 0.5942622950819673,
+      "positive_recall": 0.8623188405797102,
+      "negative_precision": 0.8841463414634146,
+      "positive_precision": 0.5458715596330275,
+      "negative_support": 244,
+      "positive_support": 138,
+      "confusion": [
+        [
+          145,
+          99
+        ],
+        [
+          19,
+          119
+        ]
+      ]
+    },
+    "completed_utc": "2026-10-31T02:44:06.760883+00:00",
+    "positive_class": "hazard"
+  },
+  {
+    "status": "complete",
+    "task": "subtype",
+    "directory": "/content/drive/MyDrive/MLiP/scratch_classifiers/20261031T022348Z-c27d49/regnet_y_400mf_other_then_pitt_lr0.001_seed0_subtype_f12494dc",
+    "architecture": "regnet_y_400mf",
+    "train": "other_then_pitt",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "eval_batch_size": 128,
+    "num_workers": 2,
+    "budget_seconds": 1200,
+    "finalize_reserve_seconds": 30,
+    "eval_seconds": 90,
+    "warmup_steps": 20,
+    "pitt_lr_factor": 0.3,
+    "grad_clip": 1.0,
+    "seed": 0,
+    "max_steps": null,
+    "identity_hash": "f12494dc32305c447bf8789a56346b6078b295c991df27a2adf692eb822971ab",
+    "initialization": "random (weights=None)",
+    "all_parameters_trained": true,
+    "parameters": 3904026,
+    "steps": 3470,
+    "best_step": 819,
+    "examples_seen": 422854,
+    "wall_seconds_including_final_saves": 1173.277694078,
+    "validation_metrics": {
+      "accuracy": 0.4782608695652174,
+      "balanced_accuracy": 0.6463133640552995,
+      "average_precision": 0.1596100238729719,
+      "macro_f1": 0.425,
+      "threshold": 0.5,
+      "n_evaluated": 138,
+      "negative_recall": 0.43548387096774194,
+      "positive_recall": 0.8571428571428571,
+      "negative_precision": 0.9642857142857143,
+      "positive_precision": 0.14634146341463414,
+      "negative_support": 124,
+      "positive_support": 14,
+      "confusion": [
+        [
+          54,
+          70
+        ],
+        [
+          2,
+          12
+        ]
+      ]
+    },
+    "completed_utc": "2026-10-31T03:03:40.237015+00:00",
+    "positive_class": "Obstacle"
+  }
+]
