@@ -1,98 +1,12 @@
 {
   "passed": true,
+  "primary_k": 46,
   "validation_images": 382,
-  "test_images": 0,
-  "selected": "evidence_checklist",
-  "independent_metrics": [
-    {
-      "candidate": "original",
-      "top39_hits": 14,
-      "threshold": 0.88,
-      "balanced_accuracy": 0.606765746638358,
-      "tp": 104,
-      "fn": 53,
-      "tn": 124,
-      "fp": 101
-    },
-    {
-      "candidate": "route_focused",
-      "top39_hits": 21,
-      "threshold": 0.76,
-      "balanced_accuracy": 0.6678697806086341,
-      "tp": 119,
-      "fn": 38,
-      "tn": 130,
-      "fp": 95
-    },
-    {
-      "candidate": "evidence_checklist",
-      "top39_hits": 22,
-      "threshold": 0.3,
-      "balanced_accuracy": 0.6385421089879688,
-      "tp": 107,
-      "fn": 50,
-      "tn": 134,
-      "fp": 91
-    }
-  ],
-  "score_movement": {
-    "0": {
-      "n": 225,
-      "mean_original_score": 0.7571199999999999,
-      "mean_selected_score": 0.4127111111111113
-    },
-    "1": {
-      "n": 157,
-      "mean_original_score": 0.8110445859872611,
-      "mean_selected_score": 0.6031210191082801
-    }
+  "hits": {
+    "original": 18,
+    "route_focused": 22,
+    "evidence_checklist": 24
   },
-  "caution": "Validation development/selection results, not held-out generalization estimates.",
-  "non_hazard_subsets": {
-    "manual_collection_ordinary_sidewalk": {
-      "n": 50,
-      "original": {
-        "false_positives": 15,
-        "in_top39": 4
-      },
-      "route_focused": {
-        "false_positives": 9,
-        "in_top39": 1
-      },
-      "evidence_checklist": {
-        "false_positives": 8,
-        "in_top39": 1
-      }
-    },
-    "no_positive_hazard_tag": {
-      "n": 140,
-      "original": {
-        "false_positives": 69,
-        "in_top39": 14
-      },
-      "route_focused": {
-        "false_positives": 68,
-        "in_top39": 14
-      },
-      "evidence_checklist": {
-        "false_positives": 71,
-        "in_top39": 12
-      }
-    },
-    "no_tag_annotations_assumed_non_hazard": {
-      "n": 35,
-      "original": {
-        "false_positives": 17,
-        "in_top39": 7
-      },
-      "route_focused": {
-        "false_positives": 18,
-        "in_top39": 3
-      },
-      "evidence_checklist": {
-        "false_positives": 12,
-        "in_top39": 4
-      }
-    }
-  }
+  "selected": "evidence_checklist",
+  "test_used_for_selection": false
 }

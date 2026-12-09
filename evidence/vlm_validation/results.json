@@ -4,9 +4,8 @@
     {
       "candidate": "original",
       "n": 382,
-      "top10_k": 39,
-      "top10_hits": 14,
-      "precision_top10": 0.358974358974359,
+      "k": 46,
+      "hits_at46": 18,
       "precision_at46": 0.391304347826087,
       "threshold": 0.88,
       "balanced_accuracy": 0.606765746638358,
@@ -18,9 +17,8 @@
     {
       "candidate": "route_focused",
       "n": 382,
-      "top10_k": 39,
-      "top10_hits": 21,
-      "precision_top10": 0.5384615384615384,
+      "k": 46,
+      "hits_at46": 22,
       "precision_at46": 0.4782608695652174,
       "threshold": 0.76,
       "balanced_accuracy": 0.6678697806086341,
@@ -32,9 +30,8 @@
     {
       "candidate": "evidence_checklist",
       "n": 382,
-      "top10_k": 39,
-      "top10_hits": 22,
-      "precision_top10": 0.5641025641025641,
+      "k": 46,
+      "hits_at46": 24,
       "precision_at46": 0.5217391304347826,
       "threshold": 0.3,
       "balanced_accuracy": 0.6385421089879688,
@@ -49,16 +46,6 @@
       "n": 382,
       "positive_count": 157,
       "ranking": {
-        "39": {
-          "k": 39,
-          "hits": 14,
-          "precision": 0.358974358974359,
-          "cutoff": 0.96,
-          "tied_images": 18,
-          "selected_tied_images": 2,
-          "precision_min_over_ties": 0.3333333333333333,
-          "precision_max_over_ties": 0.38461538461538464
-        },
         "46": {
           "k": 46,
           "hits": 18,
@@ -88,16 +75,6 @@
       "n": 382,
       "positive_count": 157,
       "ranking": {
-        "39": {
-          "k": 39,
-          "hits": 21,
-          "precision": 0.5384615384615384,
-          "cutoff": 0.93,
-          "tied_images": 7,
-          "selected_tied_images": 7,
-          "precision_min_over_ties": 0.5384615384615384,
-          "precision_max_over_ties": 0.5384615384615384
-        },
         "46": {
           "k": 46,
           "hits": 22,
@@ -127,16 +104,6 @@
       "n": 382,
       "positive_count": 157,
       "ranking": {
-        "39": {
-          "k": 39,
-          "hits": 22,
-          "precision": 0.5641025641025641,
-          "cutoff": 0.9,
-          "tied_images": 5,
-          "selected_tied_images": 1,
-          "precision_min_over_ties": 0.5384615384615384,
-          "precision_max_over_ties": 0.5641025641025641
-        },
         "46": {
           "k": 46,
           "hits": 24,

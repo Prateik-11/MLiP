@@ -9,7 +9,7 @@ class ValidationExperimentTests(unittest.TestCase):
     def test_ranking_does_not_depend_on_threshold(self):
         rows=[{'sample_id':str(i),'hazard_label':int(i<5),'p_hazard':1-i/100} for i in range(50)]
         result,_,_=m.evaluate(rows)
-        self.assertEqual(result['ranking']['5']['precision'],1)
+        self.assertEqual(result['ranking']['46']['precision'],5/46)
         self.assertEqual(result['ranking']['46']['hits'],5)
         self.assertEqual(result['selected_binary']['balanced_accuracy'],1)
 
@@ -21,10 +21,10 @@ class ValidationExperimentTests(unittest.TestCase):
 
     def test_ties_use_sample_identity_and_report_bounds(self):
         rows=[{'sample_id':f'{i:03d}','hazard_label':int(i%2==0),'p_hazard':.8} for i in range(50)]
-        result,_,ranked=m.evaluate(rows[::-1]);top=result['ranking']['5']
-        self.assertEqual(top['hits'],3)
-        self.assertEqual(top['precision_min_over_ties'],0)
-        self.assertEqual(top['precision_max_over_ties'],1)
+        result,_,ranked=m.evaluate(rows[::-1]);top=result['ranking']['46']
+        self.assertEqual(top['hits'],23)
+        self.assertEqual(top['precision_min_over_ties'],21/46)
+        self.assertEqual(top['precision_max_over_ties'],25/46)
         self.assertEqual(ranked[0]['sample_id'],'000')
 
     def test_invalid_probabilities_rejected(self):

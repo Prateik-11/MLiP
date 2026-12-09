@@ -180,14 +180,24 @@ def binary_metrics(rows,threshold):
             'precision':tp/(tp+fp) if tp+fp else 0.,'balanced_accuracy':.5*(tp/(tp+fn)+tn/(tn+fp)),
             'accuracy':(tp+tn)/len(rows)}
 
+RANKING_K = 46
+
+def select_candidate(metrics):
+    """Choose on validation P@46, then hazard balanced accuracy, then fixed order."""
+    order = ["original"] + VARIANTS
+    return min(order, key=lambda n: (-metrics[n]["ranking"][str(RANKING_K)]["hits"],
+        -round(metrics[n]["selected_binary"]["balanced_accuracy"], 12), order.index(n)))
+
 def evaluate(rows):
+    if len(rows) < RANKING_K:
+        raise ValueError("At least 46 observations are required for P@46")
     scores={float(r['p_hazard']) for r in rows}
     thresholds=sorted(scores|{0.,1.,math.nextafter(max(scores),math.inf)})
     metrics=[binary_metrics(rows,t) for t in thresholds]
     selected=min(metrics,key=lambda r:(-round(r['balanced_accuracy'],12),r['threshold']))
     ranking=sorted(rows,key=lambda r:(-float(r['p_hazard']),r['sample_id']))
     top={}
-    for k in [math.ceil(len(rows)*.1),46]:
+    for k in [RANKING_K]:
         c=float(ranking[k-1]['p_hazard']);above=[r for r in rows if float(r['p_hazard'])>c];ties=[r for r in rows if float(r['p_hazard'])==c]
         slots=k-len(above);a=sum(int(r['hazard_label']) for r in above);h=sum(int(r['hazard_label']) for r in ties)
         hits=sum(int(r['hazard_label']) for r in ranking[:k])
@@ -258,7 +268,7 @@ def main():
     prompts=make_prompts(schema)
     if a.dry_run:
         print(json.dumps({'valid':True,'images':len(rows),'variants':VARIANTS,'new_api_calls':len(rows)*len(VARIANTS),
-            'test_images':0,'model':MODEL,'prompt_words':{k:len(v.split()) for k,v in prompts.items()},'primary_k':math.ceil(.1*len(rows))}));return
+            'test_images':0,'model':MODEL,'prompt_words':{k:len(v.split()) for k,v in prompts.items()},'primary_k':RANKING_K}));return
     if not os.environ.get('OPENAI_API_KEY','').strip():raise ValueError('OPENAI_API_KEY is missing')
     import openai,PIL
     out=a.out.resolve()
@@ -271,7 +281,7 @@ def main():
             'manifest_sha256':sha((root/'pitt-val.csv').read_bytes()),'schema_sha256':SCHEMA_SHA,
             'baseline_csv_sha256':sha(a.baseline_val.read_bytes()),'runner_sha256':sha(Path(__file__).read_bytes()),'prompts':prompts,
             'output_schemas':{v:output_schema(v) for v in VARIANTS},'image_inventory_sha256':sha(canonical([(r['sample_id'],r['output_file_sha256']) for r in rows]).encode()),
-            'primary_metric':'precision at ceil(0.10 * 382) = top39','secondary_metric':'hazard balanced accuracy at validation-selected threshold',
+            'primary_metric':'hazard precision@46','secondary_metric':'hazard balanced accuracy at validation-selected threshold',
             'threshold_search':'All distinct validation scores, 0, 1, and nextafter(max,+inf); smallest threshold on BA ties',
             'ranking_tie_break':'sample_id ascending','candidate_tie_break':'original then route_focused then evidence_checklist',
             'test_evaluation':False,'subtype_changes':False,'openai_version':openai.__version__,'pillow_version':PIL.__version__}
@@ -330,17 +340,17 @@ def main():
             save_csv(out/(name+'_threshold_sweep.csv'),grid,list(grid[0]))
             ranked=[{'rank':i,**r} for i,r in enumerate(ranked,1)]
             save_csv(out/(name+'_validation_ranking.csv'),ranked,['rank']+IDENTITY+['p_hazard'])
-        order=['original']+VARIANTS;k=str(math.ceil(.1*len(rows)))
-        winner=min(order,key=lambda n:(-metrics[n]['ranking'][k]['hits'],-round(metrics[n]['selected_binary']['balanced_accuracy'],12),order.index(n)))
+        order=['original']+VARIANTS;k=str(RANKING_K)
+        winner=select_candidate(metrics)
         comparison=[]
         for name in order:
             m=metrics[name];b=m['selected_binary']
-            comparison.append({'candidate':name,'n':m['n'],'top10_k':int(k),'top10_hits':m['ranking'][k]['hits'],'precision_top10':m['ranking'][k]['precision'],
+            comparison.append({'candidate':name,'n':m['n'],'k':int(k),'hits_at46':m['ranking'][k]['hits'],
                 'precision_at46':m['ranking']['46']['precision'],'threshold':b['threshold'],'balanced_accuracy':b['balanced_accuracy'],
                 'recall':b['recall'],'specificity':b['specificity'],'roc_auc':m['roc_auc'],'selected':int(name==winner)})
         save_csv(out/'validation_comparison.csv',comparison,list(comparison[0]))
         selected={'candidate':winner,'hazard_threshold':metrics[winner]['selected_binary']['threshold'],'metrics':metrics[winner],
-            'selection_split':'pitt-val','test_used':False,'subtype_model':'unchanged original VLM outputs',
+            'selection_split':'pitt-val','primary_metric':'hazard precision@46','primary_k':RANKING_K,'test_used':False,'subtype_model':'unchanged original VLM outputs',
             'note':'Development/selection scores on validation; no independent test claim. Original remains selected if revisions do not improve the fixed objective.'}
         if winner!='original':selected.update(prompt=prompts[winner],output_schema=output_schema(winner),model=MODEL,reasoning_effort='low',image_detail='high')
         save_json(out/'selected_hazard_model.json',selected)

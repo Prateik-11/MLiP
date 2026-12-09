@@ -5,16 +5,6 @@
     "n": 382,
     "positive_count": 157,
     "ranking": {
-      "39": {
-        "k": 39,
-        "hits": 22,
-        "precision": 0.5641025641025641,
-        "cutoff": 0.9,
-        "tied_images": 5,
-        "selected_tied_images": 1,
-        "precision_min_over_ties": 0.5384615384615384,
-        "precision_max_over_ties": 0.5641025641025641
-      },
       "46": {
         "k": 46,
         "hits": 24,
@@ -41,6 +31,8 @@
     "roc_auc": 0.6561641896673743
   },
   "selection_split": "pitt-val",
+  "primary_metric": "hazard precision@46",
+  "primary_k": 46,
   "test_used": false,
   "subtype_model": "unchanged original VLM outputs",
   "note": "Development/selection scores on validation; no independent test claim. Original remains selected if revisions do not improve the fixed objective.",

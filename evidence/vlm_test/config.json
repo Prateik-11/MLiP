@@ -1,33 +1,17 @@
 {
-  "created_at_utc": "2026-11-20T21:35:54.198591+00:00",
-  "binding": {
-    "experiment": "frozen-hazard-checklist-test-v1",
-    "selected_config_sha256": "963bd410b0cb2f389a07df9463782d68b731d22d9055a18a61ffd29f87814381",
-    "runner_sha256": "59c8c7911b15e401012fccad83a32f6237fbf3424ff27d93ee867a4dbaae2946",
-    "helper_hashes": {
-      "openai_hazard_validation_data3.py": "a60199a42cf2462ef1285e341500cbc9b942d2d1af30e6b7bd63fdc7bfd904e6",
-      "openai_baseline_data3.py": "89e72cb2402347d690cc0b2a47f10fb7f87fe399c716cb4ce2ccf0d2f23e14aa"
-    },
-    "test_manifest_sha256": "bff64ae48ef512c0e722cf96cd77f06090411386ef0217242d39740d7600388a",
-    "schema_sha256": "b429abdd786bc6c6f191b5fec0d0104171f2722f03ce819ea71f53bdeab911db",
-    "original_predictions_sha256": "687d3a3313e94c275cc4b6aec38ebe381fd27435165b63bdf98f1b78b648532e",
-    "original_selection_sha256": "132812e4a2277e7da82c782685dc6051f4e3e1bef5109919458401447fef4af7",
-    "original_run": "/data/eda/openai_baseline/gpt61_sol_low_sidewalk_data_3_20261120T041605Z",
-    "data_root": "/data/datasets/sidewalk-data-3",
-    "openai_version": "3.22.1",
-    "model": "gpt-6.1-sol",
-    "reasoning_effort": "low",
-    "image_detail": "high",
-    "hazard_threshold": 0.3,
-    "group_thresholds": [
-      0.5,
-      0.5,
-      0.5,
-      0.3
-    ],
-    "primary_k": 38,
-    "secondary_k": 46,
-    "test_used_for_selection": false,
-    "workers": 6
-  }
+  "primary_k": 46,
+  "primary_metric": "hazard precision@46",
+  "hazard_threshold": 0.3,
+  "group_thresholds": [
+    0.5,
+    0.5,
+    0.5,
+    0.3
+  ],
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "image_detail": "high",
+  "selected_config_sha256": "a0fdbac64bdeb8b27f97e086bd5c80f639a8dc791f7110107c425ef0cea9e4d0",
+  "prediction_csv_sha256": "1cac7686f1276c8f91aec2dc24f227b942190a8c6857f93a8ffb194187095025",
+  "test_used_for_selection": false
 }

@@ -14,6 +14,14 @@ Run commands from the repository root. `README.md` provides the minimal environm
 | Appendix B power | `outputs/report/power_sensitivity.csv` recomputes the report's normal-approximation formula, `ceil(15.68*sd**2/effect**2)`. Assumptions are planning inputs, not measured outcomes. |
 | From-scratch experiment | `notebooks/scratch_classifiers_A.ipynb`, `evidence/scratch/`. Historical task, one-seed time-limited experiment, not a dataset-3 baseline. |
 
+## VLM prompt comparison
+
+```bash
+python scripts/evaluate_vlm.py
+```
+
+This recomputes the validation candidate comparison at P@46, selects the prompt using validation data, and evaluates its saved test scores. Outputs are written to `outputs/vlm/`. The selected prompt achieves 24/46 on validation and 30/46 on test. Binary decision thresholds are selected separately by validation balanced accuracy; subtype scores use the original prompt.
+
 ## Evaluation settings
 
 Saved predictions permit exact recomputation of P@46, class metrics, rank distributions and pilot selections without repeated inference. Tests assert the report's main hit counts. The compact ensemble archive preserves the original selected members byte-for-byte, with their original integrity manifest; its outer ZIP hash differs from the full training export. `data/ensemble_subset_provenance.json` records that transformation. Historical provenance hashes continue to identify the original export.

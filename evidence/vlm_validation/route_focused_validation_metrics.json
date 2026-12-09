@@ -2,16 +2,6 @@
   "n": 382,
   "positive_count": 157,
   "ranking": {
-    "39": {
-      "k": 39,
-      "hits": 21,
-      "precision": 0.5384615384615384,
-      "cutoff": 0.93,
-      "tied_images": 7,
-      "selected_tied_images": 7,
-      "precision_min_over_ties": 0.5384615384615384,
-      "precision_max_over_ties": 0.5384615384615384
-    },
     "46": {
       "k": 46,
       "hits": 22,

@@ -224,32 +224,5 @@
     0.5,
     0.3
   ],
-  "test_used_for_selection": false,
-  "hazard_top10": {
-    "tp": 158,
-    "fn": 16,
-    "tn": 50,
-    "fp": 156,
-    "support": 174,
-    "negative_support": 206,
-    "precision": 0.5031847133757962,
-    "recall": 0.9080459770114943,
-    "specificity": 0.24271844660194175,
-    "f1": 0.6475409836065574,
-    "accuracy": 0.5473684210526316,
-    "balanced_accuracy": 0.575382211806718,
-    "threshold": 0.7,
-    "k": 38,
-    "topk_hits": 18,
-    "precision_at_k": 0.47368421052631576,
-    "recall_at_k": 0.10344827586206896,
-    "cutoff_ties": {
-      "probability": 0.97,
-      "tied_images": 11,
-      "selected_tied_images": 2,
-      "tie_break": "sample_id ascending",
-      "possible_precision_min": 0.4473684210526316,
-      "possible_precision_max": 0.5
-    }
-  }
+  "test_used_for_selection": false
 }

@@ -10,9 +10,8 @@ from concurrent.futures import ThreadPoolExecutor,wait,FIRST_COMPLETED
 import openai_hazard_validation_data3 as v
 import openai_baseline_data3 as old
 
-SELECTION_SHA='963bd410b0cb2f389a07df9463782d68b731d22d9055a18a61ffd29f87814381'
-HELPER_HASHES={'openai_hazard_validation_data3.py':'a60199a42cf2462ef1285e341500cbc9b942d2d1af30e6b7bd63fdc7bfd904e6',
-              'openai_baseline_data3.py':'89e72cb2402347d690cc0b2a47f10fb7f87fe399c716cb4ce2ccf0d2f23e14aa'}
+SELECTION_SHA='a0fdbac64bdeb8b27f97e086bd5c80f639a8dc791f7110107c425ef0cea9e4d0'
+HELPER_HASHES={'openai_hazard_validation_data3.py': 'b781ec5a05934fff13264cbd8cf20465553f2e67c7c8a63bfa4acf06bfb03da7', 'openai_baseline_data3.py': '89e72cb2402347d690cc0b2a47f10fb7f87fe399c716cb4ce2ccf0d2f23e14aa'}
 
 def load_test(root,selected,original):
     from PIL import Image
@@ -75,7 +74,6 @@ def evaluate_fixed(rows,cfg,original_selection):
     """Fixed validation thresholds only; never calls a threshold-search helper."""
     ht=cfg['hazard_threshold'];gt=original_selection['group_thresholds']
     metrics=old.evaluate(rows,ht,gt)
-    metrics['hazard_top10']=old.hazard_metrics(rows,ht,k=math.ceil(len(rows)*.1))
     positives=[r['p_hazard'] for r in rows if int(r['hazard_label'])]
     negatives=[r['p_hazard'] for r in rows if not int(r['hazard_label'])]
     metrics['hazard_roc_auc']=sum((a>b)+.5*(a==b) for a in positives for b in negatives)/(len(positives)*len(negatives))
@@ -115,7 +113,7 @@ def main():
             'original_run':str(a.original_run.resolve()),'data_root':str(root),'openai_version':openai.__version__,
             'model':cfg['model'],'reasoning_effort':cfg['reasoning_effort'],'image_detail':cfg['image_detail'],
             'hazard_threshold':cfg['hazard_threshold'],'group_thresholds':original_selection['group_thresholds'],
-            'primary_k':38,'secondary_k':46,'test_used_for_selection':False,'workers':a.workers}
+            'primary_k':46,'test_used_for_selection':False,'workers':a.workers}
         if a.resume:
             if json.loads((out/'config.json').read_text())['binding']!=binding:raise ValueError('Resume settings changed')
         else:
@@ -170,7 +168,6 @@ def main():
             base['subtype_method']='original_frozen_vlm_probabilities';merged.append(base)
         metrics,classified=evaluate_fixed(merged,cfg,original_selection)
         old_metrics=old.evaluate(list(original.values()),original_selection['hazard_threshold'],original_selection['group_thresholds'])
-        old_metrics['hazard_top10']=old.hazard_metrics(list(original.values()),original_selection['hazard_threshold'],k=38)
         assert math.isclose(metrics['groups_on_all_true_hazards']['balanced_accuracy'],old_metrics['groups_on_all_true_hazards']['balanced_accuracy'],abs_tol=1e-12)
         for r in classified:
             previous=original[r['sample_id']]
@@ -178,7 +175,7 @@ def main():
                 assert r['p_'+g]==previous['p_'+g] and int(r['pred_'+g])==int(previous['pred_'+g])
         v.save_csv(out/'pitt-test_predictions.csv',classified,list(classified[0]))
         ranked=[{'rank':i,**r} for i,r in enumerate(sorted(classified,key=lambda r:(-r['p_hazard'],r['sample_id'])),1)]
-        for name,rs in [('pitt-test_hazard_ranking.csv',ranked),('pitt-test_top38.csv',ranked[:38]),('pitt-test_top46.csv',ranked[:46])]:
+        for name,rs in [('pitt-test_hazard_ranking.csv',ranked),('pitt-test_top46.csv',ranked[:46])]:
             v.save_csv(out/name,rs,list(rs[0]))
         v.save_json(out/'pitt-test_metrics.json',metrics)
         v.save_csv(out/'pitt-test_per_group_metrics.csv',metrics['group_metrics_on_all_true_hazards'],list(metrics['group_metrics_on_all_true_hazards'][0]))
@@ -186,7 +183,7 @@ def main():
         comparison=[]
         for name,m in [('original',old_metrics),('revised_hazard',metrics)]:
             comparison.append({'method':name,'images':380,'hazard_threshold':m['hazard_threshold'],
-                'hazard_precision_top10':m['hazard_top10']['precision_at_k'],'hazard_top38_hits':m['hazard_top10']['topk_hits'],
+                'k':46,'hazard_top46_hits':m['hazard']['topk_hits'],
                 'hazard_precision_at46':m['hazard']['precision_at_k'],'hazard_balanced_accuracy':m['hazard']['balanced_accuracy'],
                 'hazard_recall':m['hazard']['recall'],'hazard_precision':m['hazard']['precision'],
                 'subtype_balanced_accuracy':m['groups_on_all_true_hazards']['balanced_accuracy']})

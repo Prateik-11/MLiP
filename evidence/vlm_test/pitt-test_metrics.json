@@ -225,33 +225,6 @@
     0.3
   ],
   "test_used_for_selection": false,
-  "hazard_top10": {
-    "tp": 107,
-    "fn": 67,
-    "tn": 133,
-    "fp": 73,
-    "support": 174,
-    "negative_support": 206,
-    "precision": 0.5944444444444444,
-    "recall": 0.6149425287356322,
-    "specificity": 0.6456310679611651,
-    "f1": 0.6045197740112994,
-    "accuracy": 0.631578947368421,
-    "balanced_accuracy": 0.6302867983483986,
-    "threshold": 0.3,
-    "k": 38,
-    "topk_hits": 23,
-    "precision_at_k": 0.6052631578947368,
-    "recall_at_k": 0.13218390804597702,
-    "cutoff_ties": {
-      "probability": 0.9,
-      "tied_images": 10,
-      "selected_tied_images": 2,
-      "tie_break": "sample_id ascending",
-      "possible_precision_min": 0.5789473684210527,
-      "possible_precision_max": 0.631578947368421
-    }
-  },
   "hazard_roc_auc": 0.6741853587769222,
   "hazard_prompt": "evidence_checklist",
   "thresholds_selected_on": "pitt-val",

@@ -30,7 +30,7 @@ Both support `--dry-run` and `--resume`; resume verifies the data/settings bindi
 
 ## VLM (paid API calls)
 
-Export `OPENAI_API_KEY` in the shell. The original data-3 prompt provides the four conditional subtype scores; the revised prompt provides hazard scores. The frozen revised-test runner deliberately checks the saved validation selection hash.
+Export `OPENAI_API_KEY` in the shell. The original data-3 prompt provides the four conditional subtype scores; the revised prompt provides hazard scores. Prompt selection uses validation P@46, with hazard balanced accuracy breaking ties. The frozen revised-test runner checks the saved validation selection hash. Recompute saved results with `python scripts/evaluate_vlm.py`.
 
 ```bash
 python src/baseline/openai_baseline_data3.py --help

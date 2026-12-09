@@ -22,3 +22,5 @@ Image manifests retain `sample_id`, split, current binary label, overlapping `gr
 
 
 Download helpers: `fetch_dataset.py` retrieves the exact public Drive archive without cookies and verifies SHA-256 before extraction; `fetch_backbone.py` and `fetch_clip.py` use pinned revisions from `docs/public_assets.json`. `requirements-download.txt` supplies their lightweight dependencies. Ensemble preprocessing/source metadata is bundled with the heads.
+
+`scripts/evaluate_vlm.py` selects the VLM prompt on validation P@46 and recomputes test metrics from saved predictions, using the same evaluation helpers as the API runners.

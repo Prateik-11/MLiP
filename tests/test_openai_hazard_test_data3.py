@@ -35,7 +35,8 @@ class TestFrozenTestRun(unittest.TestCase):
         with patch.object(m.v,'evaluate',side_effect=AssertionError('No threshold selection on test')):
             metrics,classified=m.evaluate_fixed(rows,{'hazard_threshold':.3,'candidate':'evidence_checklist'}, {'group_thresholds':[.5]*4})
         self.assertEqual(metrics['hazard_threshold'],.3)
-        self.assertEqual(metrics['hazard_top10']['k'],6)
+        self.assertEqual(metrics['hazard']['k'],46)
+        self.assertNotIn('hazard_top10', metrics)
         self.assertTrue(all(r['pred_hazard']==int(r['p_hazard']>=.3) for r in classified))
 
     def test_full_offline_run_and_resume_preserve_subtypes(self):
